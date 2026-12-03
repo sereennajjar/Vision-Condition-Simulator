@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محاكي حالات النظر | Vision Conditions Simulator</title>
+<meta name="description" content="أداة تعليمية تفاعلية تُظهر كيف يرى المصاب بحالات النظر المختلفة">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f0c04a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><span data-t="brand"></span></div>
+  <div class="top-actions"><a href="#conditions" data-t="nav"></a><button id="lang" data-t="toggle"></button></div>
+</header>
+<section class="hero">
+  <div class="eyebrow" data-t="eyebrow"></div>
+  <h1 data-t="h1"></h1>
+  <p class="sub" data-t="sub"></p>
+</section>
+<main>
+<div class="stage">
+  <div class="scene" id="scene"><canvas id="pic" width="768" height="480"></canvas><video id="cam" playsinline muted></video></div>
+  <div id="ov"></div><div id="badge"></div>
+</div>
+<div class="row" id="modes"></div>
+<div class="sev" id="sevbox"><span data-t="sev"></span><input type="range" id="sev" min="0" max="100" value="60"><span id="pct">60%</span></div>
+<div class="row">
+  <label class="btn" for="up" data-t="up"></label><input type="file" id="up" accept="image/*" hidden>
+  <button id="useCam" data-t="cam"></button><button id="flip" data-t="flip"></button>
+</div>
+<div id="msg"></div>
+<div class="info" id="conditions"><div id="info"></div></div>
+<p class="note" data-t="note"></p>
+</main>
+<footer data-t="foot"></footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="protan" color-interpolation-filters="sRGB"><feColorMatrix id="m-protan" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+  <filter id="deutan" color-interpolation-filters="sRGB"><feColorMatrix id="m-deutan" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+  <filter id="tritan" color-interpolation-filters="sRGB"><feColorMatrix id="m-tritan" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+</svg>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
