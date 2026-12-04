@@ -1,29 +1,30 @@
-:root{--bg:#f5f4ef;--ink:#143f35;--muted:#667a74;--coral:#e2694a;--card:#fff;--line:#e0ddd3;--gold:#f0c04a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+:root{--bg:#0e1624;--ink:#e6edf7;--muted:#8a99b0;--coral:#38b6f8;--card:#161f31;--line:#26324a;--gold:#38b6f8;--btn:#1d2739;--accent-ink:#06223a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px clamp(16px,4vw,48px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:1rem;line-height:1.15}
-.logo{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
+.logo{width:52px;height:52px;border-radius:50%;background:var(--btn);border:1px solid var(--line);display:grid;place-items:center;flex:none}
 .top a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
-.hero{text-align:center;padding:clamp(36px,8vw,72px) 20px 24px;background:radial-gradient(circle at 6% 25%,rgba(232,160,130,.25),transparent 32%),radial-gradient(circle at 94% 90%,rgba(150,172,150,.25),transparent 36%)}
+.hero{text-align:center;padding:clamp(36px,8vw,72px) 20px 24px;background:radial-gradient(circle at 6% 25%,rgba(56,182,248,.14),transparent 34%),radial-gradient(circle at 94% 90%,rgba(59,130,246,.14),transparent 38%)}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .eyebrow:before{content:"";width:34px;height:2px;background:var(--coral)}
 h1{font-size:clamp(2.2rem,7vw,3.9rem);line-height:1.05;letter-spacing:-.02em;margin:18px 0 18px;font-weight:700;color:var(--ink)}
 h1 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--coral);font-size:1.1em}
 .sub{max-width:560px;margin:0 auto;color:var(--muted);font-size:clamp(.95rem,2.4vw,1.1rem);line-height:1.6}
 main{max-width:720px;margin:0 auto;padding:12px 16px 40px}
-.stage{position:relative;aspect-ratio:8/5;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 10px 30px rgba(20,63,53,.12)}
+.stage{position:relative;aspect-ratio:8/5;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .scene,.scene>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #cam{display:none}
 #ov{position:absolute;inset:0;pointer-events:none}
-#badge{position:absolute;top:10px;left:10px;background:rgba(20,63,53,.85);color:#fff;font-size:.72rem;padding:4px 10px;border-radius:999px}
+#badge{position:absolute;top:10px;left:10px;background:rgba(14,22,36,.8);color:#e6edf7;backdrop-filter:blur(4px);font-size:.72rem;padding:4px 10px;border-radius:999px}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-button,.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:.82rem;cursor:pointer;font-family:inherit;font-weight:500}
-button:hover,.btn:hover{border-color:var(--ink)}
-button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+button,.btn{background:var(--btn);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:.82rem;cursor:pointer;font-family:inherit;font-weight:500}
+button:hover,.btn:hover{border-color:var(--coral)}
+button.on{background:var(--coral);color:var(--accent-ink);border-color:var(--coral);font-weight:700}
 .sev{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:.85rem;color:var(--muted)}
-.sev input{flex:1;accent-color:var(--coral)}
+.sev input{flex:1;accent-color:#3b82f6}
 .sev.off{opacity:.4}
 .info{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .info h2{margin:0 0 8px;font-size:1.1rem;color:var(--coral)}
