@@ -44,3 +44,519 @@ const UI = {
   ar:{dir:'rtl',lang:'ar',toggle:'English',brand:'محاكي حالات النظر',nav:'عن الحالات ←',eyebrow:'أداة تعليمية تفاعلية',h1:'شوف العالم <em>بعيون مختلفة</em>',sub:'جرّب كيف تغيّر بعض حالات النظر شكل المشهد. ارفع صورتك أو افتح الكاميرا أو ابدأ بالصورة التجريبية.',sev:'الشدة',up:'استخدم صورة',cam:'افتح الكاميرا',flip:'اقلب الكاميرا',cause:'الأسباب',sym:'الأعراض',see:'متى تزور الطبيب',note:'محاكاة تعليمية تقريبية للتوعية فقط، وليست تشخيصاً. إذا عندك مشكلة بالنظر راجع طبيب العيون.',err:'الكاميرا غير متاحة هنا. اسمح بالوصول للكاميرا أو افتح الصفحة في متصفح عادي أو استخدم صورة.',foot:'مشروع تعليمي - المعلومات للتوعية فقط'},
   en:{dir:'ltr',lang:'en',toggle:'العربية',brand:'Vision Conditions<br>Simulator',nav:'About the conditions →',eyebrow:'Interactive learning tool',h1:'See the world through <em>a different lens.</em>',sub:'Explore how common vision conditions can change the way a scene appears. Upload your own image, use the camera, or begin with our sample.',sev:'Severity',up:'Use a photo instead',cam:'Use camera',flip:'Flip camera',cause:'CAUSE',sym:'SYMPTOMS',see:'WHEN TO SEE AN OPTOMETRIST',note:'Educational simulation only. These effects are approximations and not a diagnosis. If you have vision problems, see an optometrist.',err:'Camera is not available here. Allow camera access, open the page in a regular browser tab, or use a photo instead.',foot:'Educational project - information for awareness only'}
 };
+
+
+// Full detailed sections (from Top_10_Eye_Conditions document)
+const FULL_EN={
+ "dr": {
+  "ov": "Damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula, the area responsible for detailed central vision, causing diabetic macular edema (DME).",
+  "ca": [
+   "Chronic high blood sugar damaging the retinal capillaries, leading to microaneurysms, fluid leakage or abnormal new blood vessel growth",
+   "Longer duration of diabetes and poor glycemic control (high HbA1c)",
+   "High blood pressure and abnormal blood lipid levels",
+   "Pregnancy"
+  ],
+  "pr": [
+   "Early disease may cause no noticeable symptoms",
+   "Later: blurred or fluctuating vision, floaters, dark spots, difficulty reading",
+   "Reduced central vision when the macula is affected",
+   "Urgent assessment is needed for sudden vision changes, a sudden increase in floaters, or a dark area in vision"
+  ],
+  "dx": [
+   "Comprehensive dilated eye examination (essential)",
+   "Retinal photography and optical coherence tomography (OCT) to document retinal changes and macular swelling",
+   "Fluorescein angiography when further assessment of retinal blood flow is needed"
+  ],
+  "mg": [
+   "Good control of blood glucose, blood pressure and cholesterol, with scheduled retinal examinations",
+   "Depending on severity: intravitreal anti-VEGF injections, laser treatment, or vitrectomy in selected cases",
+   "Treatment is individualized by an eye specialist",
+   "People with diabetes need regular retinal screening even when vision seems normal"
+  ]
+ },
+ "ntg": {
+  "ov": "A form of glaucoma in which the optic nerve becomes progressively damaged even though the measured intraocular pressure (IOP) is within the statistically normal range. A normal pressure reading does not rule out glaucoma.",
+  "ca": [
+   "Progressive degeneration of retinal ganglion cells and optic nerve fibers despite IOP of 21 mmHg or less",
+   "Multifactorial mechanism: vascular dysregulation, reduced optic nerve head blood flow, structural susceptibility of the lamina cribrosa",
+   "Family history",
+   "Nocturnal hypotension"
+  ],
+  "pr": [
+   "Usually painless, with no early symptoms",
+   "Peripheral (side) vision gradually becomes reduced as damage progresses",
+   "Central vision is often affected later"
+  ],
+  "dx": [
+   "IOP measurement",
+   "Optic nerve examination and imaging",
+   "OCT of the retinal nerve fiber layer",
+   "Visual-field testing",
+   "Repeated measurements and follow-up to identify progression"
+  ],
+  "mg": [
+   "The aim is to slow or prevent further optic nerve damage",
+   "Pressure-lowering eye drops, laser treatment, or surgery in selected cases, even when the starting IOP is not high",
+   "Long-term monitoring is important",
+   "Do not rely on symptoms or a single pressure measurement; keep scheduled glaucoma reviews and seek prompt assessment for any new or sudden visual change"
+  ]
+ },
+ "amblyopia": {
+  "ov": "Reduced vision caused by abnormal visual development during childhood. The brain does not develop normal visual processing for one eye, or sometimes both eyes. It is not simply a refractive error.",
+  "ca": [
+   "Interrupted or abnormal visual stimulation during the critical period of early childhood brain development, leading the brain to favor one eye",
+   "Strabismus (misaligned eyes)",
+   "Anisometropia (a significant difference in refractive error between the two eyes)",
+   "Visual deprivation (such as congenital cataract or severe ptosis)"
+  ],
+  "pr": [
+   "A child may not recognize that vision is reduced",
+   "Squinting, closing one eye, head tilting",
+   "Poor depth perception",
+   "A noticeable difference in vision between the eyes"
+  ],
+  "dx": [
+   "Visual acuity testing in each eye separately",
+   "Assessment of eye alignment and refractive error",
+   "Eye examination to identify any structural cause"
+  ],
+  "mg": [
+   "Treat the underlying cause: glasses, or treatment of cataract or strabismus when indicated",
+   "Patching the stronger eye or prescribed atropine drops to encourage use of the weaker eye",
+   "Treatment must be planned and monitored by an eye-care professional",
+   "Early detection matters because treatment is generally more effective during childhood; children should have age-appropriate vision screening even if they report no problem"
+  ]
+ },
+ "allergic": {
+  "ov": "Inflammation of the conjunctiva, the thin membrane covering the white of the eye and the inside of the eyelids, caused by an allergic reaction to substances such as pollen, dust mites or animal dander.",
+  "ca": [
+   "IgE-mediated (Type I) hypersensitivity: airborne or environmental allergens (pollen, dust mites, mold spores, pet dander) contact the ocular surface, triggering mast cell degranulation and histamine release",
+   "Personal or family history of atopy (allergic rhinitis, asthma, eczema)",
+   "Not contagious"
+  ],
+  "pr": [
+   "Itching is the characteristic symptom",
+   "Redness, watery eyes, burning, eyelid swelling",
+   "Both eyes are commonly affected",
+   "Significant pain, marked light sensitivity, reduced vision or an unusual one-sided red eye is not typical of simple allergy and should be assessed promptly"
+  ],
+  "dx": [
+   "Based on history and eye examination",
+   "Consideration of exposure patterns",
+   "Distinguishing allergy from viral or bacterial conjunctivitis and other causes of red eye"
+  ],
+  "mg": [
+   "Avoid known triggers and do not rub the eyes",
+   "Cool compresses and artificial tears for relief",
+   "Anti-allergy eye drops as recommended by a clinician",
+   "Steroid eye drops only under specialist supervision"
+  ]
+ },
+ "foreign": {
+  "ov": "A particle, such as dust, metal or plant material, that becomes lodged on or in the cornea, the clear front surface of the eye.",
+  "ca": [
+   "External particulate matter (metal shavings, wood splinters, sand, glass, plant material) striking and adhering to or embedding within the corneal epithelium or stroma",
+   "High-risk activities: grinding, drilling, hammering, yard work, sports",
+   "Windy outdoor environments without protective eyewear"
+  ],
+  "pr": [
+   "Gritty or foreign-body sensation, pain, tearing, redness",
+   "Light sensitivity, difficulty keeping the eye open, blurred vision",
+   "High-speed injuries, an embedded object, severe pain or reduced vision require emergency assessment"
+  ],
+  "dx": [
+   "Slit-lamp examination",
+   "Fluorescein dye to identify a corneal abrasion",
+   "Assessment of the depth and location of the particle",
+   "A penetrating injury must be excluded"
+  ],
+  "mg": [
+   "Depends on the particle's location and depth",
+   "A trained clinician may remove a superficial particle and assess for abrasion or infection",
+   "Follow-up and prescribed treatment depend on the injury",
+   "Do not attempt to remove an embedded object yourself, and do not rub or press on the eye"
+  ]
+ },
+ "hzo": {
+  "ov": "Occurs when the varicella-zoster virus reactivates in the ophthalmic division of the trigeminal nerve. It can affect the skin around the eye and ocular structures, including the cornea and uvea.",
+  "ca": [
+   "Reactivation of latent varicella-zoster virus (the chickenpox virus) in the ophthalmic division (V1) of the trigeminal nerve",
+   "Advancing age, especially over 50",
+   "Immunosuppression",
+   "Physical or emotional stress and chronic systemic illness"
+  ],
+  "pr": [
+   "Painful, one-sided blistering rash on the forehead or around the eye",
+   "Burning or sensitivity, red eye, tearing, light sensitivity",
+   "Blurred vision if the eye is involved",
+   "A painful rash near the eye or on the forehead, especially with eye symptoms, needs urgent same-day medical assessment because complications can threaten vision"
+  ],
+  "dx": [
+   "Usually based on the characteristic rash distribution and clinical examination",
+   "Eye examination to assess the cornea and other ocular structures",
+   "Additional tests when the presentation is atypical"
+  ],
+  "mg": [
+   "Prompt medical assessment",
+   "Oral antiviral medication, ideally early in the illness",
+   "Additional treatment by an ophthalmologist depending on ocular involvement",
+   "Steroid eye drops must not be used without specialist direction and monitoring"
+  ]
+ },
+ "rao": {
+  "ov": "Blood flow through an artery supplying the retina is blocked or severely reduced. Acute retinal artery occlusion is an eye and vascular emergency and may be associated with stroke risk.",
+  "ca": [
+   "Acute obstruction of the central or branch retinal artery, most commonly by a cholesterol, platelet-fibrin or calcific embolus from atherosclerotic carotid arteries or the heart",
+   "Less commonly thrombosis or giant cell arteritis (vasculitis)",
+   "Hypertension, carotid artery disease, diabetes, hyperlipidemia, smoking, cardiac arrhythmias"
+  ],
+  "pr": [
+   "Classic presentation: sudden, painless loss of vision in one eye",
+   "Vision loss may be complete or affect part of the visual field",
+   "Sudden loss of vision in one eye is an emergency even when there is no pain"
+  ],
+  "dx": [
+   "Urgent assessment: visual acuity, pupil examination, dilated retinal examination",
+   "OCT or retinal imaging to support the diagnosis",
+   "Parallel medical and stroke evaluation to investigate the cause and associated vascular risks"
+  ],
+  "mg": [
+   "Immediate referral to an emergency department or stroke center",
+   "The treating team determines the appropriate investigations and management",
+   "There is no safe home treatment for a suspected retinal artery blockage",
+   "Do not wait for a routine appointment or drive yourself to care"
+  ]
+ },
+ "pvd": {
+  "ov": "The vitreous gel, the substance filling the eye, separates from the retina at the back of the eye. It is common with aging and is often uncomplicated, but it can sometimes be associated with a retinal tear.",
+  "ca": [
+   "Natural age-related liquefaction (synchysis) and collapse (syneresis) of the vitreous gel, weakening vitreoretinal adhesions so the posterior vitreous cortex separates from the internal limiting membrane",
+   "Increasing age (typically over 50)",
+   "Axial myopia (nearsightedness)",
+   "Previous intraocular surgery (such as cataract surgery), ocular inflammation or eye trauma"
+  ],
+  "pr": [
+   "Floaters (spots, specks or cobweb-like shapes)",
+   "Brief flashes of light, often in peripheral vision",
+   "Some people have no symptoms",
+   "A sudden increase in floaters, new flashes, a curtain or shadow in the field of vision, or reduced vision requires urgent same-day eye assessment"
+  ],
+  "dx": [
+   "Dilated retinal examination for new flashes or floaters, to rule out a retinal tear or detachment",
+   "OCT or ocular ultrasound when clinically indicated"
+  ],
+  "mg": [
+   "If no retinal tear or other complication is found, treatment may not be needed",
+   "Follow-up should follow the clinician's advice",
+   "A retinal tear may require laser or cryotherapy",
+   "Retinal detachment may require surgery"
+  ]
+ },
+ "papilledema": {
+  "ov": "Swelling of the optic disc specifically caused by raised pressure inside the skull (intracranial pressure). It is a clinical sign rather than a diagnosis by itself and may indicate a serious underlying condition.",
+  "ca": [
+   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to disc swelling",
+   "Intracranial mass lesions (tumors, hemorrhage, abscess)",
+   "Idiopathic intracranial hypertension (IIH)",
+   "Cerebral venous sinus thrombosis, meningitis, obstructed cerebrospinal fluid (CSF) outflow"
+  ],
+  "pr": [
+   "There may be no early visual symptoms",
+   "Headache, brief episodes of dimming or loss of vision, double vision",
+   "Nausea, vomiting, pulsatile tinnitus",
+   "Urgent medical evaluation is needed, especially with a new severe headache, vomiting, repeated visual disturbances or neurological symptoms"
+  ],
+  "dx": [
+   "Optic-disc examination, visual-field testing, OCT",
+   "Blood-pressure measurement",
+   "Brain imaging and venous imaging are often required",
+   "Lumbar puncture may be considered by the medical team after imaging when appropriate"
+  ],
+  "mg": [
+   "Depends on the underlying cause and may involve ophthalmology, neurology and emergency services",
+   "The cause of raised intracranial pressure must be identified",
+   "Treating the eye finding alone is not sufficient"
+  ]
+ },
+ "hyperopia": {
+  "ov": "A refractive error in which light focuses behind the retina rather than directly on it. Near objects may be difficult to see clearly; distance vision may be clearer, depending on the degree of hyperopia and the eye's ability to accommodate.",
+  "ca": [
+   "Optical mismatch: axial length shorter than average, or focusing power of the cornea and crystalline lens too flat",
+   "Commonly inherited (family history) and present from birth"
+  ],
+  "pr": [
+   "Blurred near vision",
+   "Eye strain and headaches after close work",
+   "A tendency to hold reading material farther away",
+   "Mild hyperopia may cause no symptoms"
+  ],
+  "dx": [
+   "Comprehensive eye examination with visual-acuity testing and refraction",
+   "In children, dilating drops to relax accommodation and obtain an accurate measurement"
+  ],
+  "mg": [
+   "Glasses or contact lenses",
+   "Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone",
+   "Significant hyperopia in children may be associated with strabismus or amblyopia, so early childhood vision assessment is important",
+   "An app cannot determine a reliable glasses prescription"
+  ]
+ }
+};
+const FULL_AR={
+ "dr": {
+  "ov": "تلف في الأوعية الدموية الصغيرة في الشبكية بسبب السكري. وعند بعض المرضى يتسرب سائل إلى البقعة الصفراء (الماكولا)، وهي المنطقة المسؤولة عن الرؤية المركزية التفصيلية، فتحدث وذمة البقعة السكرية (DME).",
+  "ca": [
+   "ارتفاع سكر الدم المزمن يتلف الشعيرات الدموية في الشبكية، ما يؤدي إلى تمدد الأوعية الدقيقة (أمهات الدم الدقيقة)، وتسرب السوائل، أو نمو أوعية دموية جديدة غير طبيعية",
+   "طول مدة الإصابة بالسكري وضعف السيطرة على السكر (ارتفاع HbA1c)",
+   "ارتفاع ضغط الدم واضطراب دهون الدم",
+   "الحمل"
+  ],
+  "pr": [
+   "المرض المبكر قد لا يسبب أي أعراض ملحوظة",
+   "لاحقاً: رؤية ضبابية أو متقلبة، عوّامات، بقع داكنة، وصعوبة في القراءة",
+   "ضعف الرؤية المركزية عند تأثر البقعة الصفراء",
+   "يلزم تقييم عاجل عند حدوث تغيّر مفاجئ في الرؤية، أو زيادة مفاجئة في العوّامات، أو ظهور منطقة معتمة في مجال الرؤية"
+  ],
+  "dx": [
+   "فحص العين الشامل بعد توسيع الحدقة (أساسي)",
+   "تصوير الشبكية والتصوير المقطعي البصري (OCT) لتوثيق تغيّرات الشبكية وتورم البقعة",
+   "تصوير الأوعية بالفلورسين عند الحاجة لتقييم تدفق الدم في الشبكية"
+  ],
+  "mg": [
+   "ضبط جيد لسكر الدم وضغط الدم والكوليسترول، مع فحوصات دورية للشبكية",
+   "حسب الشدة: حقن مضادات VEGF داخل الجسم الزجاجي، أو العلاج بالليزر، أو استئصال الزجاجي في حالات مختارة",
+   "يُحدَّد العلاج بشكل فردي من قبل أخصائي العيون",
+   "يحتاج مرضى السكري إلى فحص شبكية دوري حتى لو بدت الرؤية طبيعية"
+  ]
+ },
+ "ntg": {
+  "ov": "شكل من أشكال الزرق (الجلوكوما) يتضرر فيه العصب البصري تدريجياً رغم أن ضغط العين المقاس (IOP) ضمن المدى الطبيعي إحصائياً. قراءة الضغط الطبيعية لا تستبعد الجلوكوما.",
+  "ca": [
+   "تنكس تدريجي في الخلايا العقدية الشبكية وألياف العصب البصري رغم أن ضغط العين 21 ملم زئبق أو أقل",
+   "آلية متعددة العوامل: اضطراب تنظيم الأوعية، انخفاض تدفق الدم إلى رأس العصب البصري، وقابلية بنيوية في الصفيحة المنخلية (lamina cribrosa)",
+   "التاريخ العائلي",
+   "انخفاض ضغط الدم الليلي"
+  ],
+  "pr": [
+   "عادةً بلا ألم وبدون أعراض مبكرة",
+   "الرؤية المحيطية (الجانبية) تضعف تدريجياً مع تقدم التلف",
+   "الرؤية المركزية غالباً تتأثر في مرحلة متأخرة"
+  ],
+  "dx": [
+   "قياس ضغط العين",
+   "فحص العصب البصري وتصويره",
+   "التصوير المقطعي البصري (OCT) لطبقة ألياف العصب الشبكية",
+   "فحص المجال البصري",
+   "قياسات ومتابعة متكررة لاكتشاف التقدم"
+  ],
+  "mg": [
+   "الهدف إبطاء أو منع المزيد من تلف العصب البصري",
+   "قطرات خافضة للضغط، أو علاج بالليزر، أو جراحة في حالات مختارة، حتى لو كان الضغط الأولي غير مرتفع",
+   "المراقبة طويلة الأمد مهمة",
+   "لا تعتمد على الأعراض أو على قياس ضغط واحد؛ التزم بمواعيد مراجعات الجلوكوما وراجع بسرعة عند أي تغيّر جديد أو مفاجئ في الرؤية"
+  ]
+ },
+ "amblyopia": {
+  "ov": "ضعف في الرؤية سببه تطور بصري غير طبيعي خلال الطفولة. لا يطوّر الدماغ معالجة بصرية طبيعية لعين واحدة، وأحياناً للعينين. وهو ليس مجرد خطأ انكساري.",
+  "ca": [
+   "انقطاع أو شذوذ في التحفيز البصري خلال الفترة الحرجة من نمو دماغ الطفل، فيفضّل الدماغ عيناً على الأخرى",
+   "الحول (انحراف العينين)",
+   "اختلاف الانكسار (فرق كبير في الخطأ الانكساري بين العينين)",
+   "الحرمان البصري (مثل المياه البيضاء الخلقية أو تدلّي الجفن الشديد)"
+  ],
+  "pr": [
+   "قد لا يدرك الطفل أن رؤيته ضعيفة",
+   "تحويش، إغلاق إحدى العينين، إمالة الرأس",
+   "ضعف إدراك العمق",
+   "فرق واضح في الرؤية بين العينين"
+  ],
+  "dx": [
+   "فحص حدة البصر في كل عين على حدة",
+   "تقييم محاذاة العينين والخطأ الانكساري",
+   "فحص العين لاكتشاف أي سبب بنيوي"
+  ],
+  "mg": [
+   "علاج السبب الأساسي: النظارات، أو علاج المياه البيضاء أو الحول عند الحاجة",
+   "تغطية العين الأقوى أو قطرات الأتروبين الموصوفة لتشجيع استخدام العين الأضعف",
+   "يجب أن يخطط للعلاج ويتابعه مختص برعاية العيون",
+   "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من شيء"
+  ]
+ },
+ "allergic": {
+  "ov": "التهاب الملتحمة، وهي الغشاء الرقيق الذي يغطي بياض العين وباطن الجفون، بسبب تفاعل تحسسي مع مواد مثل حبوب اللقاح أو عث الغبار أو وبر الحيوانات.",
+  "ca": [
+   "فرط حساسية بوساطة IgE (النوع الأول): تلامس مواد مثيرة للحساسية موجودة في الهواء أو البيئة (حبوب اللقاح، عث الغبار، أبواغ العفن، وبر الحيوانات) سطح العين، فتحفّز تحلل الخلايا البدينة وإفراز الهيستامين",
+   "تاريخ شخصي أو عائلي للتأتّب (التهاب الأنف التحسسي، الربو، الإكزيما)",
+   "غير معدٍ"
+  ],
+  "pr": [
+   "الحكة هي العَرَض المميز",
+   "احمرار، دمع، حرقان، انتفاخ الجفون",
+   "غالباً تتأثر العينان كلتاهما",
+   "الألم الشديد أو الحساسية الواضحة للضوء أو ضعف الرؤية أو احمرار غير معتاد في عين واحدة ليست من علامات الحساسية البسيطة وينبغي تقييمها سريعاً"
+  ],
+  "dx": [
+   "يعتمد على التاريخ المرضي وفحص العين",
+   "النظر في أنماط التعرّض",
+   "التفريق بين الحساسية والتهاب الملتحمة الفيروسي أو البكتيري وأسباب احمرار العين الأخرى"
+  ],
+  "mg": [
+   "تجنب المحفزات المعروفة وعدم فرك العينين",
+   "كمادات باردة ودموع اصطناعية للتخفيف",
+   "قطرات مضادة للحساسية حسب توصية الطبيب",
+   "قطرات الستيرويد فقط تحت إشراف أخصائي"
+  ]
+ },
+ "foreign": {
+  "ov": "جسيم، مثل الغبار أو المعدن أو المادة النباتية، يعلق على القرنية أو داخلها، وهي السطح الأمامي الشفاف للعين.",
+  "ca": [
+   "جسيمات خارجية (برادة المعدن، شظايا الخشب، الرمل، الزجاج، مواد نباتية) تصطدم بظهارة القرنية أو سدى القرنية وتلتصق بها أو تنغرس فيها",
+   "أنشطة عالية الخطورة: الجلخ، الحفر، الطرق، أعمال الحديقة، الرياضة",
+   "بيئات خارجية عاصفة بدون نظارات واقية"
+  ],
+  "pr": [
+   "إحساس بالرمل أو بجسم غريب، ألم، دمع، احمرار",
+   "حساسية للضوء، صعوبة في إبقاء العين مفتوحة، ضبابية",
+   "الإصابات عالية السرعة أو الجسم المنغرس أو الألم الشديد أو ضعف الرؤية تتطلب تقييماً طارئاً"
+  ],
+  "dx": [
+   "فحص بالمصباح الشقي",
+   "صبغة الفلورسين لتحديد خدش القرنية",
+   "تقييم عمق الجسيم وموقعه",
+   "يجب استبعاد الإصابة النافذة"
+  ],
+  "mg": [
+   "يعتمد على موقع الجسيم وعمقه",
+   "قد يزيل الطبيب المدرَّب الجسيم السطحي ويقيّم وجود خدش أو عدوى",
+   "تعتمد المتابعة والعلاج الموصوف على الإصابة",
+   "لا تحاول إزالة جسم منغرس بنفسك، ولا تفرك العين أو تضغط عليها"
+  ]
+ },
+ "hzo": {
+  "ov": "يحدث عندما يعاود فيروس الحماق النطاقي (varicella-zoster) نشاطه في الفرع العيني من العصب مثلث التوائم. يمكن أن يصيب الجلد حول العين وبنى العين، ومنها القرنية والعنبية.",
+  "ca": [
+   "معاودة نشاط فيروس الحماق النطاقي الكامن (فيروس جدري الماء) في الفرع العيني (V1) من العصب مثلث التوائم",
+   "التقدم في العمر، خاصة فوق 50",
+   "كبت المناعة",
+   "الإجهاد الجسدي أو العاطفي والأمراض الجهازية المزمنة"
+  ],
+  "pr": [
+   "طفح مؤلم متقرح في جهة واحدة على الجبين أو حول العين",
+   "حرقان أو حساسية، احمرار العين، دمع، حساسية للضوء",
+   "ضبابية الرؤية إذا كانت العين مصابة",
+   "الطفح المؤلم قرب العين أو على الجبين، خاصة مع أعراض في العين، يحتاج تقييماً طبياً عاجلاً في نفس اليوم لأن المضاعفات قد تهدد البصر"
+  ],
+  "dx": [
+   "يعتمد عادةً على توزع الطفح المميز والفحص السريري",
+   "فحص العين لتقييم القرنية وبنى العين الأخرى",
+   "فحوصات إضافية عندما يكون العرض غير نمطي"
+  ],
+  "mg": [
+   "تقييم طبي فوري",
+   "دواء مضاد للفيروسات عن طريق الفم، ويفضَّل في بداية المرض",
+   "علاج إضافي من طبيب العيون حسب إصابة العين",
+   "يجب عدم استخدام قطرات الستيرويد بدون توجيه ومتابعة من الأخصائي"
+  ]
+ },
+ "rao": {
+  "ov": "انسداد أو نقص شديد في تدفق الدم عبر شريان يغذي الشبكية. انسداد شريان الشبكية الحاد حالة طارئة للعين والأوعية الدموية، وقد يرتبط بخطر السكتة الدماغية.",
+  "ca": [
+   "انسداد حاد في الشريان الشبكي المركزي أو أحد فروعه، وغالباً بسبب صمّة من الكولسترول أو الصفيحات والفيبرين أو الكلس، مصدرها الشرايين السباتية المتصلبة أو القلب",
+   "وأقل شيوعاً الخثار أو التهاب الشرايين ذو الخلايا العملاقة (التهاب وعائي)",
+   "ارتفاع ضغط الدم، مرض الشريان السباتي، السكري، ارتفاع الدهون، التدخين، اضطرابات نظم القلب"
+  ],
+  "pr": [
+   "العرض الكلاسيكي: فقدان مفاجئ وبدون ألم للرؤية في عين واحدة",
+   "قد يكون فقدان الرؤية كاملاً أو يصيب جزءاً من المجال البصري",
+   "فقدان الرؤية المفاجئ في عين واحدة حالة طارئة حتى لو لم يصاحبه ألم"
+  ],
+  "dx": [
+   "تقييم عاجل: حدة البصر، فحص الحدقة، فحص الشبكية بعد توسيع الحدقة",
+   "OCT أو تصوير الشبكية لدعم التشخيص",
+   "تقييم طبي وتقييم للسكتة بالتوازي للبحث عن السبب وعوامل الخطر الوعائية المرتبطة"
+  ],
+  "mg": [
+   "إحالة فورية إلى قسم الطوارئ أو مركز السكتات الدماغية",
+   "يحدد الفريق المعالج الفحوصات والعلاج المناسبين",
+   "لا يوجد علاج منزلي آمن لاشتباه انسداد شريان الشبكية",
+   "لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى مكان الرعاية"
+  ]
+ },
+ "pvd": {
+  "ov": "ينفصل جل الجسم الزجاجي، وهو المادة التي تملأ العين، عن الشبكية في مؤخرة العين. شائع مع التقدم في العمر وغالباً غير مصحوب بمضاعفات، لكنه قد يرتبط أحياناً بتمزق في الشبكية.",
+  "ca": [
+   "تميّع طبيعي مرتبط بالعمر (synchysis) وانهيار (syneresis) لجل الزجاجي، ما يضعف التصاقاته بالشبكية فتنفصل قشرة الزجاجي الخلفية عن الغشاء الحدّي الداخلي",
+   "التقدم في العمر (عادةً فوق 50)",
+   "قصر النظر المحوري",
+   "جراحة سابقة داخل العين (مثل جراحة المياه البيضاء)، التهاب العين، أو رضوض العين"
+  ],
+  "pr": [
+   "عوّامات (بقع أو نقاط أو أشكال تشبه خيوط العنكبوت)",
+   "ومضات ضوء قصيرة، غالباً في الرؤية المحيطية",
+   "بعض الناس بلا أعراض",
+   "الزيادة المفاجئة في العوّامات، أو الومضات الجديدة، أو ظهور ستارة أو ظل في مجال الرؤية، أو ضعف الرؤية يتطلب فحص عين عاجلاً في نفس اليوم"
+  ],
+  "dx": [
+   "فحص الشبكية بعد توسيع الحدقة عند ظهور ومضات أو عوّامات جديدة، لاستبعاد تمزق الشبكية أو انفصالها",
+   "OCT أو الموجات فوق الصوتية للعين عند وجود دواعٍ سريرية"
+  ],
+  "mg": [
+   "إذا لم يوجد تمزق في الشبكية أو مضاعفات أخرى، فقد لا يلزم علاج",
+   "تتبع المتابعة نصيحة الطبيب",
+   "قد يحتاج تمزق الشبكية إلى الليزر أو العلاج بالتبريد",
+   "قد يحتاج انفصال الشبكية إلى جراحة"
+  ]
+ },
+ "papilledema": {
+  "ov": "تورم في قرص العصب البصري ناتج تحديداً عن ارتفاع الضغط داخل الجمجمة (الضغط داخل القحف). هو علامة سريرية وليس تشخيصاً بحد ذاته، وقد يدل على حالة كامنة خطيرة.",
+  "ca": [
+   "ارتفاع الضغط داخل القحف (ICP) ينتقل عبر غمد العصب البصري، فيعيق النقل المحوري في محاور رأس العصب البصري ويؤدي إلى تورم القرص",
+   "آفات كتلية داخل القحف (أورام، نزيف، خراج)",
+   "ارتفاع الضغط داخل القحف مجهول السبب (IIH)",
+   "تخثر الجيوب الوريدية الدماغية، التهاب السحايا، انسداد تصريف السائل الدماغي الشوكي (CSF)"
+  ],
+  "pr": [
+   "قد لا تظهر أعراض بصرية مبكرة",
+   "صداع، نوبات قصيرة من خفوت أو فقدان الرؤية، ازدواج الرؤية",
+   "غثيان، تقيؤ، طنين نابض",
+   "يلزم تقييم طبي عاجل، خاصة مع صداع شديد جديد أو تقيؤ أو اضطرابات بصرية متكررة أو أعراض عصبية"
+  ],
+  "dx": [
+   "فحص قرص العصب البصري، فحص المجال البصري، OCT",
+   "قياس ضغط الدم",
+   "غالباً يلزم تصوير الدماغ وتصوير الأوردة",
+   "قد يفكر الفريق الطبي في البزل القطني بعد التصوير عند الاقتضاء"
+  ],
+  "mg": [
+   "يعتمد على السبب الكامن وقد يشمل طب العيون والأعصاب والطوارئ",
+   "يجب تحديد سبب ارتفاع الضغط داخل القحف",
+   "علاج ما يظهر في العين وحده غير كافٍ"
+  ]
+ },
+ "hyperopia": {
+  "ov": "خطأ انكساري يتركّز فيه الضوء خلف الشبكية بدلاً من أن يتركز عليها مباشرة. قد يصعب رؤية الأشياء القريبة بوضوح، وقد تكون الرؤية البعيدة أوضح، حسب درجة طول النظر وقدرة العين على التكيّف.",
+  "ca": [
+   "عدم تطابق بصري: طول محوري أقصر من المتوسط، أو قوة تركيز القرنية والعدسة البلورية مسطحة أكثر من اللازم",
+   "غالباً وراثي (تاريخ عائلي) وموجود منذ الولادة"
+  ],
+  "pr": [
+   "ضبابية الرؤية القريبة",
+   "إجهاد العين وصداع بعد العمل القريب",
+   "الميل إلى إبعاد مادة القراءة",
+   "طول النظر الخفيف قد لا يسبب أعراضاً"
+  ],
+  "dx": [
+   "فحص عين شامل مع اختبار حدة البصر وقياس الانكسار",
+   "عند الأطفال: قطرات موسّعة لإرخاء التكيّف والحصول على قياس دقيق"
+  ],
+  "mg": [
+   "نظارات أو عدسات لاصقة",
+   "قد تُدرَس جراحة الانكسار لبعض البالغين المختارين بعد تقييم كامل، لكنها لا تناسب الجميع",
+   "قد يرتبط طول النظر الكبير عند الأطفال بالحول أو الغمش، لذا فإن تقييم النظر المبكر في الطفولة مهم",
+   "لا يستطيع تطبيق أن يحدد وصفة نظارات موثوقة"
+  ]
+ }
+};
+Object.keys(FULL_EN).forEach(k=>{EN[k].full=FULL_EN[k];AR[k].full=FULL_AR[k];});
+UI.en.sec=['Comprehensive Overview','Causes & Risk Factors','Clinical Presentation','Diagnosis','Management'];
+UI.ar.sec=['نظرة عامة شاملة','الأسباب وعوامل الخطر','الأعراض والعلامات السريرية','التشخيص','العلاج'];
