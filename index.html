@@ -11,7 +11,9 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38b6f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><span data-t="brand"></span></div>
+  <div class="brand"><div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38b6f8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>  <filter id="diplopia" x="-10%" y="-10%" width="120%" height="120%"><feOffset id="dp-off" in="SourceGraphic" dx="0" dy="0" result="o"/><feComponentTransfer in="o" result="oa"><feFuncA type="linear" slope=".5"/></feComponentTransfer><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="oa"/></feMerge></filter>
+  <filter id="ghost3" x="-10%" y="-10%" width="120%" height="120%"><feOffset id="g1" in="SourceGraphic" dx="0" dy="0" result="a"/><feOffset id="g2" in="SourceGraphic" dx="0" dy="0" result="b"/><feOffset id="g3" in="SourceGraphic" dx="0" dy="0" result="c"/><feComponentTransfer in="a" result="a2"><feFuncA type="linear" slope=".35"/></feComponentTransfer><feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope=".35"/></feComponentTransfer><feComponentTransfer in="c" result="c2"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="a2"/><feMergeNode in="b2"/><feMergeNode in="c2"/></feMerge></filter>
+</svg></div><span data-t="brand"></span></div>
   <div class="top-actions"><a href="#conditions" data-t="nav"></a><button id="lang" data-t="toggle"></button></div>
 </header>
 <section class="hero">
