@@ -40,3 +40,7 @@ html[dir=rtl] .info h3{letter-spacing:0;font-size:.8rem}
 .top-actions{display:flex;align-items:center;gap:14px}
 #lang{padding:7px 14px}
 footer{text-align:center;color:var(--muted);font-size:.78rem;padding:0 16px 32px}
+
+.info ul{margin:0;padding-inline-start:20px}
+.info li{font-size:.9rem;line-height:1.55;margin:4px 0}
+.info h3{margin-top:16px}
