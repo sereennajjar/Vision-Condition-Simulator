@@ -88,7 +88,12 @@ function apply(){
   ov2.style.backdropFilter=ov2.style.webkitBackdropFilter=b2;
   ov2.style.maskImage=ov2.style.webkitMaskImage=m2;
   $('badge').textContent=d.n;
-  $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
+  if(d.full){
+    const F=d.full,S=u.sec,ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+    $('info').innerHTML=`<h2>${d.n}</h2><h3>${S[0]}</h3><p>${F.ov}</p><h3>${S[1]}</h3>${ul(F.ca)}<h3>${S[2]}</h3>${ul(F.pr)}<h3>${S[3]}</h3>${ul(F.dx)}<h3>${S[4]}</h3>${ul(F.mg)}`;
+  }else{
+    $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
+  }
 }
 sev.oninput=apply;
 $('lang').onclick=()=>setLang(lang==='ar'?'en':'ar');
