@@ -78,6 +78,30 @@ function apply(){
     b2=`blur(${px(k*10)})`;
     m2='linear-gradient(to top, #000 0%, #000 25%, transparent 75%)';
   }
+  if(mode==='strabismus'){
+    f='url(#diplopia)';$('dp-off').setAttribute('dx',(k*46).toFixed(1));$('dp-off').setAttribute('dy',(k*6).toFixed(1));
+  }
+  if(mode==='blepharitis'){
+    f=`blur(${px(k*1.6)}) brightness(${fx(1+k*.08)}) contrast(${fx(1-k*.08)})`;
+    o=`radial-gradient(ellipse at 50% 20%, rgba(255,255,255,${fx(k*.28)}) 0, transparent 70%)`;
+  }
+  if(mode==='dryeye'){
+    f=`brightness(${fx(1+k*.1)}) contrast(${fx(1-k*.1)})`;b2=`blur(${px(k*6)})`;
+    m2='radial-gradient(ellipse 28% 24% at 30% 40%, #000 0, transparent 100%), radial-gradient(ellipse 22% 30% at 68% 58%, #000 0, transparent 100%), radial-gradient(ellipse 18% 18% at 52% 25%, #000 0, transparent 100%)';
+  }
+  if(mode==='keratoconus'){
+    f=`blur(${px(k*1.2)}) url(#ghost3)`;
+    [[7,4],[-6,-3],[3,-9]].forEach((v,i)=>{const e=$('g'+(i+1));e.setAttribute('dx',(v[0]*k).toFixed(1));e.setAttribute('dy',(v[1]*k).toFixed(1))});
+    o=`linear-gradient(115deg, transparent 40%, rgba(255,255,255,${fx(k*.14)}) 50%, transparent 60%)`;
+  }
+  if(mode==='clare'){
+    f=`blur(${px(k*2)}) brightness(${fx(1+k*.22)}) saturate(${fx(1+k*.2)})`;
+    o=`radial-gradient(circle at 50% 45%, rgba(255,255,255,${fx(k*.3)}) 0, transparent 45%), radial-gradient(ellipse at center, rgba(255,70,70,${fx(k*.12)}) 0%, rgba(215,25,40,${fx(k*.55)}) 100%)`;
+  }
+  if(mode==='opticneuritis'){
+    f=`saturate(${fx(1-k*.75)}) contrast(${fx(1-k*.4)}) brightness(${fx(1-k*.12)}) blur(${px(k*1.5)})`;
+    o=`radial-gradient(circle at 50% 50%, rgba(90,90,95,${fx(.3+k*.6)}) 0 ${(4+k*14).toFixed(1)}%, transparent ${(14+k*26).toFixed(1)}%)`;
+  }
   if(isColor){
     const m=MAT[mode],r=[];
     for(let i=0;i<3;i++)r.push(m[i*3],m[i*3+1],m[i*3+2],0,0);
@@ -88,9 +112,11 @@ function apply(){
   ov2.style.backdropFilter=ov2.style.webkitBackdropFilter=b2;
   ov2.style.maskImage=ov2.style.webkitMaskImage=m2;
   $('badge').textContent=d.n;
-  if(d.full){
-    const F=d.full,S=u.sec,ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-    $('info').innerHTML=`<h2>${d.n}</h2><h3>${S[0]}</h3><p>${F.ov}</p><h3>${S[1]}</h3>${ul(F.ca)}<h3>${S[2]}</h3>${ul(F.pr)}<h3>${S[3]}</h3>${ul(F.dx)}<h3>${S[4]}</h3>${ul(F.mg)}`;
+  const full=d.full||EN[mode].full;
+  if(full){
+    const F=full,S=u.sec,ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+    const blk=(t,h)=>h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
+    $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg);
   }else{
     $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
   }
