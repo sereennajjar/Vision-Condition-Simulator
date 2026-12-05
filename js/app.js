@@ -1,6 +1,6 @@
 const MAT={protan:[.567,.433,0,.558,.442,0,0,.242,.758],deutan:[.625,.375,0,.7,.3,0,0,.3,.7],tritan:[.95,.05,0,0,.433,.567,0,.475,.525]};
 const $=id=>document.getElementById(id);
-const scene=$('scene'),ov=$('ov'),sev=$('sev'),cam=$('cam'),pic=$('pic');
+const scene=$('scene'),ov=$('ov'),ov2=$('ov2'),sev=$('sev'),cam=$('cam'),pic=$('pic');
 let mode='normal',stream=null,facing='environment',lang='ar';
 try{lang=localStorage.getItem('lang')||'ar'}catch(e){}
 
@@ -23,7 +23,7 @@ function apply(){
   $('pct').textContent=(isColor?100:sev.value)+'%';
   $('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
-  let f='none',o='none';
+  let f='none',o='none',b2='none',m2='none';
   if(mode==='myopia')f=`blur(${(k*14).toFixed(1)}px)`;
   if(mode==='cataract'){
     f=`blur(${(k*4).toFixed(1)}px) sepia(${(k*.75).toFixed(2)}) contrast(${(1-k*.35).toFixed(2)}) brightness(${(1+k*.12).toFixed(2)}) saturate(${(1-k*.4).toFixed(2)})`;
@@ -31,6 +31,53 @@ function apply(){
   }
   if(mode==='glaucoma'){const c=75-k*62,e=c+14;o=`radial-gradient(ellipse at center, transparent ${c}%, rgba(0,0,0,.98) ${e}%)`}
   if(mode==='macular'){const r=10+k*24;o=`radial-gradient(circle at center, rgba(8,4,2,${.55+k*.45}) 0%, rgba(8,4,2,${.5+k*.5}) ${r*.6}%, transparent ${r+14}%)`}
+
+  const fx=(v)=>v.toFixed(2),px=(v)=>v.toFixed(1)+'px';
+  if(mode==='dr'){
+    f=`blur(${px(k*2.5)}) contrast(${fx(1-k*.15)})`;
+    const a=fx(.35+k*.55),sp=(x,y,r)=>`radial-gradient(circle at ${x}% ${y}%, rgba(40,5,5,${a}) 0 ${r*.5}%, transparent ${r}%)`;
+    o=[sp(30,40,9),sp(62,30,10),sp(48,58,12),sp(72,66,9),sp(22,70,8),sp(80,42,7),sp(40,24,6)].join(',');
+  }
+  if(mode==='ntg'){
+    f=`brightness(${fx(1-k*.1)})`;
+    const c=82-k*52;
+    o=`linear-gradient(to bottom, rgba(0,0,0,${fx(k*.75)}) 0%, transparent 40%), radial-gradient(ellipse 90% 80% at 50% 55%, transparent ${c}%, rgba(0,0,0,.88) ${c+24}%)`;
+  }
+  if(mode==='amblyopia'){
+    b2=`blur(${px(k*9)}) saturate(.8)`;
+    m2='linear-gradient(to right, transparent 47%, #000 53%)';
+  }
+  if(mode==='allergic'){
+    f=`blur(${px(k*1.8)}) saturate(${fx(1+k*.25)}) brightness(${fx(1+k*.08)})`;
+    o=`radial-gradient(ellipse at center, rgba(255,60,60,${fx(k*.1)}) 0%, rgba(220,30,40,${fx(k*.5)}) 100%)`;
+  }
+  if(mode==='foreign'){
+    f=`blur(${px(k*1.2)}) brightness(${fx(1+k*.12)})`;
+    o=`radial-gradient(circle at 44% 50%, rgba(30,20,10,${fx(.5+k*.5)}) 0 2.2%, transparent 3.6%), radial-gradient(circle at 44% 50%, rgba(255,255,255,${fx(k*.4)}) 0, transparent 24%)`;
+    b2=`blur(${px(k*7)})`;
+    m2='radial-gradient(circle at 44% 50%, #000 0 10%, transparent 30%)';
+  }
+  if(mode==='hzo'){
+    f=`blur(${px(k*2.2)}) brightness(${fx(1+k*.18)}) saturate(${fx(1+k*.2)})`;
+    o=`linear-gradient(to bottom, rgba(210,40,50,${fx(k*.5)}) 0%, rgba(210,40,50,${fx(k*.15)}) 55%, rgba(255,255,255,${fx(k*.2)}) 100%)`;
+  }
+  if(mode==='rao'){
+    const cov=k*100;
+    if(cov>0)o=`linear-gradient(to top, #000 ${cov.toFixed(1)}%, rgba(0,0,0,0) ${(cov<100?cov+6:100).toFixed(1)}%)`;
+  }
+  if(mode==='pvd'){
+    f=`blur(${px(k*.4)})`;
+    const a=fx(.25+k*.55),fl=(x,y,w,h,r)=>`radial-gradient(ellipse ${w}% ${h}% at ${x}% ${y}%, rgba(25,25,25,${a}) 0, transparent 100%)`;
+    o=[fl(35,42,3.2,1.4),fl(55,60,2.4,3.4),fl(68,35,4,1.1),fl(25,66,1.6,2.8),fl(48,28,2.2,1.2),`radial-gradient(ellipse 2% 14% at 4% 45%, rgba(255,255,255,${fx(k*.75)}) 0, transparent 100%)`].join(',');
+  }
+  if(mode==='papilledema'){
+    f=`blur(${px(k*2.5)}) brightness(${fx(1-k*.25)}) contrast(${fx(1-k*.15)})`;
+    o=`radial-gradient(ellipse 9% 14% at 30% 55%, rgba(0,0,0,${fx(.4+k*.5)}) 0 55%, transparent 100%), radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,${fx(k*.55)}) 100%)`;
+  }
+  if(mode==='hyperopia'){
+    b2=`blur(${px(k*10)})`;
+    m2='linear-gradient(to top, #000 0%, #000 25%, transparent 75%)';
+  }
   if(isColor){
     const m=MAT[mode],r=[];
     for(let i=0;i<3;i++)r.push(m[i*3],m[i*3+1],m[i*3+2],0,0);
@@ -38,6 +85,8 @@ function apply(){
     $('m-'+mode).setAttribute('values',r.join(' '));f=`url(#${mode})`;
   }
   scene.style.filter=f;ov.style.background=o;
+  ov2.style.backdropFilter=ov2.style.webkitBackdropFilter=b2;
+  ov2.style.maskImage=ov2.style.webkitMaskImage=m2;
   $('badge').textContent=d.n;
   $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
 }
