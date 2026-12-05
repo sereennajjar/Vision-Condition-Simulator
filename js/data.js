@@ -560,3 +560,199 @@ const FULL_AR={
 Object.keys(FULL_EN).forEach(k=>{EN[k].full=FULL_EN[k];AR[k].full=FULL_AR[k];});
 UI.en.sec=['Comprehensive Overview','Causes & Risk Factors','Clinical Presentation','Diagnosis','Management'];
 UI.ar.sec=['نظرة عامة شاملة','الأسباب وعوامل الخطر','الأعراض والعلامات السريرية','التشخيص','العلاج'];
+
+
+// Hadeel's 10 conditions (Top_10_Optometry_Conditions). Overlapping modes get this text instead of the old one.
+// New modes get a simulation filter in app.js. Arabic text falls back to English until translated.
+const HAD={
+ "myopia": {
+  "full": {
+   "ov": "Light rays entering the eye from distant objects focus in front of the retina rather than directly on its surface. This occurs either due to excessive axial elongation of the eyeball (Axial Myopia) or increased refractive power of the cornea or crystalline lens (Refractive Myopia).",
+   "ca": [
+    "Genetic predisposition (having one or both parents with myopia significantly increases risk).\n• Environmental and behavioral factors: prolonged near work (screens, reading) and limited outdoor sunlight exposure during childhood.\n• In severe cases (Pathological Myopia), progressive scleral stretching causes chorioretinal thinning and degeneration."
+   ],
+   "pr": [
+    "Blurred and indistinct vision when viewing distant objects (e.g., whiteboards, road signs, television).\n• Clear and sharp vision for near tasks (reading, smartphone use).\n• Frequent squinting to improve visual acuity via the pinhole effect.\n• Eye strain and mild headaches after prolonged distance focusing."
+   ],
+   "vi": "Distant objects appear out-of-focus and blurry with overlapping letter edges and halos around lights at night, whereas near objects remain crisp and completely clear.",
+   "dx": [],
+   "mg": [
+    "Optical Correction: Spectacles or contact lenses with concave (minus) lenses to diverge incoming light rays onto the retina.\n• Myopia Control: Low-dose atropine eye drops, overnight Orthokeratology (Ortho-K) lenses, or peripheral defocus spectacles/contact lenses.\n• Refractive Surgery (for adults with stable prescriptions): LASIK, SMILE, or Implantable Collamer Lens (ICL)."
+   ]
+  }
+ },
+ "strabismus": {
+  "full": {
+   "ov": "An ocular alignment disorder in which one eye fixates on a target while the fellow eye deviates inward (Esotropia), outward (Exotropia), or vertically (Hypertropia/Hypotropia). This prevents binocular fusion in the visual cortex, leading to sensory suppression or diplopia.",
+   "ca": [
+    "Uncorrected refractive errors (especially high hyperopia triggering excessive accommodative convergence in Accommodative Esotropia).\n• Neuromuscular dysfunction of the extraocular muscles.\n• Severe unilateral vision deprivation (Sensory Strabismus) such as congenital cataract or corneal opacity.\n• Neurological or systemic conditions (Cranial Nerve III, IV, or VI palsies, thyroid eye disease, or head trauma)."
+   ],
+   "pr": [
+    "Noticeable misalignment of one eye (constant or intermittent, often worsening with fatigue or daydreaming).\n• Double vision (Diplopia), particularly in acute or adult-onset cases.\n• Closing or covering one eye in bright sunlight.\n• Abnormal head posture (head tilt or face turn) to compensate for misalignment and minimize diplopia.\n• Reduced depth perception and impaired stereopsis (3D vision)."
+   ],
+   "vi": "In acquired cases, the patient perceives two overlapping or separated images of a single object (diplopia). In childhood-onset cases, the brain suppresses the deviating eye's image, resulting in loss of 3D depth perception (monocular viewing).",
+   "dx": [],
+   "mg": [
+    "Full refractive correction with spectacles (primary treatment for accommodative esotropia).\n• Amblyopia therapy when present, using occlusion patching or atropine penalization.\n• Optical prisms incorporated into glasses to align visual images.\n• Vision therapy exercises for specific conditions such as convergence insufficiency.\n• Extraocular muscle surgery to restore mechanical balance and ocular alignment."
+   ]
+  },
+  "n": [
+   "Strabismus (eye misalignment)",
+   "الحول (Strabismus)"
+  ]
+ },
+ "blepharitis": {
+  "full": {
+   "ov": "Chronic, recurrent inflammation of the eyelid margins along the eyelash follicles. It is classified into anterior blepharitis (affecting eyelid skin and lashes) and posterior blepharitis (driven by Meibomian Gland Dysfunction – MGD), which destabilizes the tear film lipid layer and accelerates tear evaporation.",
+   "ca": [
+    "Overgrowth of normal eyelid skin bacteria (such as Staphylococcus species).\n• Blockage of the meibomian glands and altered lipid secretion viscosity.\n• Associated dermatological conditions including Seborrheic Dermatitis and Ocular Rosacea.\n• Infestation of eyelash follicles by Demodex mites."
+   ],
+   "pr": [
+    "Red, swollen, itchy, or burning eyelid margins.\n• Greasy scales or dry, dandruff-like crusts clinging to the base of the eyelashes (worst upon waking).\n• Gritty, foreign-body sensation and reflex tearing.\n• Eyelash loss (Madarosis) or misdirected lash growth (Trichiasis) in chronic, untreated cases."
+   ],
+   "vi": "Baseline visual acuity remains intact, but patients experience frequent fluctuating vision (clearing momentarily after blinking, then blurring again) accompanied by mild glare and light scatter due to an unstable tear film.",
+   "dx": [],
+   "mg": [
+    "Daily Lid Hygiene: Warm compresses for 5–10 minutes to liquefy hardened secretions, followed by gentle lid massage and cleansing with dedicated eyelid scrubs.\n• Preservative-free artificial tears to relieve secondary dry eye symptoms.\n• Topical antibiotic ointments/drops (Erythromycin, Azithromycin) or oral tetracyclines (Doxycycline) for severe posterior disease.\n• Avoiding eye makeup during acute inflammatory flare-ups."
+   ]
+  },
+  "n": [
+   "Blepharitis",
+   "التهاب حواف الجفن (Blepharitis)"
+  ]
+ },
+ "dryeye": {
+  "full": {
+   "ov": "A multifactorial disorder of the ocular surface and tear film caused by reduced aqueous tear production (Aqueous-Deficient) or excessive tear evaporation (Evaporative). This leads to tear hyperosmolarity, ocular surface inflammation, and microscopic epithelial damage to the cornea and conjunctiva.",
+   "ca": [
+    "Advancing age and hormonal changes (particularly in postmenopausal women).\n• Prolonged digital screen use, which reduces spontaneous blink rate by up to 50%.\n• Meibomian Gland Dysfunction (MGD) and chronic blepharitis.\n• Environmental triggers (dry air, air conditioning, wind, smoke) and systemic medications (antihistamines, antidepressants, isotretinoin).\n• Autoimmune systemic diseases such as Sjögren's syndrome and rheumatoid arthritis."
+   ],
+   "pr": [
+    "Burning, stinging, itching, and a gritty or sandy sensation in the eyes.\n• Ocular redness and rapid visual fatigue during reading or digital screen use.\n• Paradoxical reflex tearing triggered by surface irritation.\n• Light sensitivity (Photophobia) and contact lens intolerance.\n• Intermittent blurry vision that temporarily clears after blinking or instilling lubricating drops."
+   ],
+   "vi": "Annoying visual fluctuation: text and objects appear clear immediately after a blink, then blur or break up within seconds as the tear film ruptures (rapid Tear Film Breakup Time), accompanied by increased glare sensitivity.",
+   "dx": [],
+   "mg": [
+    "First-Line Therapy: Lubricating artificial tears (preferably preservative-free) and nighttime lubricating gels or ointments.\n• Treating Underlying Causes: Warm compresses, MGD management, and visual ergonomics (20-20-20 rule).\n• Topical Anti-inflammatory Medications: Cyclosporine, Lifitegrast, or short-term topical corticosteroids.\n• Punctal plugs to block tear drainage and retain natural tears on the ocular surface."
+   ]
+  },
+  "n": [
+   "Dry eye disease",
+   "جفاف العين (Dry Eye)"
+  ]
+ },
+ "keratoconus": {
+  "full": {
+   "ov": "A progressive, non-inflammatory ectatic corneal disease in which weakened stromal collagen cross-links cause gradual thinning of the cornea (typically central or inferotemporal) and forward conical protrusion, inducing severe irregular astigmatism and progressive myopia.",
+   "ca": [
+    "Genetic predisposition (typically presenting in adolescence or early twenties and progressing into the thirties).\n• Chronic, vigorous eye rubbing, which is the strongest mechanical risk factor for disease progression.\n• Strong association with chronic ocular allergy (Vernal Keratoconjunctivitis) and certain connective tissue or genetic disorders."
+   ],
+   "pr": [
+    "Progressive, rapid decline in visual acuity requiring frequent spectacle prescription updates without achieving crisp vision.\n• Halos, glare, starbursts, and monocular ghosting or multiple images (Monocular Polyopia), especially at night.\n• Heightened light sensitivity and chronic ocular irritation."
+   ],
+   "vi": "Complex optical distortion (irregular astigmatism): letters and point light sources appear smeared, stretched, or duplicated with overlapping ghost images and radiating starburst streaks that standard glasses cannot fully correct.",
+   "dx": [],
+   "mg": [
+    "Halting Progression: Corneal Collagen Cross-Linking (CXL) using riboflavin (Vitamin B2) and UV-A light to strengthen stromal collagen fibers.\n• Visual Rehabilitation: Glasses in very early stages, transitioning to Rigid Gas Permeable (RGP), hybrid, or Scleral contact lenses to vault over the irregular cornea.\n• Intracorneal ring segments (Intacs) to flatten the cone, or corneal transplantation (Keratoplasty) in advanced scarred stages."
+   ]
+  },
+  "n": [
+   "Keratoconus",
+   "القرنية المخروطية (Keratoconus)"
+  ]
+ },
+ "clare": {
+  "full": {
+   "ov": "An acute, sterile (non-infectious) inflammatory reaction of the cornea and conjunctiva triggered by bacterial endotoxins trapped beneath a contact lens—most commonly during overnight wear—resulting in conjunctival vasodilation and peripheral subepithelial corneal infiltrates without an overlying epithelial defect.",
+   "ca": [
+    "Sleeping in contact lenses (extended/overnight wear), which induces corneal hypoxia and halts post-lens tear exchange.\n• Tight-fitting or poorly moving contact lenses that trap metabolic debris and bacterial toxins.\n• Colonization of the lens surface or storage case by Gram-negative bacteria (e.g., Pseudomonas aeruginosa, Haemophilus influenzae)."
+   ],
+   "pr": [
+    "Waking up from sleep with sudden, severe ocular pain, burning, and marked redness (typically unilateral).\n• Profuse tearing, intense photophobia, and involuntary eyelid spasm (blepharospasm).\n• Complete inability to tolerate contact lens wear."
+   ],
+   "vi": "Central visual acuity usually remains intact because corneal infiltrates are peripheral, but the patient experiences mild haziness from excessive tearing alongside severe light sensitivity and painful glare.",
+   "dx": [],
+   "mg": [
+    "Immediate discontinuation of contact lens wear until complete resolution, with slit-lamp examination to rule out infectious microbial keratitis.\n• Preservative-free lubricating drops to soothe the ocular surface.\n• Prophylactic topical antibiotics and occasionally a mild topical steroid under close supervision once epithelial integrity is confirmed.\n• Refitting with higher oxygen-transmissible lenses, strict avoidance of overnight wear, and replacing lenses and cases."
+   ]
+  },
+  "n": [
+   "Contact lens red eye (CLARE)",
+   "احمرار العين الحاد بسبب العدسات (CLARE)"
+  ]
+ },
+ "cataract": {
+  "full": {
+   "ov": "Progressive opacification of the normally transparent crystalline lens caused by protein aggregation and hydration changes within lens fibers. Subtypes include Nuclear (central yellowing and hardening), Cortical (spoke-like peripheral opacities), and Posterior Subcapsular (PSC, plaque-like opacity near the visual axis causing severe glare).",
+   "ca": [
+    "Natural aging (the most common cause due to cumulative oxidative stress on lens proteins).\n• Chronic ultraviolet (UV) radiation exposure and smoking.\n• Systemic diabetes mellitus or prolonged systemic/topical corticosteroid use (strongly linked to PSC cataracts).\n• Ocular trauma, uveitis, or congenital factors."
+   ],
+   "pr": [
+    "Painless, gradual clouding or blurring of vision (like looking through a foggy or dusty window).\n• Faded, yellowed colors and reduced contrast sensitivity.\n• Severe glare and halos around headlights at night, making night driving difficult.\n• Temporary improvement in near vision ('Second Sight') in nuclear cataracts due to increased lens refractive index."
+   ],
+   "vi": "Images look washed out, hazy, and dimmed as if viewed through a yellowish foggy film, with intense light scatter (glare) and markedly reduced contrast in both dim and very bright lighting.",
+   "dx": [],
+   "mg": [
+    "Early Stages: Updating spectacle prescriptions, increasing reading illumination, and wearing anti-glare sunglasses.\n• Definitive Surgical Treatment (when cataracts impair daily activities): Phacoemulsification ultrasound extraction of the cloudy lens followed by implantation of a clear Intraocular Lens (IOL)."
+   ]
+  }
+ },
+ "glaucoma": {
+  "full": {
+   "ov": "A chronic, progressive optic neuropathy characterized by gradual apoptosis of retinal ganglion cells and optic disc cupping. It is typically associated with impaired aqueous humor outflow through the trabecular meshwork and elevated intraocular pressure (IOP), despite an anatomically open anterior chamber angle.",
+   "ca": [
+    "Increased resistance to aqueous humor outflow within the trabecular meshwork raising IOP beyond the optic nerve head's tolerance.\n• Key Risk Factors: Age over 40–60 years, positive family history of glaucoma, African ancestry, high myopia, thin central corneal thickness (CCT), and diabetes."
+   ],
+   "pr": [
+    "Known as the 'Silent Thief of Sight' because it is completely painless and asymptomatic in early-to-moderate stages.\n• Gradual, unnoticed loss of peripheral visual field, classically starting as arcuate scotomas.\n• Advanced stages: severe constriction of the visual field ('Tunnel Vision') followed by central vision loss if untreated."
+   ],
+   "vi": "Initially, vision appears completely normal because the brain fills in peripheral blind spots. As nerve fiber loss progresses, peripheral surroundings fade away until the patient sees as if looking through a narrow tube (Tunnel Vision), with central sharpness preserved until late stages.",
+   "dx": [],
+   "mg": [
+    "Primary goal is lowering IOP to halt further optic nerve damage (existing vision loss is irreversible):\n• Topical IOP-lowering eye drops: Prostaglandin analogs (Latanoprost), beta-blockers (Timolol), carbonic anhydrase inhibitors, or alpha-agonists.\n• Laser Therapy: Selective Laser Trabeculoplasty (SLT) to enhance aqueous drainage.\n• Surgery: Trabeculectomy or glaucoma drainage implants (tube shunts) for refractory cases."
+   ]
+  }
+ },
+ "macular": {
+  "full": {
+   "ov": "Degenerative deterioration of the macula, the central retina responsible for sharp straight-ahead vision. It presents as Dry AMD (accumulation of yellow subretinal deposits called drusen and retinal pigment epithelium atrophy) or Wet/Neovascular AMD (abnormal choroidal neovascularization leaking fluid and blood under the macula).",
+   "ca": [
+    "Advancing age (the leading cause of central vision loss in adults over 55–60 years).\n• Cigarette smoking (doubles to triples disease risk).\n• Genetic susceptibility, cumulative UV/blue light exposure, hypertension, obesity, and low dietary antioxidant intake."
+   ],
+   "pr": [
+    "Blurred, gray, or dark blind spot in the center of the visual field (Central Scotoma).\n• Distortion of straight lines appearing wavy or bent (Metamorphopsia), such as door frames or lines of text.\n• Severe difficulty reading, recognizing faces, and driving, while peripheral navigation vision remains intact."
+   ],
+   "vi": "Peripheral surroundings remain clear, but a blurry or dark smudge sits directly in the center of vision—obscuring faces or words being read—while straight edges appear noticeably warped and wavy.",
+   "dx": [],
+   "mg": [
+    "Dry AMD: No cure reverses tissue atrophy, but AREDS2 antioxidant/mineral supplements (Vitamins C & E, zinc, copper, lutein, zeaxanthin) slow intermediate progression; complement inhibitors are used for select geographic atrophy cases.\n• Wet AMD: Intravitreal Anti-VEGF injections (Ranibizumab, Aflibercept, Faricimab) to halt neovascular leakage and preserve vision.\n• Low vision rehabilitation using optical and electronic magnifiers."
+   ]
+  }
+ },
+ "opticneuritis": {
+  "full": {
+   "ov": "Acute inflammatory demyelination of the optic nerve fibers, disrupting action potential conduction from the retina to the visual cortex. It is strongly associated with Multiple Sclerosis (MS) and other autoimmune demyelinating disorders.",
+   "ca": [
+    "Autoimmune demyelinating diseases, predominantly Multiple Sclerosis (MS) or Neuromyelitis Optica (NMO).\n• Post-viral or bacterial infections (measles, mumps, Lyme disease, severe sinusitis).\n• Idiopathic cases with no identifiable systemic trigger."
+   ],
+   "pr": [
+    "Acute, rapid monocular vision loss progressing over hours to a few days.\n• Retrobulbar eye pain that characteristically worsens with eye movement.\n• Marked loss of color saturation, especially red objects appearing washed-out or pinkish (Red Desaturation).\n• Relative Afferent Pupillary Defect (RAPD) and a central visual field scotoma."
+   ],
+   "vi": "Vision in the affected eye appears dimmed and centrally washed-out as if brightness were turned down, with faded colors (especially reds) and temporary worsening of blur during exercise or elevated body temperature (Uhthoff's phenomenon).",
+   "dx": [],
+   "mg": [
+    "High-dose intravenous corticosteroids (IV Methylprednisolone) to accelerate visual recovery and reduce acute nerve inflammation, followed by an oral steroid taper.\n• Brain and orbital MRI to evaluate demyelinating white-matter lesions and initiate disease-modifying MS therapy when indicated.\n• Regular follow-up of visual acuity, color vision, and visual fields."
+   ]
+  },
+  "n": [
+   "Optic neuritis",
+   "التهاب العصب البصري (Optic Neuritis)"
+  ]
+ }
+};
+Object.keys(HAD).forEach(k=>{
+  const h=HAD[k];
+  if(!EN[k]){EN[k]={n:h.n[0],cause:'',sym:'',see:''};AR[k]={n:h.n[1],cause:'',sym:'',see:''};}
+  EN[k].full=h.full;AR[k].full=null;
+});
+UI.en.vi='How Vision Looks';UI.ar.vi='كيف تبدو الرؤية';
