@@ -1,13 +1,13 @@
 // Content for each condition. Edit text here.
 const EN = {
-  normal:{n:'Normal vision',cause:'A healthy eye focuses light sharply on the retina, and the brain combines both eyes into a clear, colorful picture.',sym:'Sharp detail, full field of view and accurate color.',see:'Have an eye exam every 1–2 years, even if your vision feels fine.'},
+  normal:{n:'Normal vision',cause:'A healthy eye focuses light sharply onto the retina while three cone photoreceptor classes (L, M, and S cones) work in balance with rod cells and visual pathways to perceive fine detail, motion, and accurate color across varying lighting.',sym:'Crisp focus, full central and peripheral visual field, strong contrast sensitivity, and accurate color discrimination.',see:'Have a comprehensive eye exam every 1–2 years (or as advised by your eye care professional), even if your vision feels clear and normal.'},
   myopia:{n:'Myopia (short-sightedness)',cause:'The eye is too long, or the cornea is too curved, so light focuses in front of the retina. Linked to genetics and heavy near work.',sym:'Distant objects look blurry while near objects stay clear. Squinting and headaches are common.',see:'If you need to squint to see the board or read signs, or your vision keeps changing. Glasses or lenses correct myopia.'},
   cataract:{n:'Cataract',cause:'The natural lens becomes cloudy, usually with age, but also from diabetes, steroids, injury, or UV exposure.',sym:'Cloudy, hazy, or yellowed vision, faded colors, glare around lights, and poor night vision.',see:'As soon as vision becomes cloudy or glare affects daily life. Surgery to replace the lens is very effective.'},
   glaucoma:{n:'Glaucoma',cause:'Damage to the optic nerve, often linked to high eye pressure. Peripheral vision is lost first.',sym:'Tunnel vision as side vision slowly disappears. Early stages usually have no symptoms, which is why it is called the silent thief of sight.',see:'Regular eye exams are key, especially with a family history, diabetes, or age over 40. Sudden eye pain with halos and nausea is an emergency.'},
   macular:{n:'Macular degeneration (AMD)',cause:'Damage to the macula, the central part of the retina, mostly age related. Risk is higher with smoking and family history.',sym:'A dark or blurry spot in the center of vision, with wavy lines. Side vision stays normal, but reading and faces become hard.',see:'As soon as you notice central blur or wavy lines. Early treatment can slow some types.'},
-  protan:{n:'Red-green color blindness (protan)',cause:'Missing or faulty red-sensitive cones. It is inherited and mostly affects males.',sym:'Reds look darker and dull, and red and green are easily confused.',see:'A color vision test is worth doing before choosing careers that depend on color. There is no cure, but special lenses and apps can help.'},
-  deutan:{n:'Red-green color blindness (deutan)',cause:'Missing or faulty green-sensitive cones. It is the most common form and is inherited.',sym:'Greens look beige or brownish, and reds, greens and browns blur together.',see:'If you notice trouble telling colors apart, ask for a color vision test. There is no cure, but tools can help.'},
-  tritan:{n:'Blue-yellow color blindness (tritan)',cause:'Missing or faulty blue-sensitive cones. It is rare. It can be inherited, or acquired from disease, medication, or aging.',sym:'Blues and greens are confused, and yellows and pinks look washed out.',see:'If color vision changes suddenly, since acquired changes can signal another eye or health problem.'},
+  protan:{n:'Red-green color blindness (protan)',cause:'Reduced sensitivity (protanomaly) or absence (protanopia) of long-wavelength-sensitive (L) cones in the retina, typically inherited via the X chromosome and affecting males more often.',sym:'Reds look darker, dimmer, and less bright, while red, green, brown, and dark gray hues are easily confused or merge together.',see:'Consider a color vision test early—especially before choosing color-critical careers or driving tasks—and use clear labels, contrast, and assistive tools.'},
+  deutan:{n:'Red-green color blindness (deutan)',cause:'Reduced sensitivity (deuteranomaly) or absence (deuteranopia) of medium-wavelength-sensitive (M) cones; the most common inherited color vision deficiency.',sym:'Greens often look beige, olive, or brownish, and red, green, and brown shades blur together, while red brightness stays closer to normal than in protan.',see:'Ask for a color vision test if you notice trouble separating color-coded information, and rely on shapes, patterns, contrast, and text labels rather than color alone.'},
+  tritan:{n:'Blue-yellow color blindness (tritan)',cause:'Reduced sensitivity (tritanomaly) or absence (tritanopia) of short-wavelength-sensitive (S) cones; rare compared to red-green deficiencies, and either inherited or acquired from eye disease, medications, or aging.',sym:'Blues and greens are confused, while yellows, pinks, and light purples look pale, washed out, or shifted toward gray or white.',see:'Get a prompt eye exam if color perception changes suddenly or in one eye, as acquired shifts can signal another ocular or general health issue.'},
   dr:{n:'Diabetic retinopathy',cause:'High blood sugar damages the tiny blood vessels in the retina. Fluid can leak into the macula and cause swelling (diabetic macular edema).',sym:'Early on there may be no symptoms. Later: blurred or fluctuating vision, floaters, dark spots and trouble reading.',see:'People with diabetes need regular retinal screening even when vision seems normal. See a doctor urgently for sudden vision changes, a sudden rise in floaters, or a dark area in your vision.'},
   ntg:{n:'Normal-tension glaucoma',cause:'The optic nerve slowly degenerates even though eye pressure measures in the normal range. Reduced blood flow to the nerve, family history and low night-time blood pressure play a role.',sym:'Painless, with no early symptoms. Side vision slowly narrows, and central vision is often affected later.',see:'A normal pressure reading does not rule out glaucoma. Keep your scheduled reviews and get checked promptly for any new or sudden visual change.'},
   amblyopia:{n:'Amblyopia (lazy eye)',cause:'During childhood the brain does not develop normal vision for one eye, often because of a squint, a big difference in prescription between the eyes, or something blocking vision such as a congenital cataract.',sym:'Reduced vision in one eye, poor depth perception, squinting, closing one eye or tilting the head. A child often does not realize anything is wrong. This simulation blurs one half of the view to show a weaker eye.',see:'Children should have vision screening even if they say they see fine. Treatment (glasses, patching or drops) works best in childhood.'},
@@ -21,14 +21,14 @@ const EN = {
 };
 
 const AR = {
-  normal:{n:'نظر طبيعي',cause:'العين السليمة تركّز الضوء بدقة على الشبكية، والدماغ يدمج صورة العينين في صورة واضحة وملوّنة.',sym:'تفاصيل حادّة، مجال رؤية كامل، وألوان دقيقة.',see:'افحص نظرك كل سنة أو سنتين حتى لو شايف كويس.'},
+  normal:{n:'نظر طبيعي (Normal vision)',cause:'العين السليمة تركّز الأشعة الضوئية بدقة على الشبكية، وتعمل الخلايا المخروطية الثلاث (L وM وS) مع الخلايا العصوية والمسارات البصرية بتوازن لتمييز التفاصيل الدقيقة والألوان والتباين في مختلف ظروف الإضاءة.',sym:'وضوح وتفاصيل حادة، مجال رؤية كامل في المركز والأطراف، تباين لوني واضح، وإدراك متوازن للألوان.',see:'افحص نظرك فحصاً شاملاً كل 1–2 سنة (أو حسب توصية أخصائي أو طبيب العيون) حتى لو كنت ترى بوضوح.'},
   myopia:{n:'قصر النظر (Myopia)',cause:'العين أطول من الطبيعي أو القرنية أكثر تحدّباً، فيتركّز الضوء أمام الشبكية. للوراثة والعمل القريب الطويل دور.',sym:'الأشياء البعيدة تبدو ضبابية والقريبة واضحة. التحويش بالعين والصداع شائعان.',see:'إذا بتحوّش لتشوف السبورة أو اللافتات، أو نظرك بتغيّر باستمرار. النظارات أو العدسات تصحّح الحالة.'},
   cataract:{n:'السادّ / المياه البيضاء (Cataract)',cause:'عدسة العين الطبيعية بتصير معتمة، غالباً مع العمر، وأحياناً بسبب السكري أو الكورتيزون أو الإصابات أو الأشعة فوق البنفسجية.',sym:'رؤية غائمة أو مائلة للأصفر، باهتة الألوان، وهجٌ حول الأضواء، وضعف الرؤية ليلاً.',see:'عندما تؤثر الغشاوة على حياتك اليومية. جراحة استبدال العدسة فعّالة جداً.'},
   glaucoma:{n:'الزرق / الجلوكوما (Glaucoma)',cause:'تلف في العصب البصري غالباً مع ارتفاع ضغط العين. الرؤية الجانبية بتضيع أولاً.',sym:'رؤية نفقية مع اختفاء بطيء للرؤية المحيطية. غالباً بلا أعراض في البداية، ولهذا يسمّونه «سارق البصر الصامت».',see:'الفحص الدوري مهم، خاصة مع تاريخ عائلي أو سكري أو عمر فوق الأربعين. ألم مفاجئ بالعين مع هالات وغثيان يحتاج طوارئ.'},
   macular:{n:'التنكس البقعي (AMD)',cause:'تلف في البقعة الصفراء، مركز الشبكية، غالباً مع التقدم بالعمر. التدخين والوراثة يزيدان الخطر.',sym:'بقعة معتمة أو ضبابية في مركز الرؤية مع خطوط متموجة. الرؤية الجانبية سليمة لكن القراءة والوجوه صعبة.',see:'فور ملاحظة ضبابية مركزية أو خطوط متموجة. العلاج المبكر يبطّئ بعض الأنواع.'},
-  protan:{n:'عمى الألوان الأحمر-الأخضر (Protan)',cause:'نقص أو خلل في المخاريط الحساسة للأحمر. وراثي ويصيب الذكور أكثر.',sym:'الأحمر يبدو داكناً وباهتاً، ويسهل الخلط بين الأحمر والأخضر.',see:'يُفضّل فحص الألوان قبل اختيار مهن تعتمد عليها. لا علاج، لكن هناك عدسات وتطبيقات مساعدة.'},
-  deutan:{n:'عمى الألوان الأحمر-الأخضر (Deutan)',cause:'نقص أو خلل في المخاريط الحساسة للأخضر. أشيع أنواع عمى الألوان وراثي.',sym:'الأخضر يبدو بيجاً أو بنياً، وتتداخل الأحمر والأخضر والبني.',see:'إذا لاحظت صعوبة بالتمييز بين الألوان اطلب فحص رؤية الألوان. لا علاج لكن توجد وسائل مساعدة.'},
-  tritan:{n:'عمى الألوان الأزرق-الأصفر (Tritan)',cause:'نقص أو خلل في المخاريط الحساسة للأزرق. نادر، وقد يكون وراثياً أو مكتسباً بسبب مرض أو دواء أو العمر.',sym:'يختلط الأزرق بالأخضر، ويبدو الأصفر والوردي باهتين.',see:'إذا تغيّرت رؤية الألوان فجأة، فقد يدل ذلك على مشكلة بالعين أو الصحة العامة.'},
+  protan:{n:'عمى الألوان الأحمر–الأخضر: النمط البروتاني (Protan)',cause:'نقص أو خلل جزئي (Protanomaly) أو غياب (Protanopia) في الخلايا المخروطية الحساسة للأطوال الموجية الطويلة (مخاريط L المسؤولة عن الطيف الأحمر)، وهو غالباً وراثي مرتبط بالكروموسوم X وأكثر شيوعاً لدى الذكور.',sym:'يبدو اللون الأحمر أغمق وأقل سطوعاً وباهتاً، وتختلط درجات الأحمر والأخضر والبني والرمادي الداكن بسهولة.',see:'يُفضّل إجراء فحص رؤية الألوان مبكراً خصوصاً قبل اختيار مهن تعتمد على الألوان، والاستعانة بالرموز والتسميات الواضحة وأدوات الإتاحة المساعدة.'},
+  deutan:{n:'عمى الألوان الأحمر–الأخضر: النمط الديوتاني (Deutan)',cause:'نقص أو خلل جزئي (Deuteranomaly) أو غياب (Deuteranopia) في الخلايا المخروطية الحساسة للأطوال الموجية المتوسطة (مخاريط M المسؤولة عن الطيف الأخضر)، وهو أشيع أنواع عمى الألوان وغالباً وراثي.',sym:'يبدو الأخضر غالباً مائلاً إلى البيج أو الزيتوني أو البني، وتتداخل درجات الأحمر والأخضر والبني، مع بقاء سطوع الأحمر أقرب للطبيعي مقارنة بالنمط البروتاني.',see:'اطلب فحص رؤية الألوان إذا لاحظت صعوبة في التمييز بين الألوان أو قراءة المؤشرات الملوّنة، واعتمد على التباين والرموز والنصوص بدلاً من اللون وحده.'},
+  tritan:{n:'عمى الألوان الأزرق–الأصفر: النمط التريتاني (Tritan)',cause:'نقص أو خلل جزئي (Tritanomaly) أو غياب (Tritanopia) في الخلايا المخروطية الحساسة للأطوال الموجية القصيرة (مخاريط S المسؤولة عن الطيف الأزرق)، وهو نادر مقارنة بعمى الألوان الأحمر–الأخضر وقد يكون وراثياً أو مكتسباً بسبب مرض أو دواء أو تقدم العمر.',sym:'يختلط الأزرق بالأخضر وقد تبدو الدرجات الزرقاء باهتة أو مائلة للرمادي، بينما يبدو الأصفر والوردي أو البنفسجي الفاتح باهتاً أو متغيراً.',see:'راجع طبيب أو أخصائي العيون دون تأخير إذا تغيّرت رؤية الألوان فجأة أو في عين واحدة، لأن التغير المكتسب قد يدل على مشكلة عينية أو صحية أخرى.'},
   dr:{n:'اعتلال الشبكية السكري (Diabetic Retinopathy)',cause:'ارتفاع السكر بالدم بيتلف الأوعية الدموية الدقيقة بالشبكية، وممكن يتسرب سائل للبقعة الصفراء ويسبب تورم (وذمة البقعة السكرية).',sym:'بالبداية غالباً بدون أعراض. بعدين: رؤية ضبابية أو متقلبة، عوّامات، بقع داكنة وصعوبة بالقراءة.',see:'مريض السكري لازم يفحص الشبكية بانتظام حتى لو نظره بيبدو طبيعي. راجع الطبيب فوراً عند تغيّر مفاجئ بالنظر أو زيادة مفاجئة بالعوّامات أو منطقة معتمة بالرؤية.'},
   ntg:{n:'الزرق ذو الضغط الطبيعي (Normal-Tension Glaucoma)',cause:'العصب البصري بيتلف تدريجياً حتى لو ضغط العين ضمن الحدود الطبيعية. لنقص التروية الدموية للعصب والوراثة وانخفاض ضغط الدم ليلاً دور.',sym:'بدون ألم وبدون أعراض بالبداية. الرؤية الجانبية بتضيق ببطء، والرؤية المركزية بتتأثر غالباً بوقت متأخر.',see:'قراءة الضغط الطبيعية ما بتستبعد الجلوكوما. التزم بمواعيد المراجعة وافحص فوراً عند أي تغيّر جديد أو مفاجئ بالرؤية.'},
   amblyopia:{n:'الغمش / العين الكسولة (Amblyopia)',cause:'خلال الطفولة الدماغ ما بيطوّر رؤية طبيعية لعين وحدة، غالباً بسبب الحول أو فرق كبير بالقياس بين العينين أو شي بيمنع الرؤية مثل المياه البيضاء الخلقية.',sym:'ضعف الرؤية بعين وحدة، ضعف إدراك العمق، تحويش، إغلاق عين أو إمالة الراس. الطفل غالباً ما بيعرف إنه في مشكلة. المحاكاة بتغبّش نص المشهد لتمثيل العين الأضعف.',see:'لازم الأطفال يعملوا فحص نظر حتى لو قالوا إنهم بيشوفوا كويس. العلاج (نظارات، تغطية، قطرة) بيكون أنجح بالطفولة.'},
@@ -48,6 +48,91 @@ const UI = {
 
 // Full detailed sections (from Top_10_Eye_Conditions document)
 const FULL_EN={
+ "normal": {
+  "ov": "Normal vision occurs when the optical structures focus light sharply onto the retina and three cone photoreceptor classes (L, M, and S cones) work together with rod cells and visual pathways to produce clear, balanced, full-color perception.",
+  "ca": [
+   "Balanced focusing power of the cornea and crystalline lens matched to the axial length of the eye",
+   "Healthy retina (including the macula), optic nerve, and binocular visual processing in the brain",
+   "Functional L (long/red), M (medium/green), and S (short/blue) cones alongside rod photoreceptors for dim-light vision"
+  ],
+  "pr": [
+   "Sharp central and peripheral visual acuity",
+   "Accurate color discrimination and natural contrast across lighting conditions",
+   "Reliable depth perception and fine detail recognition"
+  ],
+  "vi": "Acts as the baseline reference in the simulator: scenes appear sharp, evenly exposed, and true to natural color for direct comparison with visual conditions.",
+  "dx": [
+   "Routine comprehensive eye examination including visual acuity, refraction, color vision check, and ocular health screening"
+  ],
+  "mg": [
+   "Keep up with regular preventive eye exams and healthy visual habits, such as UV protection outdoors and regular breaks during prolonged near or screen work"
+  ]
+ },
+ "protan": {
+  "ov": "Protan color vision deficiency is a red-green color vision condition caused by reduced sensitivity (protanomaly) or absence (protanopia) of long-wavelength-sensitive (L) cones in the retina, affecting both red-green discrimination and the perceived brightness of red light.",
+  "ca": [
+   "Inherited genetic variants in L-cone opsin genes on the X chromosome (most common in males)",
+   "Partial reduction in L-cone function (protanomaly) or complete absence of L-cone function (protanopia)",
+   "Less commonly acquired from retinal or optic nerve conditions"
+  ],
+  "pr": [
+   "Difficulty distinguishing reds, greens, oranges, browns, and dark grays",
+   "Red hues appear noticeably darker and dimmer than they do in normal color vision",
+   "Challenges with red indicator/brake lights, color-coded charts or maps, or judging ripeness in certain foods"
+  ],
+  "vi": "Reds look darker and more muted, and red-green contrasts lose separation so certain reds blend toward dark brown, olive, or gray.",
+  "dx": [
+   "Pseudoisochromatic plate tests (such as Ishihara plates)",
+   "Color arrangement tests or anomaloscope testing to assess severity and distinguish protanomaly from protanopia"
+  ],
+  "mg": [
+   "No cure exists for inherited cone deficiencies, so practical strategies focus on clear labels, icons, patterns, and high-contrast visual cues",
+   "Color-filtering lenses or digital filters may shift color appearance for specific tasks, though they do not restore normal trichromatic vision"
+  ]
+ },
+ "deutan": {
+  "ov": "Deutan color vision deficiency is the most common form of red-green color vision deficiency, caused by altered sensitivity (deuteranomaly) or absence (deuteranopia) of medium-wavelength-sensitive (M) cones responsible for middle-wavelength (green) sensitivity.",
+  "ca": [
+   "X-linked inherited variation affecting M-cone photopigment function (most prevalent in males)",
+   "Partial reduction (deuteranomaly) or complete absence (deuteranopia) of M-cone response",
+   "Less commonly acquired alongside retinal or optic nerve disorders"
+  ],
+  "pr": [
+   "Trouble telling green, red, yellow-green, and brown shades apart",
+   "Greens often appear beige, tan, or brownish, while red brightness is less dimmed than in protan deficiency",
+   "Difficulty reading color-coded graphs, status indicators, or subtle color shifts in nature and clothing"
+  ],
+  "vi": "Greens shift toward muted beige or brown tones and overlap with reds and browns, reducing distinction along the red-green axis.",
+  "dx": [
+   "Color vision screening plates (such as Ishihara) and color arrangement tests",
+   "Anomaloscope or specialized testing to classify subtype and severity"
+  ],
+  "mg": [
+   "Inherited deutan deficiency is permanent, so accessibility relies on clear text labels, symbols, distinct patterns, and strong luminance contrast",
+   "Simulation tools help check how interfaces and graphics appear to deutan viewers"
+  ]
+ },
+ "tritan": {
+  "ov": "Tritan color vision deficiency is a blue-yellow color vision deficiency caused by reduced sensitivity (tritanomaly) or absence (tritanopia) of short-wavelength-sensitive (S) cones, affecting color discrimination along the blue-yellow axis.",
+  "ca": [
+   "Inherited variations (less common than red-green deficiencies and not linked to the X chromosome in the same way)",
+   "Acquired causes such as retinal disease, optic nerve conditions, certain medications, or age-related lens changes"
+  ],
+  "pr": [
+   "Confusion between blue and green hues",
+   "Yellow, light pink, or violet shades appearing washed out, pale, or shifted toward gray or white",
+   "Variable difficulty distinguishing blue-yellow contrasts under different lighting"
+  ],
+  "vi": "Blues look closer to green or gray, and yellows and pinks appear desaturated or washed out compared with normal vision.",
+  "dx": [
+   "Color arrangement tests capturing blue-yellow axis errors (such as Panel D-15 or Farnsworth-Munsell tests)",
+   "Comprehensive eye examination to evaluate potential acquired retinal, optic nerve, or lens causes"
+  ],
+  "mg": [
+   "Address any underlying ocular or systemic cause when the deficiency is acquired",
+   "Use clear contrast, distinct shapes, and text labels rather than relying solely on blue-yellow or blue-green color differences"
+  ]
+ },
  "dr": {
   "ov": "Damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula, the area responsible for detailed central vision, causing diabetic macular edema (DME).",
   "ca": [
@@ -303,6 +388,91 @@ const FULL_EN={
  }
 };
 const FULL_AR={
+ "normal": {
+  "ov": "تحدث الرؤية الطبيعية عندما تركّز البنى البصرية الضوء بدقة على الشبكية وتعمل أنواع الخلايا المخروطية الثلاثة (L وM وS) مع الخلايا العصوية والمسارات البصرية لتكوين صورة واضحة ومتوازنة الألوان.",
+  "ca": [
+   "توازن قوة تركيز القرنية والعدسة البلورية مع الطول المحوري للعين",
+   "سلامة الشبكية (بما فيها البقعة الصفراء) والعصب البصري والتكامل البصري في الدماغ",
+   "عمل الخلايا المخروطية (L الطويلة/الأحمر، M المتوسطة/الأخضر، S القصيرة/الأزرق) مع الخلايا العصوية للرؤية في الإضاءة المنخفضة"
+  ],
+  "pr": [
+   "حدة إبصار واضحة في الرؤية المركزية والمحيطية",
+   "تمييز دقيق للألوان وتباين طبيعي في مختلف ظروف الإضاءة",
+   "إدراك سليم للعمق والتفاصيل الدقيقة"
+  ],
+  "vi": "تمثّل هذه الحالة خط الأساس في المحاكي لمقارنة المشهد الطبيعي بتأثير كل اضطراب بصري أو لوني.",
+  "dx": [
+   "فحص عين شامل دوري يشمل حدة الإبصار، وقياس الانكسار، وفحص رؤية الألوان، وتقييم صحة العين"
+  ],
+  "mg": [
+   "الالتزام بالفحوصات الدورية للعين، وحماية العين من الأشعة فوق البنفسجية، وأخذ فترات راحة منتظمة أثناء العمل القريب أو استخدام الشاشات"
+  ]
+ },
+ "protan": {
+  "ov": "عمى الألوان البروتاني هو اضطراب في رؤية الألوان ضمن محور الأحمر–الأخضر ينتج عن نقص حساس أو غياب الخلايا المخروطية الحساسة للأطوال الموجية الطويلة (L-cones)، مما يؤثر على التمييز اللوني وعلى سطوع اللون الأحمر.",
+  "ca": [
+   "عوامل وراثية مرتبطة بجينات صبغات مخاريط L على الكروموسوم X (أكثر شيوعاً لدى الذكور)",
+   "نقص جزئي في حساسية مخاريط L (Protanomaly) أو غياب وظيفي لها (Protanopia)",
+   "حالات مكتسبة أقل شيوعاً مرتبطة بأمراض الشبكية أو العصب البصري"
+  ],
+  "pr": [
+   "صعوبة في التمييز بين الأحمر والأخضر والبرتقالي والبني والرمادي الداكن",
+   "يبدو اللون الأحمر أغمق وأقل سطوعاً مقارنة بالرؤية الطبيعية",
+   "تحديات في تمييز إشارات التنبيه أو المكابح الحمراء أو الرسوم البيانية أو نضج بعض الأطعمة"
+  ],
+  "vi": "تبدو الدرجات الحمراء أغمق وأكثر خفوتاً، ويتقارب الأحمر مع الأخضر والبني أو الرمادي الغامق.",
+  "dx": [
+   "اختبارات اللوحات اللونية (مثل لوحات إيشيهارا Ishihara)",
+   "اختبارات ترتيب الألوان أو جهاز الأنومالوسكوب لتقييم الشدة والتمييز بين النقص الجزئي والغياب"
+  ],
+  "mg": [
+   "لا يوجد علاج شافٍ للأنماط الوراثية، لذا يعتمد التعامل العملي على التسميات الواضحة والرموز والأنماط والتباين العالي",
+   "قد تغيّر بعض المرشحات أو العدسات شكل الألوان في مهام محددة دون أن تعيد الرؤية اللونية الثلاثية الطبيعية"
+  ]
+ },
+ "deutan": {
+  "ov": "عمى الألوان الديوتاني هو أكثر أنواع عمى الألوان الأحمر–الأخضر شيوعاً، وينتج عن خلل جزئي (Deuteranomaly) أو غياب (Deuteranopia) في الخلايا المخروطية الحساسة للأطوال الموجية المتوسطة (M-cones) المسؤولة عن الطيف الأخضر.",
+  "ca": [
+   "عوامل وراثية مرتبطة بالكروموسوم X تؤثر في مخاريط M (الأكثر انتشاراً بين أنماط عمى الألوان)",
+   "نقص أو غياب استجابة مخاريط M في شبكية العين",
+   "حالات مكتسبة أقل شيوعاً نتيجة اضطرابات في الشبكية أو العصب البصري"
+  ],
+  "pr": [
+   "صعوبة التفريق بين الأخضر والأحمر والأصفر المخضر والبني",
+   "يبدو الأخضر غالباً مائلاً إلى البيج أو البني، بينما يبقى سطوع الأحمر أقرب للطبيعي مقارنة بالبروتاني",
+   "ارتباك في قراءة الخرائط أو المؤشرات المعتمدة على التمييز بين الأخضر والأحمر أو التفاصيل اللونية الدقيقة"
+  ],
+  "vi": "تتقارب درجات الأخضر والأحمر والبني وتبدو متشابهة إلى حد كبير، مما يقلل التباين بينها.",
+  "dx": [
+   "اختبارات اللوحات اللونية واختبارات ترتيب الألوان",
+   "التقييم المتخصص لتحديد نوع وشدة الاضطراب اللوني"
+  ],
+  "mg": [
+   "بما أن النمط الوراثي دائم، فإن الحل العملي يعتمد على وضوح النصوص والأيقونات والأنماط وتباين الإضاءة",
+   "تساعد أدوات المحاكاة على اختبار وضوح الواجهات والمحتوى لمستخدمي النمط الديوتاني"
+  ]
+ },
+ "tritan": {
+  "ov": "عمى الألوان التريتاني هو اضطراب في رؤية الألوان ضمن محور الأزرق–الأصفر ناتج عن نقص جزئي (Tritanomaly) أو غياب (Tritanopia) في الخلايا المخروطية الحساسة للأطوال الموجية القصيرة (S-cones).",
+  "ca": [
+   "أسباب وراثية (أقل شيوعاً من عمى الألوان الأحمر–الأخضر ولا ترتبط بالكروموسوم X بالطريقة نفسها)",
+   "أسباب مكتسبة مثل أمراض الشبكية أو العصب البصري أو بعض الأدوية أو تغيرات العدسة مع العمر"
+  ],
+  "pr": [
+   "الخلط بين درجات الأزرق والأخضر",
+   "ظهور الأصفر والوردي أو البنفسجي الفاتح باهتاً أو مائلاً للرمادي أو الأبيض",
+   "تفاوت وضوح الفروق اللونية الزرقاء والصفراء حسب الإضاءة"
+  ],
+  "vi": "يميل الأزرق نحو الأخضر أو الرمادي، وتبدو الألوان الصفراء والوردية الفاتحة باهتة أو أقل إشباعاً.",
+  "dx": [
+   "اختبارات ترتيب الألوان المخصصة لمحور الأزرق–الأصفر",
+   "فحص شامل للعين لاستبعاد الأسباب المكتسبة في الشبكية أو العصب البصري أو العدسة"
+  ],
+  "mg": [
+   "معالجة السبب الكامن في الحالات المكتسبة بإشراف طبي متخصص",
+   "استخدام تباين واضح وأشكال أو تسميات مميزة دون الاعتماد على التباين بين الأزرق والأخضر أو الأصفر والوردي وحده"
+  ]
+ },
  "dr": {
   "ov": "تلف في الأوعية الدموية الصغيرة في الشبكية بسبب السكري. وعند بعض المرضى يتسرب سائل إلى البقعة الصفراء (الماكولا)، وهي المنطقة المسؤولة عن الرؤية المركزية التفصيلية، فتحدث وذمة البقعة السكرية (DME).",
   "ca": [
