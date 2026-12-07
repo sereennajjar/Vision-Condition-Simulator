@@ -497,7 +497,16 @@ const FULL_AR={
    "حسب الشدة: حقن مضادات VEGF داخل الجسم الزجاجي، أو العلاج بالليزر، أو استئصال الزجاجي في حالات مختارة",
    "يُحدَّد العلاج بشكل فردي من قبل أخصائي العيون",
    "يحتاج مرضى السكري إلى فحص شبكية دوري حتى لو بدت الرؤية طبيعية"
-  ]
+  ],
+  "imp": [
+ "يحتاج مرضى السكري إلى فحص شبكية دوري منتظم حتى لو بدت الرؤية طبيعية.",
+ "أي تغيّر مفاجئ في النظر، أو زيادة مفاجئة في العوّامات، أو ظهور منطقة معتمة في مجال الرؤية يتطلب تقييماً طبياً عاجلاً."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy)",
+ "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO BCSC, Section 12: Retina and Vitreous."
+]
  },
  "ntg": {
   "ov": "شكل من أشكال الزرق (الجلوكوما) يتضرر فيه العصب البصري تدريجياً رغم أن ضغط العين المقاس (IOP) ضمن المدى الطبيعي إحصائياً. قراءة الضغط الطبيعية لا تستبعد الجلوكوما.",
@@ -524,7 +533,15 @@ const FULL_AR={
    "قطرات خافضة للضغط، أو علاج بالليزر، أو جراحة في حالات مختارة، حتى لو كان الضغط الأولي غير مرتفع",
    "المراقبة طويلة الأمد مهمة",
    "لا تعتمد على الأعراض أو على قياس ضغط واحد؛ التزم بمواعيد مراجعات الجلوكوما وراجع بسرعة عند أي تغيّر جديد أو مفاجئ في الرؤية"
-  ]
+  ],
+  "imp": [
+ "لا تعتمد على غياب الأعراض أو على قياس ضغط عين واحد؛ التزم بمواعيد متابعة الجلوكوما وراجع بسرعة عند أي تغيّر بصري جديد أو مفاجئ."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma & EyeWiki — Normal-Tension Glaucoma (https://www.aao.org/eye-health/diseases/what-is-glaucoma)",
+ "National Eye Institute (NEI), “Glaucoma” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 10: Glaucoma; AAO BCSC, Section 10: Glaucoma."
+]
  },
  "amblyopia": {
   "ov": "ضعف في الرؤية سببه تطور بصري غير طبيعي خلال الطفولة. لا يطوّر الدماغ معالجة بصرية طبيعية لعين واحدة، وأحياناً للعينين. وهو ليس مجرد خطأ انكساري.",
@@ -550,7 +567,15 @@ const FULL_AR={
    "تغطية العين الأقوى أو قطرات الأتروبين الموصوفة لتشجيع استخدام العين الأضعف",
    "يجب أن يخطط للعلاج ويتابعه مختص برعاية العيون",
    "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من شيء"
-  ]
+  ],
+  "imp": [
+ "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في مرحلة الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من أي مشكلة."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye)",
+ "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO BCSC, Section 6: Pediatric Ophthalmology and Strabismus."
+]
  },
  "allergic": {
   "ov": "التهاب الملتحمة، وهي الغشاء الرقيق الذي يغطي بياض العين وباطن الجفون، بسبب تفاعل تحسسي مع مواد مثل حبوب اللقاح أو عث الغبار أو وبر الحيوانات.",
@@ -575,7 +600,15 @@ const FULL_AR={
    "كمادات باردة ودموع اصطناعية للتخفيف",
    "قطرات مضادة للحساسية حسب توصية الطبيب",
    "قطرات الستيرويد فقط تحت إشراف أخصائي"
-  ]
+  ],
+  "imp": [
+ "الألم الشديد، أو الحساسية الواضحة للضوء، أو ضعف الرؤية، أو الاحمرار غير المعتاد في عين واحدة ليست من علامات الحساسية البسيطة ويجب تقييمها سريعاً."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies)",
+ "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO BCSC, Section 8: External Disease and Cornea."
+]
  },
  "foreign": {
   "ov": "جسيم، مثل الغبار أو المعدن أو المادة النباتية، يعلق على القرنية أو داخلها، وهي السطح الأمامي الشفاف للعين.",
@@ -600,7 +633,15 @@ const FULL_AR={
    "قد يزيل الطبيب المدرَّب الجسيم السطحي ويقيّم وجود خدش أو عدوى",
    "تعتمد المتابعة والعلاج الموصوف على الإصابة",
    "لا تحاول إزالة جسم منغرس بنفسك، ولا تفرك العين أو تضغط عليها"
-  ]
+  ],
+  "imp": [
+ "الإصابات عالية السرعة، أو وجود جسم منغرس، أو الألم الشديد، أو ضعف الرؤية تتطلب تقييماً إسعافياً عاجلاً. لا تفرك العين أو تضغط عليها."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries)",
+ "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO BCSC, Section 8: External Disease and Cornea."
+]
  },
  "hzo": {
   "ov": "يحدث عندما يعاود فيروس الحماق النطاقي (varicella-zoster) نشاطه في الفرع العيني من العصب مثلث التوائم. يمكن أن يصيب الجلد حول العين وبنى العين، ومنها القرنية والعنبية.",
@@ -626,7 +667,15 @@ const FULL_AR={
    "دواء مضاد للفيروسات عن طريق الفم، ويفضَّل في بداية المرض",
    "علاج إضافي من طبيب العيون حسب إصابة العين",
    "يجب عدم استخدام قطرات الستيرويد بدون توجيه ومتابعة من الأخصائي"
-  ]
+  ],
+  "imp": [
+ "الطفح المؤلم قرب العين أو على الجبين — خاصة إذا صاحبته أعراض في العين — يحتاج تقييماً طبياً عاجلاً في اليوم نفسه لأن المضاعفات قد تهدد البصر."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus)",
+ "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO BCSC, Section 8: External Disease and Cornea."
+]
  },
  "rao": {
   "ov": "انسداد أو نقص شديد في تدفق الدم عبر شريان يغذي الشبكية. انسداد شريان الشبكية الحاد حالة طارئة للعين والأوعية الدموية، وقد يرتبط بخطر السكتة الدماغية.",
@@ -650,7 +699,15 @@ const FULL_AR={
    "يحدد الفريق المعالج الفحوصات والعلاج المناسبين",
    "لا يوجد علاج منزلي آمن لاشتباه انسداد شريان الشبكية",
    "لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى مكان الرعاية"
-  ]
+  ],
+  "imp": [
+ "فقدان الرؤية المفاجئ في عين واحدة حالة طارئة حتى لو لم يصاحبه ألم. لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى المستشفى."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease;",
+ "AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
+]
  },
  "pvd": {
   "ov": "ينفصل جل الجسم الزجاجي، وهو المادة التي تملأ العين، عن الشبكية في مؤخرة العين. شائع مع التقدم في العمر وغالباً غير مصحوب بمضاعفات، لكنه قد يرتبط أحياناً بتمزق في الشبكية.",
@@ -675,7 +732,15 @@ const FULL_AR={
    "تتبع المتابعة نصيحة الطبيب",
    "قد يحتاج تمزق الشبكية إلى الليزر أو العلاج بالتبريد",
    "قد يحتاج انفصال الشبكية إلى جراحة"
-  ]
+  ],
+  "imp": [
+ "الزيادة المفاجئة في العوّامات، أو ظهور ومضات جديدة، أو ستارة أو ظل في مجال الرؤية، أو ضعف الرؤية يتطلب فحص عين عاجلاً في اليوم نفسه."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment)",
+ "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO BCSC, Section 12: Retina and Vitreous."
+]
  },
  "papilledema": {
   "ov": "تورم في قرص العصب البصري ناتج تحديداً عن ارتفاع الضغط داخل الجمجمة (الضغط داخل القحف). هو علامة سريرية وليس تشخيصاً بحد ذاته، وقد يدل على حالة كامنة خطيرة.",
@@ -701,7 +766,15 @@ const FULL_AR={
    "يعتمد على السبب الكامن وقد يشمل طب العيون والأعصاب والطوارئ",
    "يجب تحديد سبب ارتفاع الضغط داخل القحف",
    "علاج ما يظهر في العين وحده غير كافٍ"
-  ]
+  ],
+  "imp": [
+ "الاشتباه بوذمة حليمة العصب البصري يتطلب تقييماً طبياً عاجلاً، خصوصاً مع صداع شديد جديد أو تقيؤ أو اضطرابات بصرية متكررة أو أعراض عصبية."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema)",
+ "Merck Manual Professional Edition, “Papilledema” (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO BCSC, Section 5: Neuro-Ophthalmology."
+]
  },
  "hyperopia": {
   "ov": "خطأ انكساري يتركّز فيه الضوء خلف الشبكية بدلاً من أن يتركز عليها مباشرة. قد يصعب رؤية الأشياء القريبة بوضوح، وقد تكون الرؤية البعيدة أوضح، حسب درجة طول النظر وقدرة العين على التكيّف.",
@@ -724,7 +797,15 @@ const FULL_AR={
    "قد تُدرَس جراحة الانكسار لبعض البالغين المختارين بعد تقييم كامل، لكنها لا تناسب الجميع",
    "قد يرتبط طول النظر الكبير عند الأطفال بالحول أو الغمش، لذا فإن تقييم النظر المبكر في الطفولة مهم",
    "لا يستطيع تطبيق أن يحدد وصفة نظارات موثوقة"
-  ]
+  ],
+  "imp": [
+ "قد يرتبط طول النظر الملحوظ لدى الأطفال بالحول أو الغمش؛ لذا فإن تقييم النظر المبكر في الطفولة مهم، ولا يمكن للتطبيق تحديد وصفة نظارة طبية موثوقة."
+],
+  "src": [
+ "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness)",
+ "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia)",
+ "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO BCSC, Section 3: Clinical Optics and Vision Rehabilitation."
+]
  },
  "myopia": {
   "ov": "تتركّز الأشعة الضوئية القادمة من الأجسام البعيدة أمام الشبكية بدلاً من أن تتركّز مباشرة على سطحها، إما بسبب زيادة الطول المحوري لكرة العين (قصر النظر المحوري) أو زيادة قوة الانكسار في القرنية أو العدسة البلورية (قصر النظر الانكساري).",
