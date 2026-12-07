@@ -756,3 +756,141 @@ Object.keys(HAD).forEach(k=>{
   EN[k].full=h.full;AR[k].full=null;
 });
 UI.en.vi='How Vision Looks';UI.ar.vi='كيف تبدو الرؤية';
+
+
+// Rahaf's 10 conditions (updated Top 10 Eye Conditions PDF). Replaces the earlier text; adds Important note + sources.
+// Arabic falls back to English until the new text is translated.
+const RAH={
+ "dr": {
+  "ov": "Diabetic retinopathy is damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula—the area responsible for detailed central vision—causing diabetic macular edema (DME).",
+  "ca": "Caused by chronic high blood sugar levels damaging the tiny blood vessels (capillaries) of the retina, leading to microaneurysms, fluid leakage, or abnormal new blood vessel growth. Longer duration of diabetes, poor glycemic control (high HbA1c), high blood pressure, abnormal blood lipid levels, and pregnancy increase risk.",
+  "pr": "Early disease may cause no noticeable symptoms. Later symptoms can include blurred or fluctuating vision, floaters, dark spots, difficulty reading, and reduced central vision when the macula is affected.",
+  "dx": "A comprehensive dilated eye examination is essential. Retinal photography and optical coherence tomography (OCT) help document retinal changes and macular swelling. Fluorescein angiography may be used when further assessment of retinal blood flow is needed.",
+  "mg": "Management includes good control of blood glucose, blood pressure, and cholesterol, together with scheduled retinal examinations. Depending on severity, treatment may include intravitreal anti-VEGF injections, laser treatment, or vitrectomy in selected cases. Treatment is individualized by an eye specialist.",
+  "imp": "People with diabetes need regular retinal screening even when vision seems normal. Sudden changes in vision, a sudden increase in floaters, or a dark area in vision require urgent assessment.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy);",
+   "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
+  ]
+ },
+ "ntg": {
+  "ov": "Normal-tension glaucoma is a form of glaucoma in which the optic nerve becomes progressively damaged even though measured intraocular pressure (IOP) is within the statistically normal range. A normal pressure reading does not rule out glaucoma.",
+  "ca": "Caused by progressive degeneration of retinal ganglion cells and optic nerve fibers despite intraocular pressure (IOP) remaining within the statistically normal range (≤21 mmHg). The exact mechanism is multifactorial, involving vascular dysregulation, reduced optic nerve head blood flow, structural susceptibility of the lamina cribrosa, family history, and nocturnal hypotension.",
+  "pr": "The condition is usually painless and may have no early symptoms. As damage progresses, peripheral (side) vision may gradually become reduced. Central vision is often affected later.",
+  "dx": "Assessment may include IOP measurement, optic nerve examination and imaging, OCT of the retinal nerve fiber layer, and visual-field testing. Repeated measurements and follow-up help identify progression.",
+  "mg": "The aim is to slow or prevent further optic nerve damage. An ophthalmologist may recommend pressure-lowering eye drops, laser treatment, or surgery in selected cases—even when the starting IOP is not high. Long-term monitoring is important.",
+  "imp": "Do not rely on symptoms or a single pressure measurement. Keep scheduled glaucoma reviews and seek prompt assessment for any new or sudden visual change.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma & EyeWiki — Normal-Tension Glaucoma (https://www.aao.org/eye-health/diseases/what-is-glaucoma);",
+   "National Eye Institute (NEI), “Glaucoma” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 10: Glaucoma; AAO Basic and Clinical Science Course (BCSC), Section 10: Glaucoma."
+  ]
+ },
+ "amblyopia": {
+  "ov": "Amblyopia is reduced vision caused by abnormal visual development during childhood. The brain does not develop normal visual processing for one eye, or sometimes both eyes. It is not simply a refractive error.",
+  "ca": "Caused by interrupted or abnormal visual stimulation during the critical period of early childhood brain development, leading the brain to favor one eye over the other. Primary causes include strabismus (misaligned eyes), anisometropia (a significant difference in refractive error between the two eyes), and visual deprivation (such as congenital cataract or severe ptosis).",
+  "pr": "A child may not recognize that vision is reduced. Possible signs include squinting, closing one eye, head tilting, poor depth perception, or a noticeable difference in vision between the eyes.",
+  "dx": "An eye-care professional checks visual acuity in each eye separately, assesses eye alignment and refractive error, and examines the eyes to identify any structural cause.",
+  "mg": "Treatment addresses the underlying cause, such as glasses or treatment of cataract or strabismus when indicated. Patching the stronger eye or prescribed atropine drops may encourage use of the weaker eye. Treatment must be planned and monitored by an eye-care professional.",
+  "imp": "Early detection matters because treatment is generally more effective during childhood. Children should have age-appropriate vision screening, even if they do not report a problem.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye);",
+   "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO Basic and Clinical Science Course (BCSC), Section 6: Pediatric Ophthalmology and Strabismus."
+  ]
+ },
+ "allergic": {
+  "ov": "Allergic conjunctivitis is inflammation of the conjunctiva—the thin membrane covering the white of the eye and the inside of the eyelids—caused by an allergic reaction to substances such as pollen, dust mites, or animal dander.",
+  "ca": "Caused by an IgE-mediated (Type I) hypersensitivity immune reaction when airborne or environmental allergens—such as pollen, dust mites, mold spores, or pet dander— contact the ocular surface, triggering mast cell degranulation and histamine release. Personal or family history of atopy (allergic rhinitis, asthma, or eczema) increases risk. It is not contagious.",
+  "pr": "Itching is the characteristic symptom. Other symptoms may include redness, watery eyes, burning, and eyelid swelling. Both eyes are commonly affected.",
+  "dx": "Diagnosis is based on the history and eye examination. The clinician considers exposure patterns and distinguishes allergy from viral or bacterial conjunctivitis and other causes of red eye.",
+  "mg": "Avoiding known triggers and not rubbing the eyes may help. Cool compresses and artificial tears can provide relief. A clinician may recommend anti-allergy eye drops. Steroid eye drops should only be used under specialist supervision.",
+  "imp": "Significant pain, marked light sensitivity, reduced vision, or an unusual one-sided red eye is not typical of simple allergy and should be assessed promptly.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies);",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
+  ]
+ },
+ "foreign": {
+  "ov": "A corneal foreign body is a particle—such as dust, metal, or plant material —that becomes lodged on or in the cornea, the clear front surface of the eye.",
+  "ca": "Caused by external particulate matter—such as metal shavings, wood splinters, sand, glass, or plant material—striking and adhering to or embedding within the corneal epithelium or stroma. High-risk activities include grinding, drilling, hammering, yard work, sports, and windy outdoor environments without protective eyewear.",
+  "pr": "Symptoms may include a gritty or foreign-body sensation, pain, tearing, redness, light sensitivity, difficulty keeping the eye open, and blurred vision.",
+  "dx": "An eye professional examines the eye using a slit lamp and may apply fluorescein dye to identify a corneal abrasion. The depth and location of the particle must be assessed, and a penetrating injury must be excluded.",
+  "mg": "Management depends on the particle’s location and depth. A trained clinician may remove a superficial particle and assess for abrasion or infection. Follow-up and prescribed treatment depend on the injury. Do not attempt to remove an embedded object yourself.",
+  "imp": "High-speed injuries, an embedded object, severe pain, or reduced vision require emergency assessment. Do not rub or press on the eye.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries);",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
+  ]
+ },
+ "hzo": {
+  "ov": "Herpes zoster ophthalmicus occurs when the varicella-zoster virus reactivates in the ophthalmic division of the trigeminal nerve. It can affect the skin around the eye and ocular structures, including the cornea and uvea.",
+  "ca": "Caused by reactivation of latent varicella-zoster virus (VZV)—the virus responsible for chickenpox—within the ophthalmic division (V1) of the trigeminal cranial nerve. Advancing age (especially over 50), immunosuppression, physical or emotional stress, and chronic systemic illness increase the risk of viral reactivation.",
+  "pr": "Symptoms may include a painful, one-sided blistering rash on the forehead or around the eye, burning or sensitivity, red eye, tearing, light sensitivity, and blurred vision if the eye is involved.",
+  "dx": "Diagnosis is usually based on the characteristic rash distribution and clinical examination. An eye examination is needed to assess the cornea and other ocular structures; additional tests may be considered when the presentation is atypical.",
+  "mg": "Prompt medical assessment is important. Oral antiviral medication is commonly used, ideally early in the illness. An ophthalmologist may prescribe additional treatment depending on ocular involvement. Steroid eye drops must not be used without specialist direction and monitoring.",
+  "imp": "A painful rash near the eye or on the forehead, especially with eye symptoms, needs urgent same-day medical assessment because complications can threaten vision.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus);",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
+  ]
+ },
+ "rao": {
+  "ov": "Retinal artery occlusion occurs when blood flow through an artery supplying the retina is blocked or severely reduced. Acute retinal artery occlusion is an eye and vascular emergency and may be associated with stroke risk.",
+  "ca": "Caused by acute obstruction of the central or branch retinal artery, most commonly due to a cholesterol, platelet-fibrin, or calcific embolus originating from atherosclerotic carotid arteries or the heart, or less commonly due to thrombosis or giant cell arteritis (vasculitis). Major risk factors include hypertension, carotid artery disease, diabetes, hyperlipidemia, smoking, and cardiac arrhythmias.",
+  "pr": "The classic presentation is sudden, painless loss of vision in one eye. Vision loss may be complete or affect part of the visual field.",
+  "dx": "Urgent assessment includes visual acuity, pupil examination, and a dilated retinal examination. OCT or retinal imaging may support diagnosis. A parallel medical and stroke evaluation is needed to investigate the cause and associated vascular risks.",
+  "mg": "The person should be referred immediately to an emergency department or stroke center. The treating team determines the appropriate investigations and management. There is no safe home treatment for a suspected retinal artery blockage.",
+  "imp": "Sudden loss of vision in one eye is an emergency, even when there is no pain. Do not wait for a routine appointment or drive yourself to care.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease;",
+   "AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
+  ]
+ },
+ "pvd": {
+  "ov": "Posterior vitreous detachment occurs when the vitreous gel—the substance filling the eye—separates from the retina at the back of the eye. It is common with aging and is often uncomplicated, but it can sometimes be associated with a retinal tear.",
+  "ca": "Caused by natural age-related liquefaction (synchysis) and collapse (syneresis) of the vitreous gel, which weakens vitreoretinal adhesions and causes the posterior vitreous cortex to separate from the internal limiting membrane of the retina. Risk increases with age (typically over 50), axial myopia (nearsightedness), previous intraocular surgery (such as cataract surgery), ocular inflammation, or eye trauma.",
+  "pr": "Typical symptoms include floaters (spots, specks, or cobweb-like shapes) and brief flashes of light, often in peripheral vision. Some people have no symptoms.",
+  "dx": "New flashes or floaters require a dilated retinal examination to rule out a retinal tear or detachment. OCT or ocular ultrasound may be used when clinically indicated.",
+  "mg": "If no retinal tear or other complication is found, treatment may not be needed, but follow- up should follow the clinician’s advice. A retinal tear may require laser or cryotherapy; retinal detachment may require surgery.",
+  "imp": "A sudden increase in floaters, new flashes, a curtain or shadow in the field of vision, or reduced vision requires urgent same-day eye assessment.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment);",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
+  ]
+ },
+ "papilledema": {
+  "ov": "Papilledema is swelling of the optic disc specifically caused by raised pressure inside the skull (intracranial pressure). It is a clinical sign rather than a diagnosis by itself and may indicate a serious underlying condition.",
+  "ca": "Caused by elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, which impairs axoplasmic transport in optic nerve head axons and leads to optic disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
+  "pr": "There may be no early visual symptoms. Possible symptoms include headache, brief episodes of dimming or loss of vision, double vision, nausea, vomiting, or pulsatile tinnitus.",
+  "dx": "Assessment includes optic-disc examination, visual-field testing, OCT, and blood-pressure measurement. Brain imaging and venous imaging are often required. A lumbar puncture may be considered by the medical team after imaging when appropriate.",
+  "mg": "Treatment depends on the underlying cause and may involve ophthalmology, neurology, and emergency services. The cause of raised intracranial pressure must be identified; treating the eye finding alone is not sufficient.",
+  "imp": "Suspected papilledema requires urgent medical evaluation, especially with a new severe headache, vomiting, repeated visual disturbances, or neurological symptoms.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema);",
+   "Merck Manual Professional Edition, “Papilledema” (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO Basic and Clinical Science Course (BCSC), Section 5: Neuro-Ophthalmology."
+  ]
+ },
+ "hyperopia": {
+  "ov": "Hyperopia is a refractive error in which light focuses behind the retina rather than directly on it. Near objects may be difficult to see clearly; distance vision may be clearer, depending on the degree of hyperopia and the eye’s ability to accommodate.",
+  "ca": "Caused by an optical mismatch in which the eye’s axial length is shorter than average or the focusing power of the cornea and crystalline lens is too flat, causing parallel light rays to focus behind the retina rather than directly on it. It is commonly inherited (family history) and present from birth.",
+  "pr": "Possible symptoms include blurred near vision, eye strain, headaches after close work, and a tendency to hold reading material farther away. Mild hyperopia may cause no symptoms.",
+  "dx": "A comprehensive eye examination includes visual-acuity testing and refraction. In children, the clinician may use dilating drops to relax accommodation and obtain an accurate measurement.",
+  "mg": "Glasses or contact lenses can correct hyperopia. Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone.",
+  "imp": "Significant hyperopia in children may be associated with strabismus or amblyopia. Early childhood vision assessment is important; an app cannot determine a reliable glasses prescription.",
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness);",
+   "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia);",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO Basic and Clinical Science Course (BCSC), Section 3: Clinical Optics and Vision Rehabilitation."
+  ]
+ }
+};
+Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
+UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
