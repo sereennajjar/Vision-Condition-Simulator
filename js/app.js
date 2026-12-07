@@ -115,8 +115,9 @@ function apply(){
   const full=d.full||EN[mode].full;
   if(full){
     const F=full,S=u.sec,ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+    const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'(<a href="$1" target="_blank" rel="noopener">link</a>)')+'</li>').join('')+'</ul>';
     const blk=(t,h)=>h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
-    $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg);
+    $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg)+blk(u.imp,F.imp)+(F.src?`<h3>${u.src}</h3>`+lk(F.src):'');
   }else{
     $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
   }
