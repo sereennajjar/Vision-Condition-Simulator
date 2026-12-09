@@ -1130,7 +1130,8 @@ const RAH={
  "papilledema": {
   "ov": "Papilledema is swelling of the optic disc specifically caused by raised pressure inside the skull (intracranial pressure). It is a clinical sign rather than a diagnosis by itself and may indicate a serious underlying condition.",
   "ca": [
-   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
+   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow."
+  ],
   "pr": "There may be no early visual symptoms. Possible symptoms include headache, brief episodes of dimming or loss of vision, double vision, nausea, vomiting, or pulsatile tinnitus.",
   "dx": "Assessment includes optic-disc examination, visual-field testing, OCT, and blood-pressure measurement. Brain imaging and venous imaging are often required. A lumbar puncture may be considered by the medical team after imaging when appropriate.",
   "mg": "Treatment depends on the underlying cause and may involve ophthalmology, neurology, and emergency services. The cause of raised intracranial pressure must be identified; treating the eye finding alone is not sufficient.",
@@ -1144,7 +1145,8 @@ const RAH={
  "hyperopia": {
   "ov": "Hyperopia is a refractive error in which light focuses behind the retina rather than directly on it. Near objects may be difficult to see clearly; distance vision may be clearer, depending on the degree of hyperopia and the eye’s ability to accommodate.",
   "ca": [
-   "Caused by an optical mismatch in which the eye’s axial length is shorter than average or the focusing power of the cornea and crystalline lens is too flat, causing parallel light rays to focus behind the retina rather than directly on it. It is commonly inherited (family history) and present from birth.",
+   "Caused by an optical mismatch in which the eye’s axial length is shorter than average or the focusing power of the cornea and crystalline lens is too flat, causing parallel light rays to focus behind the retina rather than directly on it. It is commonly inherited (family history) and present from birth."
+  ],
   "pr": "Possible symptoms include blurred near vision, eye strain, headaches after close work, and a tendency to hold reading material farther away. Mild hyperopia may cause no symptoms.",
   "dx": "A comprehensive eye examination includes visual-acuity testing and refraction. In children, the clinician may use dilating drops to relax accommodation and obtain an accurate measurement.",
   "mg": "Glasses or contact lenses can correct hyperopia. Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone.",
@@ -1158,4 +1160,4 @@ const RAH={
 };
 
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
-UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
+UI.en.imp='Important for the app';UI.ar.imp
