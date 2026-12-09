@@ -1163,4 +1163,4 @@ const RAH={
 };
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
 UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
-```[cite: 1, 13, 14]
+
