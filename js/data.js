@@ -1,4 +1,3 @@
-// Content for each condition. Edit text here.
 const EN = {
   normal:{n:'Normal vision',cause:'A healthy eye focuses light sharply on the retina, and the brain combines both eyes into a clear, colorful picture.',sym:'Sharp detail, full field of view and accurate color.',see:'Have an eye exam every 1–2 years, even if your vision feels fine.'},
   myopia:{n:'Myopia (short-sightedness)',cause:'The eye is too long, or the cornea is too curved, so light focuses in front of the retina. Linked to genetics and heavy near work.',sym:'Distant objects look blurry while near objects stay clear. Squinting and headaches are common.',see:'If you need to squint to see the board or read signs, or your vision keeps changing. Glasses or lenses correct myopia.'},
@@ -38,13 +37,12 @@ const AR = {
   papilledema:{n:'وذمة حليمة العصب البصري (Papilledema)',cause:'تورم بقرص العصب البصري بسبب ارتفاع الضغط داخل الجمجمة. هي علامة على مشكلة تانية مثل ورم أو نزيف أو التهاب أو ارتفاع الضغط داخل القحف مجهول السبب.',sym:'غالباً بدون أعراض بصرية بالبداية. صداع، عتمة أو فقدان رؤية لفترات قصيرة، ازدواج، غثيان وتقيؤ.',see:'بدها تقييم طبي عاجل، خاصة مع صداع جديد شديد أو تقيؤ أو اضطرابات بصرية متكررة. علاج العين وحدها مش كافي.'},
   hyperopia:{n:'طول النظر (Hyperopia)',cause:'الضوء بيتركّز خلف الشبكية لأن العين أقصر من المعتاد أو القرنية والعدسة أكثر تسطحاً. غالباً وراثي وموجود من الولادة.',sym:'الأشياء القريبة ضبابية والبعيدة أوضح غالباً، مع إجهاد بالعين وصداع بعد العمل القريب. المحاكاة بتغبّش الجزء القريب (السفلي) من المشهد.',see:'إذا القراءة بتتعبك أو عندك صداع. عند الأطفال طول النظر الكبير ممكن يسبب حول أو عين كسولة، فالفحص المبكر مهم. التطبيق ما بيعطي وصفة نظارة.'}
 };
+
 const UI = {
   ar:{dir:'rtl',lang:'ar',toggle:'English',brand:'محاكي حالات النظر',nav:'عن الحالات ←',eyebrow:'أداة تعليمية تفاعلية',h1:'شوف العالم <em>بعيون مختلفة</em>',sub:'جرّب كيف تغيّر بعض حالات النظر شكل المشهد. ارفع صورتك أو افتح الكاميرا أو ابدأ بالصورة التجريبية.',sev:'الشدة',up:'استخدم صورة',cam:'افتح الكاميرا',flip:'اقلب الكاميرا',cause:'الأسباب',sym:'الأعراض',see:'متى تزور الطبيب',note:'محاكاة تعليمية تقريبية للتوعية فقط، وليست تشخيصاً. إذا عندك مشكلة بالنظر راجع طبيب العيون.',err:'الكاميرا غير متاحة هنا. اسمح بالوصول للكاميرا أو افتح الصفحة في متصفح عادي أو استخدم صورة.',foot:'مشروع تعليمي - المعلومات للتوعية فقط'},
   en:{dir:'ltr',lang:'en',toggle:'العربية',brand:'Vision Conditions<br>Simulator',nav:'About the conditions →',eyebrow:'Interactive learning tool',h1:'See the world through <em>a different lens.</em>',sub:'Explore how common vision conditions can change the way a scene appears. Upload your own image, use the camera, or begin with our sample.',sev:'Severity',up:'Use a photo instead',cam:'Use camera',flip:'Flip camera',cause:'CAUSE',sym:'SYMPTOMS',see:'WHEN TO SEE AN OPTOMETRIST',note:'Educational simulation only. These effects are approximations and not a diagnosis. If you have vision problems, see an optometrist.',err:'Camera is not available here. Allow camera access, open the page in a regular browser tab, or use a photo instead.',foot:'Educational project - information for awareness only'}
 };
 
-
-// Full detailed sections (from Top_10_Eye_Conditions document + color vision & normal vision references)
 const FULL_EN={
  "normal": {
   "ov": "Normal vision occurs when the optical components of the eye focus light sharply onto the retina and all three types of cone cells (red-, green-, and blue-sensitive) function properly, allowing the brain to perceive sharp detail, a full visual field, and accurate color.",
@@ -354,7 +352,7 @@ const FULL_EN={
   ],
   "pr": [
    "There may be no early visual symptoms",
-   "Headache, brief episodes of dimming or loss of vision, double vision",
+   "Headache, brief dimming or loss of vision, double vision",
    "Nausea, vomiting, pulsatile tinnitus",
    "Urgent medical evaluation is needed, especially with a new severe headache, vomiting, repeated visual disturbances or neurological symptoms"
   ],
@@ -404,6 +402,7 @@ const FULL_EN={
   ]
  }
 };
+
 const FULL_AR={
  "normal": {
   "ov": "تحدث الرؤية الطبيعية عندما تركّز الأجزاء البصرية للعين الضوء بدقة على الشبكية وتعمل الأنواع الثلاثة من الخلايا المخروطية (الحساسة للأحمر والأخضر والأزرق) بشكل سليم، ما يتيح للدماغ إدراك التفاصيل الحادّة ومجال الرؤية الكامل والألوان بدقة.",
@@ -763,13 +762,11 @@ const FULL_AR={
   ]
  }
 };
+
 Object.keys(FULL_EN).forEach(k=>{EN[k].full=FULL_EN[k];AR[k].full=FULL_AR[k];});
 UI.en.sec=['Comprehensive Overview','Causes & Risk Factors','Clinical Presentation','Diagnosis','Management'];
 UI.ar.sec=['نظرة عامة شاملة','الأسباب وعوامل الخطر','الأعراض والعلامات السريرية','التشخيص','العلاج'];
 
-
-// Hadeel's 10 conditions (Top_10_Optometry_Conditions). Overlapping modes get this text instead of the old one.
-// New modes get a simulation filter in app.js. Arabic text falls back to English until translated.
 const HAD={
  "myopia": {
   "full": {
@@ -1031,6 +1028,7 @@ const HAD={
   ]
  }
 };
+
 Object.keys(HAD).forEach(k=>{
   const h=HAD[k];
   if(!EN[k]){EN[k]={n:h.n[0],cause:'',sym:'',see:''};AR[k]={n:h.n[1],cause:'',sym:'',see:''};}
@@ -1038,9 +1036,6 @@ Object.keys(HAD).forEach(k=>{
 });
 UI.en.vi='How Vision Looks';UI.ar.vi='كيف تبدو الرؤية';
 
-
-// Rahaf's 10 conditions (updated Top 10 Eye Conditions PDF). Replaces the earlier text; adds Important note + sources.
-// Arabic falls back to English until the new text is translated.
 const RAH={
  "dr": {
   "ov": "Diabetic retinopathy is damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula—the area responsible for detailed central vision—causing diabetic macular edema (DME).",
@@ -1161,5 +1156,6 @@ const RAH={
   ]
  }
 };
+
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
 UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
