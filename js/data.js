@@ -70,6 +70,11 @@ const FULL_EN={
    "Depending on severity: intravitreal anti-VEGF injections, laser treatment, or vitrectomy in selected cases",
    "Treatment is individualized by an eye specialist",
    "People with diabetes need regular retinal screening even when vision seems normal"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy)",
+   "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "amblyopia": {
@@ -96,6 +101,11 @@ const FULL_EN={
    "Patching the stronger eye or prescribed atropine drops to encourage use of the weaker eye",
    "Treatment must be planned and monitored by an eye-care professional",
    "Early detection matters because treatment is generally more effective during childhood; children should have age-appropriate vision screening even if they report no problem"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye)",
+   "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO Basic and Clinical Science Course (BCSC), Section 6: Pediatric Ophthalmology and Strabismus."
   ]
  },
  "allergic": {
@@ -121,6 +131,11 @@ const FULL_EN={
    "Cool compresses and artificial tears for relief",
    "Anti-allergy eye drops as recommended by a clinician",
    "Steroid eye drops only under specialist supervision"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "foreign": {
@@ -146,6 +161,11 @@ const FULL_EN={
    "A trained clinician may remove a superficial particle and assess for abrasion or infection",
    "Follow-up and prescribed treatment depend on the injury",
    "Do not attempt to remove an embedded object yourself, and do not rub or press on the eye"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "hzo": {
@@ -172,6 +192,11 @@ const FULL_EN={
    "Oral antiviral medication, ideally early in the illness",
    "Additional treatment by an ophthalmologist depending on ocular involvement",
    "Steroid eye drops must not be used without specialist direction and monitoring"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "rao": {
@@ -196,6 +221,10 @@ const FULL_EN={
    "The treating team determines the appropriate investigations and management",
    "There is no safe home treatment for a suspected retinal artery blockage",
    "Do not wait for a routine appointment or drive yourself to care"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "pvd": {
@@ -221,6 +250,11 @@ const FULL_EN={
    "Follow-up should follow the clinician's advice",
    "A retinal tear may require laser or cryotherapy",
    "Retinal detachment may require surgery"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "papilledema": {
@@ -247,6 +281,11 @@ const FULL_EN={
    "Depends on the underlying cause and may involve ophthalmology, neurology and emergency services",
    "The cause of raised intracranial pressure must be identified",
    "Treating the eye finding alone is not sufficient"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema)",
+   "Merck Manual Professional Edition — Papilledema (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO Basic and Clinical Science Course (BCSC), Section 5: Neuro-Ophthalmology."
   ]
  },
  "hyperopia": {
@@ -270,6 +309,11 @@ const FULL_EN={
    "Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone",
    "Significant hyperopia in children may be associated with strabismus or amblyopia, so early childhood vision assessment is important",
    "An app cannot determine a reliable glasses prescription"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness)",
+   "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO Basic and Clinical Science Course (BCSC), Section 3: Clinical Optics and Vision Rehabilitation."
   ]
  }
 };
@@ -298,6 +342,11 @@ const FULL_AR={
    "حسب الشدة: حقن مضادات VEGF داخل الجسم الزجاجي، أو العلاج بالليزر، أو استئصال الزجاجي في حالات مختارة",
    "يُحدَّد العلاج بشكل فردي من قبل أخصائي العيون",
    "يحتاج مرضى السكري إلى فحص شبكية دوري حتى لو بدت الرؤية طبيعية"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy)",
+   "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "amblyopia": {
@@ -324,6 +373,11 @@ const FULL_AR={
    "تغطية العين الأقوى أو قطرات الأتروبين الموصوفة لتشجيع استخدام العين الأضعف",
    "يجب أن يخطط للعلاج ويتابعه مختص برعاية العيون",
    "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من شيء"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye)",
+   "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO Basic and Clinical Science Course (BCSC), Section 6: Pediatric Ophthalmology and Strabismus."
   ]
  },
  "allergic": {
@@ -349,6 +403,11 @@ const FULL_AR={
    "كمادات باردة ودموع اصطناعية للتخفيف",
    "قطرات مضادة للحساسية حسب توصية الطبيب",
    "قطرات الستيرويد فقط تحت إشراف أخصائي"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "foreign": {
@@ -374,6 +433,11 @@ const FULL_AR={
    "قد يزيل الطبيب المدرَّب الجسيم السطحي ويقيّم وجود خدش أو عدوى",
    "تعتمد المتابعة والعلاج الموصوف على الإصابة",
    "لا تحاول إزالة جسم منغرس بنفسك، ولا تفرك العين أو تضغط عليها"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "hzo": {
@@ -400,6 +464,11 @@ const FULL_AR={
    "دواء مضاد للفيروسات عن طريق الفم، ويفضَّل في بداية المرض",
    "علاج إضافي من طبيب العيون حسب إصابة العين",
    "يجب عدم استخدام قطرات الستيرويد بدون توجيه ومتابعة من الأخصائي"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
  "rao": {
@@ -424,6 +493,10 @@ const FULL_AR={
    "يحدد الفريق المعالج الفحوصات والعلاج المناسبين",
    "لا يوجد علاج منزلي آمن لاشتباه انسداد شريان الشبكية",
    "لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى مكان الرعاية"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "pvd": {
@@ -449,6 +522,11 @@ const FULL_AR={
    "تتبع المتابعة نصيحة الطبيب",
    "قد يحتاج تمزق الشبكية إلى الليزر أو العلاج بالتبريد",
    "قد يحتاج انفصال الشبكية إلى جراحة"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "papilledema": {
@@ -475,6 +553,11 @@ const FULL_AR={
    "يعتمد على السبب الكامن وقد يشمل طب العيون والأعصاب والطوارئ",
    "يجب تحديد سبب ارتفاع الضغط داخل القحف",
    "علاج ما يظهر في العين وحده غير كافٍ"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema)",
+   "Merck Manual Professional Edition — Papilledema (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO Basic and Clinical Science Course (BCSC), Section 5: Neuro-Ophthalmology."
   ]
  },
  "hyperopia": {
@@ -498,6 +581,11 @@ const FULL_AR={
    "قد تُدرَس جراحة الانكسار لبعض البالغين المختارين بعد تقييم كامل، لكنها لا تناسب الجميع",
    "قد يرتبط طول النظر الكبير عند الأطفال بالحول أو الغمش، لذا فإن تقييم النظر المبكر في الطفولة مهم",
    "لا يستطيع تطبيق أن يحدد وصفة نظارات موثوقة"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness)",
+   "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO Basic and Clinical Science Course (BCSC), Section 3: Clinical Optics and Vision Rehabilitation."
   ]
  }
 };
@@ -513,15 +601,22 @@ const HAD={
   "full": {
    "ov": "Light rays entering the eye from distant objects focus in front of the retina rather than directly on its surface. This occurs either due to excessive axial elongation of the eyeball (Axial Myopia) or increased refractive power of the cornea or crystalline lens (Refractive Myopia).",
    "ca": [
-    "Genetic predisposition (having one or both parents with myopia significantly increases risk).\n• Environmental and behavioral factors: prolonged near work (screens, reading) and limited outdoor sunlight exposure during childhood.\n• In severe cases (Pathological Myopia), progressive scleral stretching causes chorioretinal thinning and degeneration."
+    "Genetic predisposition (having one or both parents with myopia significantly increases risk).",
+    "Environmental and behavioral factors: prolonged near work (screens, reading) and limited outdoor sunlight exposure during childhood.",
+    "In severe cases (Pathological Myopia), progressive scleral stretching causes chorioretinal thinning and degeneration."
    ],
    "pr": [
-    "Blurred and indistinct vision when viewing distant objects (e.g., whiteboards, road signs, television).\n• Clear and sharp vision for near tasks (reading, smartphone use).\n• Frequent squinting to improve visual acuity via the pinhole effect.\n• Eye strain and mild headaches after prolonged distance focusing."
+    "Blurred and indistinct vision when viewing distant objects (e.g., whiteboards, road signs, television).",
+    "Clear and sharp vision for near tasks (reading, smartphone use).",
+    "Frequent squinting to improve visual acuity via the pinhole effect.",
+    "Eye strain and mild headaches after prolonged distance focusing."
    ],
    "vi": "Distant objects appear out-of-focus and blurry with overlapping letter edges and halos around lights at night, whereas near objects remain crisp and completely clear.",
    "dx": [],
    "mg": [
-    "Optical Correction: Spectacles or contact lenses with concave (minus) lenses to diverge incoming light rays onto the retina.\n• Myopia Control: Low-dose atropine eye drops, overnight Orthokeratology (Ortho-K) lenses, or peripheral defocus spectacles/contact lenses.\n• Refractive Surgery (for adults with stable prescriptions): LASIK, SMILE, or Implantable Collamer Lens (ICL)."
+    "Optical Correction: Spectacles or contact lenses with concave (minus) lenses to diverge incoming light rays onto the retina.",
+    "Myopia Control: Low-dose atropine eye drops, overnight Orthokeratology (Ortho-K) lenses, or peripheral defocus spectacles/contact lenses.",
+    "Refractive Surgery (for adults with stable prescriptions): LASIK, SMILE, or Implantable Collamer Lens (ICL)."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/education/preferred-practice-pattern/refractive-errors-ppp-2022)"
@@ -532,15 +627,26 @@ const HAD={
   "full": {
    "ov": "An ocular alignment disorder in which one eye fixates on a target while the fellow eye deviates inward (Esotropia), outward (Exotropia), or vertically (Hypertropia/Hypotropia). This prevents binocular fusion in the visual cortex, leading to sensory suppression or diplopia.",
    "ca": [
-    "Uncorrected refractive errors (especially high hyperopia triggering excessive accommodative convergence in Accommodative Esotropia).\n• Neuromuscular dysfunction of the extraocular muscles.\n• Severe unilateral vision deprivation (Sensory Strabismus) such as congenital cataract or corneal opacity.\n• Neurological or systemic conditions (Cranial Nerve III, IV, or VI palsies, thyroid eye disease, or head trauma)."
+    "Uncorrected refractive errors (especially high hyperopia triggering excessive accommodative convergence in Accommodative Esotropia).",
+    "Neuromuscular dysfunction of the extraocular muscles.",
+    "Severe unilateral vision deprivation (Sensory Strabismus) such as congenital cataract or corneal opacity.",
+    "Neurological or systemic conditions (Cranial Nerve III, IV, or VI palsies, thyroid eye disease, or head trauma)."
    ],
    "pr": [
-    "Noticeable misalignment of one eye (constant or intermittent, often worsening with fatigue or daydreaming).\n• Double vision (Diplopia), particularly in acute or adult-onset cases.\n• Closing or covering one eye in bright sunlight.\n• Abnormal head posture (head tilt or face turn) to compensate for misalignment and minimize diplopia.\n• Reduced depth perception and impaired stereopsis (3D vision)."
+    "Noticeable misalignment of one eye (constant or intermittent, often worsening with fatigue or daydreaming).",
+    "Double vision (Diplopia), particularly in acute or adult-onset cases.",
+    "Closing or covering one eye in bright sunlight.",
+    "Abnormal head posture (head tilt or face turn) to compensate for misalignment and minimize diplopia.",
+    "Reduced depth perception and impaired stereopsis (3D vision)."
    ],
    "vi": "In acquired cases, the patient perceives two overlapping or separated images of a single object (diplopia). In childhood-onset cases, the brain suppresses the deviating eye's image, resulting in loss of 3D depth perception (monocular viewing).",
    "dx": [],
    "mg": [
-    "Full refractive correction with spectacles (primary treatment for accommodative esotropia).\n• Amblyopia therapy when present, using occlusion patching or atropine penalization.\n• Optical prisms incorporated into glasses to align visual images.\n• Vision therapy exercises for specific conditions such as convergence insufficiency.\n• Extraocular muscle surgery to restore mechanical balance and ocular alignment."
+    "Full refractive correction with spectacles (primary treatment for accommodative esotropia).",
+    "Amblyopia therapy when present, using occlusion patching or atropine penalization.",
+    "Optical prisms incorporated into glasses to align visual images.",
+    "Vision therapy exercises for specific conditions such as convergence insufficiency.",
+    "Extraocular muscle surgery to restore mechanical balance and ocular alignment."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO), EyeWiki — Strabismus (https://www.aao.org/eye-health/diseases/strabismus-in-children)"
@@ -555,15 +661,26 @@ const HAD={
   "full": {
    "ov": "A multifactorial disorder of the ocular surface and tear film caused by reduced aqueous tear production (Aqueous-Deficient) or excessive tear evaporation (Evaporative). This leads to tear hyperosmolarity, ocular surface inflammation, and microscopic epithelial damage to the cornea and conjunctiva.",
    "ca": [
-    "Advancing age and hormonal changes (particularly in postmenopausal women).\n• Prolonged digital screen use, which reduces spontaneous blink rate by up to 50%.\n• Meibomian Gland Dysfunction (MGD) and chronic blepharitis.\n• Environmental triggers (dry air, air conditioning, wind, smoke) and systemic medications (antihistamines, antidepressants, isotretinoin).\n• Autoimmune systemic diseases such as Sjögren's syndrome and rheumatoid arthritis."
+    "Advancing age and hormonal changes (particularly in postmenopausal women).",
+    "Prolonged digital screen use, which reduces spontaneous blink rate by up to 50%.",
+    "Meibomian Gland Dysfunction (MGD) and chronic blepharitis.",
+    "Environmental triggers (dry air, air conditioning, wind, smoke) and systemic medications (antihistamines, antidepressants, isotretinoin).",
+    "Autoimmune systemic diseases such as Sjögren's syndrome and rheumatoid arthritis."
    ],
    "pr": [
-    "Burning, stinging, itching, and a gritty or sandy sensation in the eyes.\n• Ocular redness and rapid visual fatigue during reading or digital screen use.\n• Paradoxical reflex tearing triggered by surface irritation.\n• Light sensitivity (Photophobia) and contact lens intolerance.\n• Intermittent blurry vision that temporarily clears after blinking or instilling lubricating drops."
+    "Burning, stinging, itching, and a gritty or sandy sensation in the eyes.",
+    "Ocular redness and rapid visual fatigue during reading or digital screen use.",
+    "Paradoxical reflex tearing triggered by surface irritation.",
+    "Light sensitivity (Photophobia) and contact lens intolerance.",
+    "Intermittent blurry vision that temporarily clears after blinking or instilling lubricating drops."
    ],
    "vi": "Annoying visual fluctuation: text and objects appear clear immediately after a blink, then blur or break up within seconds as the tear film ruptures (rapid Tear Film Breakup Time), accompanied by increased glare sensitivity.",
    "dx": [],
    "mg": [
-    "First-Line Therapy: Lubricating artificial tears (preferably preservative-free) and nighttime lubricating gels or ointments.\n• Treating Underlying Causes: Warm compresses, MGD management, and visual ergonomics (20-20-20 rule).\n• Topical Anti-inflammatory Medications: Cyclosporine, Lifitegrast, or short-term topical corticosteroids.\n• Punctal plugs to block tear drainage and retain natural tears on the ocular surface."
+    "First-Line Therapy: Lubricating artificial tears (preferably preservative-free) and nighttime lubricating gels or ointments.",
+    "Treating Underlying Causes: Warm compresses, MGD management, and visual ergonomics (20-20-20 rule).",
+    "Topical Anti-inflammatory Medications: Cyclosporine, Lifitegrast, or short-term topical corticosteroids.",
+    "Punctal plugs to block tear drainage and retain natural tears on the ocular surface."
    ],
    "src": [
     "MSD Manuals Professional Edition — Keratoconjunctivitis Sicca (https://www.msdmanuals.com/professional/eye-disorders/corneal-disorders/keratoconjunctivitis-sicca)"
@@ -578,15 +695,21 @@ const HAD={
   "full": {
    "ov": "A progressive, non-inflammatory ectatic corneal disease in which weakened stromal collagen cross-links cause gradual thinning of the cornea (typically central or inferotemporal) and forward conical protrusion, inducing severe irregular astigmatism and progressive myopia.",
    "ca": [
-    "Genetic predisposition (typically presenting in adolescence or early twenties and progressing into the thirties).\n• Chronic, vigorous eye rubbing, which is the strongest mechanical risk factor for disease progression.\n• Strong association with chronic ocular allergy (Vernal Keratoconjunctivitis) and certain connective tissue or genetic disorders."
+    "Genetic predisposition (typically presenting in adolescence or early twenties and progressing into the thirties).",
+    "Chronic, vigorous eye rubbing, which is the strongest mechanical risk factor for disease progression.",
+    "Strong association with chronic ocular allergy (Vernal Keratoconjunctivitis) and certain connective tissue or genetic disorders."
    ],
    "pr": [
-    "Progressive, rapid decline in visual acuity requiring frequent spectacle prescription updates without achieving crisp vision.\n• Halos, glare, starbursts, and monocular ghosting or multiple images (Monocular Polyopia), especially at night.\n• Heightened light sensitivity and chronic ocular irritation."
+    "Progressive, rapid decline in visual acuity requiring frequent spectacle prescription updates without achieving crisp vision.",
+    "Halos, glare, starbursts, and monocular ghosting or multiple images (Monocular Polyopia), especially at night.",
+    "Heightened light sensitivity and chronic ocular irritation."
    ],
    "vi": "Complex optical distortion (irregular astigmatism): letters and point light sources appear smeared, stretched, or duplicated with overlapping ghost images and radiating starburst streaks that standard glasses cannot fully correct.",
    "dx": [],
    "mg": [
-    "Halting Progression: Corneal Collagen Cross-Linking (CXL) using riboflavin (Vitamin B2) and UV-A light to strengthen stromal collagen fibers.\n• Visual Rehabilitation: Glasses in very early stages, transitioning to Rigid Gas Permeable (RGP), hybrid, or Scleral contact lenses to vault over the irregular cornea.\n• Intracorneal ring segments (Intacs) to flatten the cone, or corneal transplantation (Keratoplasty) in advanced scarred stages."
+    "Halting Progression: Corneal Collagen Cross-Linking (CXL) using riboflavin (Vitamin B2) and UV-A light to strengthen stromal collagen fibers.",
+    "Visual Rehabilitation: Glasses in very early stages, transitioning to Rigid Gas Permeable (RGP), hybrid, or Scleral contact lenses to vault over the irregular cornea.",
+    "Intracorneal ring segments (Intacs) to flatten the cone, or corneal transplantation (Keratoplasty) in advanced scarred stages."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO) — Corneal Cross-Linking (https://www.aao.org/eye-health/treatments/corneal-cross-linking-2)"
@@ -601,15 +724,22 @@ const HAD={
   "full": {
    "ov": "An acute, sterile (non-infectious) inflammatory reaction of the cornea and conjunctiva triggered by bacterial endotoxins trapped beneath a contact lens—most commonly during overnight wear—resulting in conjunctival vasodilation and peripheral subepithelial corneal infiltrates without an overlying epithelial defect.",
    "ca": [
-    "Sleeping in contact lenses (extended/overnight wear), which induces corneal hypoxia and halts post-lens tear exchange.\n• Tight-fitting or poorly moving contact lenses that trap metabolic debris and bacterial toxins.\n• Colonization of the lens surface or storage case by Gram-negative bacteria (e.g., Pseudomonas aeruginosa, Haemophilus influenzae)."
+    "Sleeping in contact lenses (extended/overnight wear), which induces corneal hypoxia and halts post-lens tear exchange.",
+    "Tight-fitting or poorly moving contact lenses that trap metabolic debris and bacterial toxins.",
+    "Colonization of the lens surface or storage case by Gram-negative bacteria (e.g., Pseudomonas aeruginosa, Haemophilus influenzae)."
    ],
    "pr": [
-    "Waking up from sleep with sudden, severe ocular pain, burning, and marked redness (typically unilateral).\n• Profuse tearing, intense photophobia, and involuntary eyelid spasm (blepharospasm).\n• Complete inability to tolerate contact lens wear."
+    "Waking up from sleep with sudden, severe ocular pain, burning, and marked redness (typically unilateral).",
+    "Profuse tearing, intense photophobia, and involuntary eyelid spasm (blepharospasm).",
+    "Complete inability to tolerate contact lens wear."
    ],
    "vi": "Central visual acuity usually remains intact because corneal infiltrates are peripheral, but the patient experiences mild haziness from excessive tearing alongside severe light sensitivity and painful glare.",
    "dx": [],
    "mg": [
-    "Immediate discontinuation of contact lens wear until complete resolution, with slit-lamp examination to rule out infectious microbial keratitis.\n• Preservative-free lubricating drops to soothe the ocular surface.\n• Prophylactic topical antibiotics and occasionally a mild topical steroid under close supervision once epithelial integrity is confirmed.\n• Refitting with higher oxygen-transmissible lenses, strict avoidance of overnight wear, and replacing lenses and cases."
+    "Immediate discontinuation of contact lens wear until complete resolution, with slit-lamp examination to rule out infectious microbial keratitis.",
+    "Preservative-free lubricating drops to soothe the ocular surface.",
+    "Prophylactic topical antibiotics and occasionally a mild topical steroid under close supervision once epithelial integrity is confirmed.",
+    "Refitting with higher oxygen-transmissible lenses, strict avoidance of overnight wear, and replacing lenses and cases."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO) — Contact Lens-Related Eye Infections (https://www.aao.org/eye-health/diseases/contact-lens-related-eye-infections)"
@@ -624,15 +754,22 @@ const HAD={
   "full": {
    "ov": "Progressive opacification of the normally transparent crystalline lens caused by protein aggregation and hydration changes within lens fibers. Subtypes include Nuclear (central yellowing and hardening), Cortical (spoke-like peripheral opacities), and Posterior Subcapsular (PSC, plaque-like opacity near the visual axis causing severe glare).",
    "ca": [
-    "Natural aging (the most common cause due to cumulative oxidative stress on lens proteins).\n• Chronic ultraviolet (UV) radiation exposure and smoking.\n• Systemic diabetes mellitus or prolonged systemic/topical corticosteroid use (strongly linked to PSC cataracts).\n• Ocular trauma, uveitis, or congenital factors."
+    "Natural aging (the most common cause due to cumulative oxidative stress on lens proteins).",
+    "Chronic ultraviolet (UV) radiation exposure and smoking.",
+    "Systemic diabetes mellitus or prolonged systemic/topical corticosteroid use (strongly linked to PSC cataracts).",
+    "Ocular trauma, uveitis, or congenital factors."
    ],
    "pr": [
-    "Painless, gradual clouding or blurring of vision (like looking through a foggy or dusty window).\n• Faded, yellowed colors and reduced contrast sensitivity.\n• Severe glare and halos around headlights at night, making night driving difficult.\n• Temporary improvement in near vision ('Second Sight') in nuclear cataracts due to increased lens refractive index."
+    "Painless, gradual clouding or blurring of vision (like looking through a foggy or dusty window).",
+    "Faded, yellowed colors and reduced contrast sensitivity.",
+    "Severe glare and halos around headlights at night, making night driving difficult.",
+    "Temporary improvement in near vision ('Second Sight') in nuclear cataracts due to increased lens refractive index."
    ],
    "vi": "Images look washed out, hazy, and dimmed as if viewed through a yellowish foggy film, with intense light scatter (glare) and markedly reduced contrast in both dim and very bright lighting.",
    "dx": [],
    "mg": [
-    "Early Stages: Updating spectacle prescriptions, increasing reading illumination, and wearing anti-glare sunglasses.\n• Definitive Surgical Treatment (when cataracts impair daily activities): Phacoemulsification ultrasound extraction of the cloudy lens followed by implantation of a clear Intraocular Lens (IOL)."
+    "Early Stages: Updating spectacle prescriptions, increasing reading illumination, and wearing anti-glare sunglasses.",
+    "Definitive Surgical Treatment (when cataracts impair daily activities): Phacoemulsification ultrasound extraction of the cloudy lens followed by implantation of a clear Intraocular Lens (IOL)."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO) — What Are Cataracts? (https://www.aao.org/eye-health/diseases/what-are-cataracts)"
@@ -643,15 +780,21 @@ const HAD={
   "full": {
    "ov": "A chronic, progressive optic neuropathy characterized by gradual apoptosis of retinal ganglion cells and optic disc cupping. It is typically associated with impaired aqueous humor outflow through the trabecular meshwork and elevated intraocular pressure (IOP), despite an anatomically open anterior chamber angle.",
    "ca": [
-    "Increased resistance to aqueous humor outflow within the trabecular meshwork raising IOP beyond the optic nerve head's tolerance.\n• Key Risk Factors: Age over 40–60 years, positive family history of glaucoma, African ancestry, high myopia, thin central corneal thickness (CCT), and diabetes."
+    "Increased resistance to aqueous humor outflow within the trabecular meshwork raising IOP beyond the optic nerve head's tolerance.",
+    "Key Risk Factors: Age over 40–60 years, positive family history of glaucoma, African ancestry, high myopia, thin central corneal thickness (CCT), and diabetes."
    ],
    "pr": [
-    "Known as the 'Silent Thief of Sight' because it is completely painless and asymptomatic in early-to-moderate stages.\n• Gradual, unnoticed loss of peripheral visual field, classically starting as arcuate scotomas.\n• Advanced stages: severe constriction of the visual field ('Tunnel Vision') followed by central vision loss if untreated."
+    "Known as the 'Silent Thief of Sight' because it is completely painless and asymptomatic in early-to-moderate stages.",
+    "Gradual, unnoticed loss of peripheral visual field, classically starting as arcuate scotomas.",
+    "Advanced stages: severe constriction of the visual field ('Tunnel Vision') followed by central vision loss if untreated."
    ],
    "vi": "Initially, vision appears completely normal because the brain fills in peripheral blind spots. As nerve fiber loss progresses, peripheral surroundings fade away until the patient sees as if looking through a narrow tube (Tunnel Vision), with central sharpness preserved until late stages.",
    "dx": [],
    "mg": [
-    "Primary goal is lowering IOP to halt further optic nerve damage (existing vision loss is irreversible):\n• Topical IOP-lowering eye drops: Prostaglandin analogs (Latanoprost), beta-blockers (Timolol), carbonic anhydrase inhibitors, or alpha-agonists.\n• Laser Therapy: Selective Laser Trabeculoplasty (SLT) to enhance aqueous drainage.\n• Surgery: Trabeculectomy or glaucoma drainage implants (tube shunts) for refractory cases."
+    "Primary goal is lowering IOP to halt further optic nerve damage (existing vision loss is irreversible):",
+    "Topical IOP-lowering eye drops: Prostaglandin analogs (Latanoprost), beta-blockers (Timolol), carbonic anhydrase inhibitors, or alpha-agonists.",
+    "Laser Therapy: Selective Laser Trabeculoplasty (SLT) to enhance aqueous drainage.",
+    "Surgery: Trabeculectomy or glaucoma drainage implants (tube shunts) for refractory cases."
    ],
    "src": [
     "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma (https://www.aao.org/education/preferred-practice-pattern/primary-open-angle-glaucoma-ppp)"
@@ -662,15 +805,21 @@ const HAD={
   "full": {
    "ov": "Degenerative deterioration of the macula, the central retina responsible for sharp straight-ahead vision. It presents as Dry AMD (accumulation of yellow subretinal deposits called drusen and retinal pigment epithelium atrophy) or Wet/Neovascular AMD (abnormal choroidal neovascularization leaking fluid and blood under the macula).",
    "ca": [
-    "Advancing age (the leading cause of central vision loss in adults over 55–60 years).\n• Cigarette smoking (doubles to triples disease risk).\n• Genetic susceptibility, cumulative UV/blue light exposure, hypertension, obesity, and low dietary antioxidant intake."
+    "Advancing age (the leading cause of central vision loss in adults over 55–60 years).",
+    "Cigarette smoking (doubles to triples disease risk).",
+    "Genetic susceptibility, cumulative UV/blue light exposure, hypertension, obesity, and low dietary antioxidant intake."
    ],
    "pr": [
-    "Blurred, gray, or dark blind spot in the center of the visual field (Central Scotoma).\n• Distortion of straight lines appearing wavy or bent (Metamorphopsia), such as door frames or lines of text.\n• Severe difficulty reading, recognizing faces, and driving, while peripheral navigation vision remains intact."
+    "Blurred, gray, or dark blind spot in the center of the visual field (Central Scotoma).",
+    "Distortion of straight lines appearing wavy or bent (Metamorphopsia), such as door frames or lines of text.",
+    "Severe difficulty reading, recognizing faces, and driving, while peripheral navigation vision remains intact."
    ],
    "vi": "Peripheral surroundings remain clear, but a blurry or dark smudge sits directly in the center of vision—obscuring faces or words being read—while straight edges appear noticeably warped and wavy.",
    "dx": [],
    "mg": [
-    "Dry AMD: No cure reverses tissue atrophy, but AREDS2 antioxidant/mineral supplements (Vitamins C & E, zinc, copper, lutein, zeaxanthin) slow intermediate progression; complement inhibitors are used for select geographic atrophy cases.\n• Wet AMD: Intravitreal Anti-VEGF injections (Ranibizumab, Aflibercept, Faricimab) to halt neovascular leakage and preserve vision.\n• Low vision rehabilitation using optical and electronic magnifiers."
+    "Dry AMD: No cure reverses tissue atrophy, but AREDS2 antioxidant/mineral supplements (Vitamins C & E, zinc, copper, lutein, zeaxanthin) slow intermediate progression; complement inhibitors are used for select geographic atrophy cases.",
+    "Wet AMD: Intravitreal Anti-VEGF injections (Ranibizumab, Aflibercept, Faricimab) to halt neovascular leakage and preserve vision.",
+    "Low vision rehabilitation using optical and electronic magnifiers."
    ],
    "src": [
     "IOVS — Age-Related Macular Degeneration Reference (https://iovs.arvojournals.org/article.aspx?articleid=2407193)"
@@ -681,15 +830,22 @@ const HAD={
   "full": {
    "ov": "Acute inflammatory demyelination of the optic nerve fibers, disrupting action potential conduction from the retina to the visual cortex. It is strongly associated with Multiple Sclerosis (MS) and other autoimmune demyelinating disorders.",
    "ca": [
-    "Autoimmune demyelinating diseases, predominantly Multiple Sclerosis (MS) or Neuromyelitis Optica (NMO).\n• Post-viral or bacterial infections (measles, mumps, Lyme disease, severe sinusitis).\n• Idiopathic cases with no identifiable systemic trigger."
+    "Autoimmune demyelinating diseases, predominantly Multiple Sclerosis (MS) or Neuromyelitis Optica (NMO).",
+    "Post-viral or bacterial infections (measles, mumps, Lyme disease, severe sinusitis).",
+    "Idiopathic cases with no identifiable systemic trigger."
    ],
    "pr": [
-    "Acute, rapid monocular vision loss progressing over hours to a few days.\n• Retrobulbar eye pain that characteristically worsens with eye movement.\n• Marked loss of color saturation, especially red objects appearing washed-out or pinkish (Red Desaturation).\n• Relative Afferent Pupillary Defect (RAPD) and a central visual field scotoma."
+    "Acute, rapid monocular vision loss progressing over hours to a few days.",
+    "Retrobulbar eye pain that characteristically worsens with eye movement.",
+    "Marked loss of color saturation, especially red objects appearing washed-out or pinkish (Red Desaturation).",
+    "Relative Afferent Pupillary Defect (RAPD) and a central visual field scotoma."
    ],
    "vi": "Vision in the affected eye appears dimmed and centrally washed-out as if brightness were turned down, with faded colors (especially reds) and temporary worsening of blur during exercise or elevated body temperature (Uhthoff's phenomenon).",
    "dx": [],
    "mg": [
-    "High-dose intravenous corticosteroids (IV Methylprednisolone) to accelerate visual recovery and reduce acute nerve inflammation, followed by an oral steroid taper.\n• Brain and orbital MRI to evaluate demyelinating white-matter lesions and initiate disease-modifying MS therapy when indicated.\n• Regular follow-up of visual acuity, color vision, and visual fields."
+    "High-dose intravenous corticosteroids (IV Methylprednisolone) to accelerate visual recovery and reduce acute nerve inflammation, followed by an oral steroid taper.",
+    "Brain and orbital MRI to evaluate demyelinating white-matter lesions and initiate disease-modifying MS therapy when indicated.",
+    "Regular follow-up of visual acuity, color vision, and visual fields."
    ],
    "src": [
     "Ophthalmology Times — Optic Neuritis Clinical Coverage (https://www.ophthalmologytimes.com/view/aao-2026-new-trials-target-optic-neuritis-treatment-questions)"
@@ -720,8 +876,8 @@ const RAH={
   "mg": "Management includes good control of blood glucose, blood pressure, and cholesterol, together with scheduled retinal examinations. Depending on severity, treatment may include intravitreal anti-VEGF injections, laser treatment, or vitrectomy in selected cases. Treatment is individualized by an eye specialist.",
   "imp": "People with diabetes need regular retinal screening even when vision seems normal. Sudden changes in vision, a sudden increase in floaters, or a dark area in vision require urgent assessment.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy);",
-   "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy);",
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy)",
+   "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
@@ -733,8 +889,8 @@ const RAH={
   "mg": "Treatment addresses the underlying cause, such as glasses or treatment of cataract or strabismus when indicated. Patching the stronger eye or prescribed atropine drops may encourage use of the weaker eye. Treatment must be planned and monitored by an eye-care professional.",
   "imp": "Early detection matters because treatment is generally more effective during childhood. Children should have age-appropriate vision screening, even if they do not report a problem.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye);",
-   "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye);",
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye)",
+   "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO Basic and Clinical Science Course (BCSC), Section 6: Pediatric Ophthalmology and Strabismus."
   ]
  },
@@ -746,8 +902,8 @@ const RAH={
   "mg": "Avoiding known triggers and not rubbing the eyes may help. Cool compresses and artificial tears can provide relief. A clinician may recommend anti-allergy eye drops. Steroid eye drops should only be used under specialist supervision.",
   "imp": "Significant pain, marked light sensitivity, reduced vision, or an unusual one-sided red eye is not typical of simple allergy and should be assessed promptly.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies);",
-   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
@@ -759,8 +915,8 @@ const RAH={
   "mg": "Management depends on the particle’s location and depth. A trained clinician may remove a superficial particle and assess for abrasion or infection. Follow-up and prescribed treatment depend on the injury. Do not attempt to remove an embedded object yourself.",
   "imp": "High-speed injuries, an embedded object, severe pain, or reduced vision require emergency assessment. Do not rub or press on the eye.",
   "src": [
-   "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries);",
-   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
@@ -772,8 +928,8 @@ const RAH={
   "mg": "Prompt medical assessment is important. Oral antiviral medication is commonly used, ideally early in the illness. An ophthalmologist may prescribe additional treatment depending on ocular involvement. Steroid eye drops must not be used without specialist direction and monitoring.",
   "imp": "A painful rash near the eye or on the forehead, especially with eye symptoms, needs urgent same-day medical assessment because complications can threaten vision.",
   "src": [
-   "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus);",
-   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO Basic and Clinical Science Course (BCSC), Section 8: External Disease and Cornea."
   ]
  },
@@ -785,9 +941,8 @@ const RAH={
   "mg": "The person should be referred immediately to an emergency department or stroke center. The treating team determines the appropriate investigations and management. There is no safe home treatment for a suspected retinal artery blockage.",
   "imp": "Sudden loss of vision in one eye is an emergency, even when there is no pain. Do not wait for a routine appointment or drive yourself to care.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp);",
-   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease;",
-   "AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp)",
+   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
  "pvd": {
@@ -798,8 +953,8 @@ const RAH={
   "mg": "If no retinal tear or other complication is found, treatment may not be needed, but follow- up should follow the clinician’s advice. A retinal tear may require laser or cryotherapy; retinal detachment may require surgery.",
   "imp": "A sudden increase in floaters, new flashes, a curtain or shadow in the field of vision, or reduced vision requires urgent same-day eye assessment.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment);",
-   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf);",
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment)",
+   "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/_data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
   ]
  },
@@ -811,8 +966,8 @@ const RAH={
   "mg": "Treatment depends on the underlying cause and may involve ophthalmology, neurology, and emergency services. The cause of raised intracranial pressure must be identified; treating the eye finding alone is not sufficient.",
   "imp": "Suspected papilledema requires urgent medical evaluation, especially with a new severe headache, vomiting, repeated visual disturbances, or neurological symptoms.",
   "src": [
-   "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema);",
-   "Merck Manual Professional Edition, “Papilledema” (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema);",
+   "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema)",
+   "Merck Manual Professional Edition — Papilledema (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO Basic and Clinical Science Course (BCSC), Section 5: Neuro-Ophthalmology."
   ]
  },
@@ -824,10 +979,10 @@ const RAH={
   "mg": "Glasses or contact lenses can correct hyperopia. Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone.",
   "imp": "Significant hyperopia in children may be associated with strabismus or amblyopia. Early childhood vision assessment is important; an app cannot determine a reliable glasses prescription.",
   "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness);",
-   "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia);",
+   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness)",
+   "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia)",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO Basic and Clinical Science Course (BCSC), Section 3: Clinical Optics and Vision Rehabilitation."
-    ]
+  ]
  }
 };
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
