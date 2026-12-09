@@ -462,7 +462,7 @@ const FULL_AR={
    "فحص رؤية الألوان لدى أخصائي البصريات أو طبيب العيون لتحديد النوع والدرجة"
   ],
   "mg": [
-   "الحالات الوراثية لا علاج نهائياً لها، لكن قد تساعد بعض الفلاتر أو التطبيقات في مواقف معينة",
+   "الحالات الوراثية لا علاج نهائي لها، لكن قد تساعد بعض الفلاتر أو التطبيقات في مواقف معينة",
    "يُنصح بالتقييم الطبي السريع إذا تغيّر تمييز الألوان فجأة أو اختلف بشكل واضح بين العينين"
   ],
   "src": [
@@ -1135,7 +1135,7 @@ const RAH={
  "papilledema": {
   "ov": "Papilledema is swelling of the optic disc specifically caused by raised pressure inside the skull (intracranial pressure). It is a clinical sign rather than a diagnosis by itself and may indicate a serious underlying condition.",
   "ca": [
-   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to optic disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
+   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
   "pr": "There may be no early visual symptoms. Possible symptoms include headache, brief episodes of dimming or loss of vision, double vision, nausea, vomiting, or pulsatile tinnitus.",
   "dx": "Assessment includes optic-disc examination, visual-field testing, OCT, and blood-pressure measurement. Brain imaging and venous imaging are often required. A lumbar puncture may be considered by the medical team after imaging when appropriate.",
   "mg": "Treatment depends on the underlying cause and may involve ophthalmology, neurology, and emergency services. The cause of raised intracranial pressure must be identified; treating the eye finding alone is not sufficient.",
@@ -1163,3 +1163,4 @@ const RAH={
 };
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
 UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
+```[cite: 1, 13, 14]
