@@ -6,20 +6,29 @@ try{lang=localStorage.getItem('lang')||'ar'}catch(e){}
 
 function setLang(l){
   lang=l;try{localStorage.setItem('lang',l)}catch(e){}
-  const u=UI[l];
+  if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined'){
+    if($('msg'))$('msg').textContent='تعذر تحميل بيانات المحاكي (js/data.js). تحقق من وجود الملف وسلامة صياغته.';
+    return;
+  }
+  const u=UI[l]||UI.en;
   document.documentElement.lang=u.lang;document.documentElement.dir=u.dir;
-  document.querySelectorAll('[data-t]').forEach(el=>el.innerHTML=u[el.dataset.t]);
+  document.querySelectorAll('[data-t]').forEach(el=>{
+    if(u[el.dataset.t]!==undefined)el.innerHTML=u[el.dataset.t];
+  });
   $('modes').innerHTML='';
   Object.keys(EN).forEach(k=>{
     const b=document.createElement('button');b.dataset.m=k;
-    b.textContent=(l==='ar'?AR:EN)[k].n;
+    const item=(l==='ar'?AR:EN)[k]||EN[k];
+    b.textContent=item?item.n:k;
     b.onclick=()=>{mode=k;apply()};$('modes').appendChild(b);
   });
   apply();
 }
 
 function apply(){
-  const k=sev.value/100,isColor=!!MAT[mode],u=UI[lang],d=(lang==='ar'?AR:EN)[mode];
+  if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined')return;
+  const k=sev.value/100,isColor=!!MAT[mode],u=UI[lang]||UI.en;
+  const d=((lang==='ar'?AR:EN)[mode])||EN[mode]||EN.normal;
   $('pct').textContent=(isColor?100:sev.value)+'%';
   $('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
@@ -74,7 +83,7 @@ function apply(){
     m2='linear-gradient(to top, #000 0%, #000 25%, transparent 75%)';
   }
   if(mode==='strabismus'){
-    f='url(#diplopia)';$('dp-off').setAttribute('dx',(k*46).toFixed(1));$('dp-off').setAttribute('dy',(k*6).toFixed(1));
+    f='url(#diplopia)';if($('dp-off')){$('dp-off').setAttribute('dx',(k*46).toFixed(1));$('dp-off').setAttribute('dy',(k*6).toFixed(1));}
   }
   if(mode==='dryeye'){
     f=`brightness(${fx(1+k*.1)}) contrast(${fx(1-k*.1)})`;b2=`blur(${px(k*6)})`;
@@ -82,7 +91,7 @@ function apply(){
   }
   if(mode==='keratoconus'){
     f=`blur(${px(k*1.2)}) url(#ghost3)`;
-    [[7,4],[-6,-3],[3,-9]].forEach((v,i)=>{const e=$('g'+(i+1));e.setAttribute('dx',(v[0]*k).toFixed(1));e.setAttribute('dy',(v[1]*k).toFixed(1))});
+    [[7,4],[-6,-3],[3,-9]].forEach((v,i)=>{const e=$('g'+(i+1));if(e){e.setAttribute('dx',(v[0]*k).toFixed(1));e.setAttribute('dy',(v[1]*k).toFixed(1));}});
     o=`linear-gradient(115deg, transparent 40%, rgba(255,255,255,${fx(k*.14)}) 50%, transparent 60%)`;
   }
   if(mode==='clare'){
@@ -97,20 +106,22 @@ function apply(){
     const m=MAT[mode],r=[];
     for(let i=0;i<3;i++)r.push(m[i*3],m[i*3+1],m[i*3+2],0,0);
     r.push(0,0,0,1,0);
-    $('m-'+mode).setAttribute('values',r.join(' '));f=`url(#${mode})`;
+    const matEl=$('m-'+mode);
+    if(matEl)matEl.setAttribute('values',r.join(' '));
+    f=`url(#${mode})`;
   }
   scene.style.filter=f;ov.style.background=o;
   ov2.style.backdropFilter=ov2.style.webkitBackdropFilter=b2;
   ov2.style.maskImage=ov2.style.webkitMaskImage=m2;
-  $('badge').textContent=d.n;
-  const full=d.full||EN[mode].full;
+  if($('badge')&&d)$('badge').textContent=d.n;
+  const full=(d&&d.full)||(EN[mode]&&EN[mode].full);
   if(full){
-    const F=full,S=u.sec,ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+    const F=full,S=u.sec||[],ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
     const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'(<a href="$1" target="_blank" rel="noopener">link</a>)')+'</li>').join('')+'</ul>';
-    const blk=(t,h)=>h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
-    $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg)+blk(u.imp,F.imp)+(F.src?`<h3>${u.src}</h3>`+lk(F.src):'');
-  }else{
-    $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause}</h3><p>${d.cause}</p><h3>${u.sym}</h3><p>${d.sym}</p><h3>${u.see}</h3><p>${d.see}</p>`;
+    const blk=(t,h)=>t&&h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
+    $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg)+blk(u.imp,F.imp)+(F.src&&u.src?`<h3>${u.src}</h3>`+lk(F.src):'');
+  }else if(d){
+    $('info').innerHTML=`<h2>${d.n}</h2><h3>${u.cause||''}</h3><p>${d.cause||''}</p><h3>${u.sym||''}</h3><p>${d.sym||''}</p><h3>${u.see||''}</h3><p>${d.see||''}</p>`;
   }
 }
 sev.oninput=apply;
