@@ -38,11 +38,6 @@ function apply(){
     const a=fx(.35+k*.55),sp=(x,y,r)=>`radial-gradient(circle at ${x}% ${y}%, rgba(40,5,5,${a}) 0 ${r*.5}%, transparent ${r}%)`;
     o=[sp(30,40,9),sp(62,30,10),sp(48,58,12),sp(72,66,9),sp(22,70,8),sp(80,42,7),sp(40,24,6)].join(',');
   }
-  if(mode==='ntg'){
-    f=`brightness(${fx(1-k*.1)})`;
-    const c=82-k*52;
-    o=`linear-gradient(to bottom, rgba(0,0,0,${fx(k*.75)}) 0%, transparent 40%), radial-gradient(ellipse 90% 80% at 50% 55%, transparent ${c}%, rgba(0,0,0,.88) ${c+24}%)`;
-  }
   if(mode==='amblyopia'){
     b2=`blur(${px(k*9)}) saturate(.8)`;
     m2='linear-gradient(to right, transparent 47%, #000 53%)';
@@ -80,10 +75,6 @@ function apply(){
   }
   if(mode==='strabismus'){
     f='url(#diplopia)';$('dp-off').setAttribute('dx',(k*46).toFixed(1));$('dp-off').setAttribute('dy',(k*6).toFixed(1));
-  }
-  if(mode==='blepharitis'){
-    f=`blur(${px(k*1.6)}) brightness(${fx(1+k*.08)}) contrast(${fx(1-k*.08)})`;
-    o=`radial-gradient(ellipse at 50% 20%, rgba(255,255,255,${fx(k*.28)}) 0, transparent 70%)`;
   }
   if(mode==='dryeye'){
     f=`brightness(${fx(1+k*.1)}) contrast(${fx(1-k*.1)})`;b2=`blur(${px(k*6)})`;
