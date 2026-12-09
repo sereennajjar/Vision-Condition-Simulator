@@ -1,15 +1,14 @@
 // Content for each condition. Edit text here.
 const EN = {
-  normal:{n:'Normal vision',cause:'A healthy eye focuses light sharply onto the retina while three cone photoreceptor classes (L, M, and S cones) work in balance with rod cells and visual pathways to perceive fine detail, motion, and accurate color across varying lighting.',sym:'Crisp focus, full central and peripheral visual field, strong contrast sensitivity, and accurate color discrimination.',see:'Have a comprehensive eye exam every 1–2 years (or as advised by your eye care professional), even if your vision feels clear and normal.'},
+  normal:{n:'Normal vision',cause:'A healthy eye focuses light sharply on the retina, and the brain combines both eyes into a clear, colorful picture.',sym:'Sharp detail, full field of view and accurate color.',see:'Have an eye exam every 1–2 years, even if your vision feels fine.'},
   myopia:{n:'Myopia (short-sightedness)',cause:'The eye is too long, or the cornea is too curved, so light focuses in front of the retina. Linked to genetics and heavy near work.',sym:'Distant objects look blurry while near objects stay clear. Squinting and headaches are common.',see:'If you need to squint to see the board or read signs, or your vision keeps changing. Glasses or lenses correct myopia.'},
   cataract:{n:'Cataract',cause:'The natural lens becomes cloudy, usually with age, but also from diabetes, steroids, injury, or UV exposure.',sym:'Cloudy, hazy, or yellowed vision, faded colors, glare around lights, and poor night vision.',see:'As soon as vision becomes cloudy or glare affects daily life. Surgery to replace the lens is very effective.'},
   glaucoma:{n:'Glaucoma',cause:'Damage to the optic nerve, often linked to high eye pressure. Peripheral vision is lost first.',sym:'Tunnel vision as side vision slowly disappears. Early stages usually have no symptoms, which is why it is called the silent thief of sight.',see:'Regular eye exams are key, especially with a family history, diabetes, or age over 40. Sudden eye pain with halos and nausea is an emergency.'},
   macular:{n:'Macular degeneration (AMD)',cause:'Damage to the macula, the central part of the retina, mostly age related. Risk is higher with smoking and family history.',sym:'A dark or blurry spot in the center of vision, with wavy lines. Side vision stays normal, but reading and faces become hard.',see:'As soon as you notice central blur or wavy lines. Early treatment can slow some types.'},
-  protan:{n:'Red-green color blindness (protan)',cause:'Reduced sensitivity (protanomaly) or absence (protanopia) of long-wavelength-sensitive (L) cones in the retina, typically inherited via the X chromosome and affecting males more often.',sym:'Reds look darker, dimmer, and less bright, while red, green, brown, and dark gray hues are easily confused or merge together.',see:'Consider a color vision test early—especially before choosing color-critical careers or driving tasks—and use clear labels, contrast, and assistive tools.'},
-  deutan:{n:'Red-green color blindness (deutan)',cause:'Reduced sensitivity (deuteranomaly) or absence (deuteranopia) of medium-wavelength-sensitive (M) cones; the most common inherited color vision deficiency.',sym:'Greens often look beige, olive, or brownish, and red, green, and brown shades blur together, while red brightness stays closer to normal than in protan.',see:'Ask for a color vision test if you notice trouble separating color-coded information, and rely on shapes, patterns, contrast, and text labels rather than color alone.'},
-  tritan:{n:'Blue-yellow color blindness (tritan)',cause:'Reduced sensitivity (tritanomaly) or absence (tritanopia) of short-wavelength-sensitive (S) cones; rare compared to red-green deficiencies, and either inherited or acquired from eye disease, medications, or aging.',sym:'Blues and greens are confused, while yellows, pinks, and light purples look pale, washed out, or shifted toward gray or white.',see:'Get a prompt eye exam if color perception changes suddenly or in one eye, as acquired shifts can signal another ocular or general health issue.'},
+  protan:{n:'Red-green color blindness (protan)',cause:'Missing or faulty red-sensitive cones. It is inherited and mostly affects males.',sym:'Reds look darker and dull, and red and green are easily confused.',see:'A color vision test is worth doing before choosing careers that depend on color. There is no cure, but special lenses and apps can help.'},
+  deutan:{n:'Red-green color blindness (deutan)',cause:'Missing or faulty green-sensitive cones. It is the most common form and is inherited.',sym:'Greens look beige or brownish, and reds, greens and browns blur together.',see:'If you notice trouble telling colors apart, ask for a color vision test. There is no cure, but tools can help.'},
+  tritan:{n:'Blue-yellow color blindness (tritan)',cause:'Missing or faulty blue-sensitive cones. It is rare. It can be inherited, or acquired from disease, medication, or aging.',sym:'Blues and greens are confused, and yellows and pinks look washed out.',see:'If color vision changes suddenly, since acquired changes can signal another eye or health problem.'},
   dr:{n:'Diabetic retinopathy',cause:'High blood sugar damages the tiny blood vessels in the retina. Fluid can leak into the macula and cause swelling (diabetic macular edema).',sym:'Early on there may be no symptoms. Later: blurred or fluctuating vision, floaters, dark spots and trouble reading.',see:'People with diabetes need regular retinal screening even when vision seems normal. See a doctor urgently for sudden vision changes, a sudden rise in floaters, or a dark area in your vision.'},
-  ntg:{n:'Normal-tension glaucoma',cause:'The optic nerve slowly degenerates even though eye pressure measures in the normal range. Reduced blood flow to the nerve, family history and low night-time blood pressure play a role.',sym:'Painless, with no early symptoms. Side vision slowly narrows, and central vision is often affected later.',see:'A normal pressure reading does not rule out glaucoma. Keep your scheduled reviews and get checked promptly for any new or sudden visual change.'},
   amblyopia:{n:'Amblyopia (lazy eye)',cause:'During childhood the brain does not develop normal vision for one eye, often because of a squint, a big difference in prescription between the eyes, or something blocking vision such as a congenital cataract.',sym:'Reduced vision in one eye, poor depth perception, squinting, closing one eye or tilting the head. A child often does not realize anything is wrong. This simulation blurs one half of the view to show a weaker eye.',see:'Children should have vision screening even if they say they see fine. Treatment (glasses, patching or drops) works best in childhood.'},
   allergic:{n:'Allergic conjunctivitis',cause:'An allergic reaction of the eye surface to pollen, dust mites, mold or pet dander. It is not contagious and is common in people with asthma, eczema or hay fever.',sym:'Itching is the typical sign, along with redness, watery eyes, burning and puffy eyelids, usually in both eyes.',see:'Strong pain, marked light sensitivity, reduced vision, or a red eye on one side only is not typical of allergy and needs prompt assessment. Avoid rubbing your eyes.'},
   foreign:{n:'Corneal foreign body',cause:'A particle such as dust, metal, sand or plant material gets stuck on or in the clear front surface of the eye. Common with grinding, drilling, yard work, or windy weather without eye protection.',sym:'Gritty feeling, pain, tearing, redness, light sensitivity and blurred vision.',see:'Do not rub the eye or try to remove an embedded object yourself. High-speed injuries, severe pain or reduced vision are emergencies.'},
@@ -21,16 +20,15 @@ const EN = {
 };
 
 const AR = {
-  normal:{n:'نظر طبيعي (Normal vision)',cause:'العين السليمة تركّز الأشعة الضوئية بدقة على الشبكية، وتعمل الخلايا المخروطية الثلاث (L وM وS) مع الخلايا العصوية والمسارات البصرية بتوازن لتمييز التفاصيل الدقيقة والألوان والتباين في مختلف ظروف الإضاءة.',sym:'وضوح وتفاصيل حادة، مجال رؤية كامل في المركز والأطراف، تباين لوني واضح، وإدراك متوازن للألوان.',see:'افحص نظرك فحصاً شاملاً كل 1–2 سنة (أو حسب توصية أخصائي أو طبيب العيون) حتى لو كنت ترى بوضوح.'},
+  normal:{n:'نظر طبيعي',cause:'العين السليمة تركّز الضوء بدقة على الشبكية، والدماغ يدمج صورة العينين في صورة واضحة وملوّنة.',sym:'تفاصيل حادّة، مجال رؤية كامل، وألوان دقيقة.',see:'افحص نظرك كل سنة أو سنتين حتى لو شايف كويس.'},
   myopia:{n:'قصر النظر (Myopia)',cause:'العين أطول من الطبيعي أو القرنية أكثر تحدّباً، فيتركّز الضوء أمام الشبكية. للوراثة والعمل القريب الطويل دور.',sym:'الأشياء البعيدة تبدو ضبابية والقريبة واضحة. التحويش بالعين والصداع شائعان.',see:'إذا بتحوّش لتشوف السبورة أو اللافتات، أو نظرك بتغيّر باستمرار. النظارات أو العدسات تصحّح الحالة.'},
   cataract:{n:'السادّ / المياه البيضاء (Cataract)',cause:'عدسة العين الطبيعية بتصير معتمة، غالباً مع العمر، وأحياناً بسبب السكري أو الكورتيزون أو الإصابات أو الأشعة فوق البنفسجية.',sym:'رؤية غائمة أو مائلة للأصفر، باهتة الألوان، وهجٌ حول الأضواء، وضعف الرؤية ليلاً.',see:'عندما تؤثر الغشاوة على حياتك اليومية. جراحة استبدال العدسة فعّالة جداً.'},
   glaucoma:{n:'الزرق / الجلوكوما (Glaucoma)',cause:'تلف في العصب البصري غالباً مع ارتفاع ضغط العين. الرؤية الجانبية بتضيع أولاً.',sym:'رؤية نفقية مع اختفاء بطيء للرؤية المحيطية. غالباً بلا أعراض في البداية، ولهذا يسمّونه «سارق البصر الصامت».',see:'الفحص الدوري مهم، خاصة مع تاريخ عائلي أو سكري أو عمر فوق الأربعين. ألم مفاجئ بالعين مع هالات وغثيان يحتاج طوارئ.'},
   macular:{n:'التنكس البقعي (AMD)',cause:'تلف في البقعة الصفراء، مركز الشبكية، غالباً مع التقدم بالعمر. التدخين والوراثة يزيدان الخطر.',sym:'بقعة معتمة أو ضبابية في مركز الرؤية مع خطوط متموجة. الرؤية الجانبية سليمة لكن القراءة والوجوه صعبة.',see:'فور ملاحظة ضبابية مركزية أو خطوط متموجة. العلاج المبكر يبطّئ بعض الأنواع.'},
-  protan:{n:'عمى الألوان الأحمر–الأخضر: النمط البروتاني (Protan)',cause:'نقص أو خلل جزئي (Protanomaly) أو غياب (Protanopia) في الخلايا المخروطية الحساسة للأطوال الموجية الطويلة (مخاريط L المسؤولة عن الطيف الأحمر)، وهو غالباً وراثي مرتبط بالكروموسوم X وأكثر شيوعاً لدى الذكور.',sym:'يبدو اللون الأحمر أغمق وأقل سطوعاً وباهتاً، وتختلط درجات الأحمر والأخضر والبني والرمادي الداكن بسهولة.',see:'يُفضّل إجراء فحص رؤية الألوان مبكراً خصوصاً قبل اختيار مهن تعتمد على الألوان، والاستعانة بالرموز والتسميات الواضحة وأدوات الإتاحة المساعدة.'},
-  deutan:{n:'عمى الألوان الأحمر–الأخضر: النمط الديوتاني (Deutan)',cause:'نقص أو خلل جزئي (Deuteranomaly) أو غياب (Deuteranopia) في الخلايا المخروطية الحساسة للأطوال الموجية المتوسطة (مخاريط M المسؤولة عن الطيف الأخضر)، وهو أشيع أنواع عمى الألوان وغالباً وراثي.',sym:'يبدو الأخضر غالباً مائلاً إلى البيج أو الزيتوني أو البني، وتتداخل درجات الأحمر والأخضر والبني، مع بقاء سطوع الأحمر أقرب للطبيعي مقارنة بالنمط البروتاني.',see:'اطلب فحص رؤية الألوان إذا لاحظت صعوبة في التمييز بين الألوان أو قراءة المؤشرات الملوّنة، واعتمد على التباين والرموز والنصوص بدلاً من اللون وحده.'},
-  tritan:{n:'عمى الألوان الأزرق–الأصفر: النمط التريتاني (Tritan)',cause:'نقص أو خلل جزئي (Tritanomaly) أو غياب (Tritanopia) في الخلايا المخروطية الحساسة للأطوال الموجية القصيرة (مخاريط S المسؤولة عن الطيف الأزرق)، وهو نادر مقارنة بعمى الألوان الأحمر–الأخضر وقد يكون وراثياً أو مكتسباً بسبب مرض أو دواء أو تقدم العمر.',sym:'يختلط الأزرق بالأخضر وقد تبدو الدرجات الزرقاء باهتة أو مائلة للرمادي، بينما يبدو الأصفر والوردي أو البنفسجي الفاتح باهتاً أو متغيراً.',see:'راجع طبيب أو أخصائي العيون دون تأخير إذا تغيّرت رؤية الألوان فجأة أو في عين واحدة، لأن التغير المكتسب قد يدل على مشكلة عينية أو صحية أخرى.'},
+  protan:{n:'عمى الألوان الأحمر-الأخضر (Protan)',cause:'نقص أو خلل في المخاريط الحساسة للأحمر. وراثي ويصيب الذكور أكثر.',sym:'الأحمر يبدو داكناً وباهتاً، ويسهل الخلط بين الأحمر والأخضر.',see:'يُفضّل فحص الألوان قبل اختيار مهن تعتمد عليها. لا علاج، لكن هناك عدسات وتطبيقات مساعدة.'},
+  deutan:{n:'عمى الألوان الأحمر-الأخضر (Deutan)',cause:'نقص أو خلل في المخاريط الحساسة للأخضر. أشيع أنواع عمى الألوان وراثي.',sym:'الأخضر يبدو بيجاً أو بنياً، وتتداخل الأحمر والأخضر والبني.',see:'إذا لاحظت صعوبة بالتمييز بين الألوان اطلب فحص رؤية الألوان. لا علاج لكن توجد وسائل مساعدة.'},
+  tritan:{n:'عمى الألوان الأزرق-الأصفر (Tritan)',cause:'نقص أو خلل في المخاريط الحساسة للأزرق. نادر، وقد يكون وراثياً أو مكتسباً بسبب مرض أو دواء أو العمر.',sym:'يختلط الأزرق بالأخضر، ويبدو الأصفر والوردي باهتين.',see:'إذا تغيّرت رؤية الألوان فجأة، فقد يدل ذلك على مشكلة بالعين أو الصحة العامة.'},
   dr:{n:'اعتلال الشبكية السكري (Diabetic Retinopathy)',cause:'ارتفاع السكر بالدم بيتلف الأوعية الدموية الدقيقة بالشبكية، وممكن يتسرب سائل للبقعة الصفراء ويسبب تورم (وذمة البقعة السكرية).',sym:'بالبداية غالباً بدون أعراض. بعدين: رؤية ضبابية أو متقلبة، عوّامات، بقع داكنة وصعوبة بالقراءة.',see:'مريض السكري لازم يفحص الشبكية بانتظام حتى لو نظره بيبدو طبيعي. راجع الطبيب فوراً عند تغيّر مفاجئ بالنظر أو زيادة مفاجئة بالعوّامات أو منطقة معتمة بالرؤية.'},
-  ntg:{n:'الزرق ذو الضغط الطبيعي (Normal-Tension Glaucoma)',cause:'العصب البصري بيتلف تدريجياً حتى لو ضغط العين ضمن الحدود الطبيعية. لنقص التروية الدموية للعصب والوراثة وانخفاض ضغط الدم ليلاً دور.',sym:'بدون ألم وبدون أعراض بالبداية. الرؤية الجانبية بتضيق ببطء، والرؤية المركزية بتتأثر غالباً بوقت متأخر.',see:'قراءة الضغط الطبيعية ما بتستبعد الجلوكوما. التزم بمواعيد المراجعة وافحص فوراً عند أي تغيّر جديد أو مفاجئ بالرؤية.'},
   amblyopia:{n:'الغمش / العين الكسولة (Amblyopia)',cause:'خلال الطفولة الدماغ ما بيطوّر رؤية طبيعية لعين وحدة، غالباً بسبب الحول أو فرق كبير بالقياس بين العينين أو شي بيمنع الرؤية مثل المياه البيضاء الخلقية.',sym:'ضعف الرؤية بعين وحدة، ضعف إدراك العمق، تحويش، إغلاق عين أو إمالة الراس. الطفل غالباً ما بيعرف إنه في مشكلة. المحاكاة بتغبّش نص المشهد لتمثيل العين الأضعف.',see:'لازم الأطفال يعملوا فحص نظر حتى لو قالوا إنهم بيشوفوا كويس. العلاج (نظارات، تغطية، قطرة) بيكون أنجح بالطفولة.'},
   allergic:{n:'التهاب الملتحمة التحسسي (Allergic Conjunctivitis)',cause:'تحسس بسطح العين من حبوب اللقاح أو عث الغبار أو العفن أو وبر الحيوانات. مش معدي، وبيكثر عند اللي عندهم ربو أو إكزيما أو حساسية أنف.',sym:'الحكة هي العلامة المميزة، مع احمرار ودمع وحرقان وانتفاخ الجفون، وغالباً بالعينين.',see:'الألم الشديد أو حساسية الضوء الواضحة أو ضعف الرؤية أو احمرار بعين وحدة مش من علامات الحساسية العادية وبدها تقييم سريع. تجنّب فرك العين.'},
   foreign:{n:'جسم غريب بالقرنية (Corneal Foreign Body)',cause:'جزيء مثل الغبار أو المعدن أو الرمل أو نبات بيعلق على السطح الشفاف الأمامي للعين أو بداخله. شائع مع الجلخ والحفر وأشغال الحديقة أو الهواء بدون نظارات حماية.',sym:'إحساس بالرمل بالعين، ألم، دمع، احمرار، حساسية للضوء وضبابية.',see:'لا تفرك العين ولا تحاول تشيل جسم مغروس بنفسك. الإصابات عالية السرعة أو الألم الشديد أو ضعف الرؤية حالات طارئة.'},
@@ -48,91 +46,6 @@ const UI = {
 
 // Full detailed sections (from Top_10_Eye_Conditions document)
 const FULL_EN={
- "normal": {
-  "ov": "Normal vision occurs when the optical structures focus light sharply onto the retina and three cone photoreceptor classes (L, M, and S cones) work together with rod cells and visual pathways to produce clear, balanced, full-color perception.",
-  "ca": [
-   "Balanced focusing power of the cornea and crystalline lens matched to the axial length of the eye",
-   "Healthy retina (including the macula), optic nerve, and binocular visual processing in the brain",
-   "Functional L (long/red), M (medium/green), and S (short/blue) cones alongside rod photoreceptors for dim-light vision"
-  ],
-  "pr": [
-   "Sharp central and peripheral visual acuity",
-   "Accurate color discrimination and natural contrast across lighting conditions",
-   "Reliable depth perception and fine detail recognition"
-  ],
-  "vi": "Acts as the baseline reference in the simulator: scenes appear sharp, evenly exposed, and true to natural color for direct comparison with visual conditions.",
-  "dx": [
-   "Routine comprehensive eye examination including visual acuity, refraction, color vision check, and ocular health screening"
-  ],
-  "mg": [
-   "Keep up with regular preventive eye exams and healthy visual habits, such as UV protection outdoors and regular breaks during prolonged near or screen work"
-  ]
- },
- "protan": {
-  "ov": "Protan color vision deficiency is a red-green color vision condition caused by reduced sensitivity (protanomaly) or absence (protanopia) of long-wavelength-sensitive (L) cones in the retina, affecting both red-green discrimination and the perceived brightness of red light.",
-  "ca": [
-   "Inherited genetic variants in L-cone opsin genes on the X chromosome (most common in males)",
-   "Partial reduction in L-cone function (protanomaly) or complete absence of L-cone function (protanopia)",
-   "Less commonly acquired from retinal or optic nerve conditions"
-  ],
-  "pr": [
-   "Difficulty distinguishing reds, greens, oranges, browns, and dark grays",
-   "Red hues appear noticeably darker and dimmer than they do in normal color vision",
-   "Challenges with red indicator/brake lights, color-coded charts or maps, or judging ripeness in certain foods"
-  ],
-  "vi": "Reds look darker and more muted, and red-green contrasts lose separation so certain reds blend toward dark brown, olive, or gray.",
-  "dx": [
-   "Pseudoisochromatic plate tests (such as Ishihara plates)",
-   "Color arrangement tests or anomaloscope testing to assess severity and distinguish protanomaly from protanopia"
-  ],
-  "mg": [
-   "No cure exists for inherited cone deficiencies, so practical strategies focus on clear labels, icons, patterns, and high-contrast visual cues",
-   "Color-filtering lenses or digital filters may shift color appearance for specific tasks, though they do not restore normal trichromatic vision"
-  ]
- },
- "deutan": {
-  "ov": "Deutan color vision deficiency is the most common form of red-green color vision deficiency, caused by altered sensitivity (deuteranomaly) or absence (deuteranopia) of medium-wavelength-sensitive (M) cones responsible for middle-wavelength (green) sensitivity.",
-  "ca": [
-   "X-linked inherited variation affecting M-cone photopigment function (most prevalent in males)",
-   "Partial reduction (deuteranomaly) or complete absence (deuteranopia) of M-cone response",
-   "Less commonly acquired alongside retinal or optic nerve disorders"
-  ],
-  "pr": [
-   "Trouble telling green, red, yellow-green, and brown shades apart",
-   "Greens often appear beige, tan, or brownish, while red brightness is less dimmed than in protan deficiency",
-   "Difficulty reading color-coded graphs, status indicators, or subtle color shifts in nature and clothing"
-  ],
-  "vi": "Greens shift toward muted beige or brown tones and overlap with reds and browns, reducing distinction along the red-green axis.",
-  "dx": [
-   "Color vision screening plates (such as Ishihara) and color arrangement tests",
-   "Anomaloscope or specialized testing to classify subtype and severity"
-  ],
-  "mg": [
-   "Inherited deutan deficiency is permanent, so accessibility relies on clear text labels, symbols, distinct patterns, and strong luminance contrast",
-   "Simulation tools help check how interfaces and graphics appear to deutan viewers"
-  ]
- },
- "tritan": {
-  "ov": "Tritan color vision deficiency is a blue-yellow color vision deficiency caused by reduced sensitivity (tritanomaly) or absence (tritanopia) of short-wavelength-sensitive (S) cones, affecting color discrimination along the blue-yellow axis.",
-  "ca": [
-   "Inherited variations (less common than red-green deficiencies and not linked to the X chromosome in the same way)",
-   "Acquired causes such as retinal disease, optic nerve conditions, certain medications, or age-related lens changes"
-  ],
-  "pr": [
-   "Confusion between blue and green hues",
-   "Yellow, light pink, or violet shades appearing washed out, pale, or shifted toward gray or white",
-   "Variable difficulty distinguishing blue-yellow contrasts under different lighting"
-  ],
-  "vi": "Blues look closer to green or gray, and yellows and pinks appear desaturated or washed out compared with normal vision.",
-  "dx": [
-   "Color arrangement tests capturing blue-yellow axis errors (such as Panel D-15 or Farnsworth-Munsell tests)",
-   "Comprehensive eye examination to evaluate potential acquired retinal, optic nerve, or lens causes"
-  ],
-  "mg": [
-   "Address any underlying ocular or systemic cause when the deficiency is acquired",
-   "Use clear contrast, distinct shapes, and text labels rather than relying solely on blue-yellow or blue-green color differences"
-  ]
- },
  "dr": {
   "ov": "Damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula, the area responsible for detailed central vision, causing diabetic macular edema (DME).",
   "ca": [
@@ -157,33 +70,6 @@ const FULL_EN={
    "Depending on severity: intravitreal anti-VEGF injections, laser treatment, or vitrectomy in selected cases",
    "Treatment is individualized by an eye specialist",
    "People with diabetes need regular retinal screening even when vision seems normal"
-  ]
- },
- "ntg": {
-  "ov": "A form of glaucoma in which the optic nerve becomes progressively damaged even though the measured intraocular pressure (IOP) is within the statistically normal range. A normal pressure reading does not rule out glaucoma.",
-  "ca": [
-   "Progressive degeneration of retinal ganglion cells and optic nerve fibers despite IOP of 21 mmHg or less",
-   "Multifactorial mechanism: vascular dysregulation, reduced optic nerve head blood flow, structural susceptibility of the lamina cribrosa",
-   "Family history",
-   "Nocturnal hypotension"
-  ],
-  "pr": [
-   "Usually painless, with no early symptoms",
-   "Peripheral (side) vision gradually becomes reduced as damage progresses",
-   "Central vision is often affected later"
-  ],
-  "dx": [
-   "IOP measurement",
-   "Optic nerve examination and imaging",
-   "OCT of the retinal nerve fiber layer",
-   "Visual-field testing",
-   "Repeated measurements and follow-up to identify progression"
-  ],
-  "mg": [
-   "The aim is to slow or prevent further optic nerve damage",
-   "Pressure-lowering eye drops, laser treatment, or surgery in selected cases, even when the starting IOP is not high",
-   "Long-term monitoring is important",
-   "Do not rely on symptoms or a single pressure measurement; keep scheduled glaucoma reviews and seek prompt assessment for any new or sudden visual change"
   ]
  },
  "amblyopia": {
@@ -388,91 +274,6 @@ const FULL_EN={
  }
 };
 const FULL_AR={
- "normal": {
-  "ov": "تحدث الرؤية الطبيعية عندما تركّز البنى البصرية الضوء بدقة على الشبكية وتعمل أنواع الخلايا المخروطية الثلاثة (L وM وS) مع الخلايا العصوية والمسارات البصرية لتكوين صورة واضحة ومتوازنة الألوان.",
-  "ca": [
-   "توازن قوة تركيز القرنية والعدسة البلورية مع الطول المحوري للعين",
-   "سلامة الشبكية (بما فيها البقعة الصفراء) والعصب البصري والتكامل البصري في الدماغ",
-   "عمل الخلايا المخروطية (L الطويلة/الأحمر، M المتوسطة/الأخضر، S القصيرة/الأزرق) مع الخلايا العصوية للرؤية في الإضاءة المنخفضة"
-  ],
-  "pr": [
-   "حدة إبصار واضحة في الرؤية المركزية والمحيطية",
-   "تمييز دقيق للألوان وتباين طبيعي في مختلف ظروف الإضاءة",
-   "إدراك سليم للعمق والتفاصيل الدقيقة"
-  ],
-  "vi": "تمثّل هذه الحالة خط الأساس في المحاكي لمقارنة المشهد الطبيعي بتأثير كل اضطراب بصري أو لوني.",
-  "dx": [
-   "فحص عين شامل دوري يشمل حدة الإبصار، وقياس الانكسار، وفحص رؤية الألوان، وتقييم صحة العين"
-  ],
-  "mg": [
-   "الالتزام بالفحوصات الدورية للعين، وحماية العين من الأشعة فوق البنفسجية، وأخذ فترات راحة منتظمة أثناء العمل القريب أو استخدام الشاشات"
-  ]
- },
- "protan": {
-  "ov": "عمى الألوان البروتاني هو اضطراب في رؤية الألوان ضمن محور الأحمر–الأخضر ينتج عن نقص حساس أو غياب الخلايا المخروطية الحساسة للأطوال الموجية الطويلة (L-cones)، مما يؤثر على التمييز اللوني وعلى سطوع اللون الأحمر.",
-  "ca": [
-   "عوامل وراثية مرتبطة بجينات صبغات مخاريط L على الكروموسوم X (أكثر شيوعاً لدى الذكور)",
-   "نقص جزئي في حساسية مخاريط L (Protanomaly) أو غياب وظيفي لها (Protanopia)",
-   "حالات مكتسبة أقل شيوعاً مرتبطة بأمراض الشبكية أو العصب البصري"
-  ],
-  "pr": [
-   "صعوبة في التمييز بين الأحمر والأخضر والبرتقالي والبني والرمادي الداكن",
-   "يبدو اللون الأحمر أغمق وأقل سطوعاً مقارنة بالرؤية الطبيعية",
-   "تحديات في تمييز إشارات التنبيه أو المكابح الحمراء أو الرسوم البيانية أو نضج بعض الأطعمة"
-  ],
-  "vi": "تبدو الدرجات الحمراء أغمق وأكثر خفوتاً، ويتقارب الأحمر مع الأخضر والبني أو الرمادي الغامق.",
-  "dx": [
-   "اختبارات اللوحات اللونية (مثل لوحات إيشيهارا Ishihara)",
-   "اختبارات ترتيب الألوان أو جهاز الأنومالوسكوب لتقييم الشدة والتمييز بين النقص الجزئي والغياب"
-  ],
-  "mg": [
-   "لا يوجد علاج شافٍ للأنماط الوراثية، لذا يعتمد التعامل العملي على التسميات الواضحة والرموز والأنماط والتباين العالي",
-   "قد تغيّر بعض المرشحات أو العدسات شكل الألوان في مهام محددة دون أن تعيد الرؤية اللونية الثلاثية الطبيعية"
-  ]
- },
- "deutan": {
-  "ov": "عمى الألوان الديوتاني هو أكثر أنواع عمى الألوان الأحمر–الأخضر شيوعاً، وينتج عن خلل جزئي (Deuteranomaly) أو غياب (Deuteranopia) في الخلايا المخروطية الحساسة للأطوال الموجية المتوسطة (M-cones) المسؤولة عن الطيف الأخضر.",
-  "ca": [
-   "عوامل وراثية مرتبطة بالكروموسوم X تؤثر في مخاريط M (الأكثر انتشاراً بين أنماط عمى الألوان)",
-   "نقص أو غياب استجابة مخاريط M في شبكية العين",
-   "حالات مكتسبة أقل شيوعاً نتيجة اضطرابات في الشبكية أو العصب البصري"
-  ],
-  "pr": [
-   "صعوبة التفريق بين الأخضر والأحمر والأصفر المخضر والبني",
-   "يبدو الأخضر غالباً مائلاً إلى البيج أو البني، بينما يبقى سطوع الأحمر أقرب للطبيعي مقارنة بالبروتاني",
-   "ارتباك في قراءة الخرائط أو المؤشرات المعتمدة على التمييز بين الأخضر والأحمر أو التفاصيل اللونية الدقيقة"
-  ],
-  "vi": "تتقارب درجات الأخضر والأحمر والبني وتبدو متشابهة إلى حد كبير، مما يقلل التباين بينها.",
-  "dx": [
-   "اختبارات اللوحات اللونية واختبارات ترتيب الألوان",
-   "التقييم المتخصص لتحديد نوع وشدة الاضطراب اللوني"
-  ],
-  "mg": [
-   "بما أن النمط الوراثي دائم، فإن الحل العملي يعتمد على وضوح النصوص والأيقونات والأنماط وتباين الإضاءة",
-   "تساعد أدوات المحاكاة على اختبار وضوح الواجهات والمحتوى لمستخدمي النمط الديوتاني"
-  ]
- },
- "tritan": {
-  "ov": "عمى الألوان التريتاني هو اضطراب في رؤية الألوان ضمن محور الأزرق–الأصفر ناتج عن نقص جزئي (Tritanomaly) أو غياب (Tritanopia) في الخلايا المخروطية الحساسة للأطوال الموجية القصيرة (S-cones).",
-  "ca": [
-   "أسباب وراثية (أقل شيوعاً من عمى الألوان الأحمر–الأخضر ولا ترتبط بالكروموسوم X بالطريقة نفسها)",
-   "أسباب مكتسبة مثل أمراض الشبكية أو العصب البصري أو بعض الأدوية أو تغيرات العدسة مع العمر"
-  ],
-  "pr": [
-   "الخلط بين درجات الأزرق والأخضر",
-   "ظهور الأصفر والوردي أو البنفسجي الفاتح باهتاً أو مائلاً للرمادي أو الأبيض",
-   "تفاوت وضوح الفروق اللونية الزرقاء والصفراء حسب الإضاءة"
-  ],
-  "vi": "يميل الأزرق نحو الأخضر أو الرمادي، وتبدو الألوان الصفراء والوردية الفاتحة باهتة أو أقل إشباعاً.",
-  "dx": [
-   "اختبارات ترتيب الألوان المخصصة لمحور الأزرق–الأصفر",
-   "فحص شامل للعين لاستبعاد الأسباب المكتسبة في الشبكية أو العصب البصري أو العدسة"
-  ],
-  "mg": [
-   "معالجة السبب الكامن في الحالات المكتسبة بإشراف طبي متخصص",
-   "استخدام تباين واضح وأشكال أو تسميات مميزة دون الاعتماد على التباين بين الأزرق والأخضر أو الأصفر والوردي وحده"
-  ]
- },
  "dr": {
   "ov": "تلف في الأوعية الدموية الصغيرة في الشبكية بسبب السكري. وعند بعض المرضى يتسرب سائل إلى البقعة الصفراء (الماكولا)، وهي المنطقة المسؤولة عن الرؤية المركزية التفصيلية، فتحدث وذمة البقعة السكرية (DME).",
   "ca": [
@@ -497,51 +298,7 @@ const FULL_AR={
    "حسب الشدة: حقن مضادات VEGF داخل الجسم الزجاجي، أو العلاج بالليزر، أو استئصال الزجاجي في حالات مختارة",
    "يُحدَّد العلاج بشكل فردي من قبل أخصائي العيون",
    "يحتاج مرضى السكري إلى فحص شبكية دوري حتى لو بدت الرؤية طبيعية"
-  ],
-  "imp": [
- "يحتاج مرضى السكري إلى فحص شبكية دوري منتظم حتى لو بدت الرؤية طبيعية.",
- "أي تغيّر مفاجئ في النظر، أو زيادة مفاجئة في العوّامات، أو ظهور منطقة معتمة في مجال الرؤية يتطلب تقييماً طبياً عاجلاً."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy)",
- "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO BCSC, Section 12: Retina and Vitreous."
-]
- },
- "ntg": {
-  "ov": "شكل من أشكال الزرق (الجلوكوما) يتضرر فيه العصب البصري تدريجياً رغم أن ضغط العين المقاس (IOP) ضمن المدى الطبيعي إحصائياً. قراءة الضغط الطبيعية لا تستبعد الجلوكوما.",
-  "ca": [
-   "تنكس تدريجي في الخلايا العقدية الشبكية وألياف العصب البصري رغم أن ضغط العين 21 ملم زئبق أو أقل",
-   "آلية متعددة العوامل: اضطراب تنظيم الأوعية، انخفاض تدفق الدم إلى رأس العصب البصري، وقابلية بنيوية في الصفيحة المنخلية (lamina cribrosa)",
-   "التاريخ العائلي",
-   "انخفاض ضغط الدم الليلي"
-  ],
-  "pr": [
-   "عادةً بلا ألم وبدون أعراض مبكرة",
-   "الرؤية المحيطية (الجانبية) تضعف تدريجياً مع تقدم التلف",
-   "الرؤية المركزية غالباً تتأثر في مرحلة متأخرة"
-  ],
-  "dx": [
-   "قياس ضغط العين",
-   "فحص العصب البصري وتصويره",
-   "التصوير المقطعي البصري (OCT) لطبقة ألياف العصب الشبكية",
-   "فحص المجال البصري",
-   "قياسات ومتابعة متكررة لاكتشاف التقدم"
-  ],
-  "mg": [
-   "الهدف إبطاء أو منع المزيد من تلف العصب البصري",
-   "قطرات خافضة للضغط، أو علاج بالليزر، أو جراحة في حالات مختارة، حتى لو كان الضغط الأولي غير مرتفع",
-   "المراقبة طويلة الأمد مهمة",
-   "لا تعتمد على الأعراض أو على قياس ضغط واحد؛ التزم بمواعيد مراجعات الجلوكوما وراجع بسرعة عند أي تغيّر جديد أو مفاجئ في الرؤية"
-  ],
-  "imp": [
- "لا تعتمد على غياب الأعراض أو على قياس ضغط عين واحد؛ التزم بمواعيد متابعة الجلوكوما وراجع بسرعة عند أي تغيّر بصري جديد أو مفاجئ."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma & EyeWiki — Normal-Tension Glaucoma (https://www.aao.org/eye-health/diseases/what-is-glaucoma)",
- "National Eye Institute (NEI), “Glaucoma” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 10: Glaucoma; AAO BCSC, Section 10: Glaucoma."
-]
+  ]
  },
  "amblyopia": {
   "ov": "ضعف في الرؤية سببه تطور بصري غير طبيعي خلال الطفولة. لا يطوّر الدماغ معالجة بصرية طبيعية لعين واحدة، وأحياناً للعينين. وهو ليس مجرد خطأ انكساري.",
@@ -567,15 +324,7 @@ const FULL_AR={
    "تغطية العين الأقوى أو قطرات الأتروبين الموصوفة لتشجيع استخدام العين الأضعف",
    "يجب أن يخطط للعلاج ويتابعه مختص برعاية العيون",
    "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من شيء"
-  ],
-  "imp": [
- "الاكتشاف المبكر مهم لأن العلاج يكون أكثر فعالية غالباً في مرحلة الطفولة؛ ينبغي أن يخضع الأطفال لفحص نظر مناسب لأعمارهم حتى لو لم يشتكوا من أي مشكلة."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Amblyopia & EyeWiki — Amblyopia (https://www.aao.org/eye-health/diseases/amblyopia-lazy-eye)",
- "National Eye Institute (NEI), “Amblyopia (Lazy Eye)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 18: Strabismus; AAO BCSC, Section 6: Pediatric Ophthalmology and Strabismus."
-]
+  ]
  },
  "allergic": {
   "ov": "التهاب الملتحمة، وهي الغشاء الرقيق الذي يغطي بياض العين وباطن الجفون، بسبب تفاعل تحسسي مع مواد مثل حبوب اللقاح أو عث الغبار أو وبر الحيوانات.",
@@ -600,15 +349,7 @@ const FULL_AR={
    "كمادات باردة ودموع اصطناعية للتخفيف",
    "قطرات مضادة للحساسية حسب توصية الطبيب",
    "قطرات الستيرويد فقط تحت إشراف أخصائي"
-  ],
-  "imp": [
- "الألم الشديد، أو الحساسية الواضحة للضوء، أو ضعف الرؤية، أو الاحمرار غير المعتاد في عين واحدة ليست من علامات الحساسية البسيطة ويجب تقييمها سريعاً."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Conjunctivitis & EyeWiki — Allergic Conjunctivitis (https://www.aao.org/eye-health/diseases/allergies)",
- "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Allergic Conjunctivitis (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 5: Conjunctiva; AAO BCSC, Section 8: External Disease and Cornea."
-]
+  ]
  },
  "foreign": {
   "ov": "جسيم، مثل الغبار أو المعدن أو المادة النباتية، يعلق على القرنية أو داخلها، وهي السطح الأمامي الشفاف للعين.",
@@ -633,15 +374,7 @@ const FULL_AR={
    "قد يزيل الطبيب المدرَّب الجسيم السطحي ويقيّم وجود خدش أو عدوى",
    "تعتمد المتابعة والعلاج الموصوف على الإصابة",
    "لا تحاول إزالة جسم منغرس بنفسك، ولا تفرك العين أو تضغط عليها"
-  ],
-  "imp": [
- "الإصابات عالية السرعة، أو وجود جسم منغرس، أو الألم الشديد، أو ضعف الرؤية تتطلب تقييماً إسعافياً عاجلاً. لا تفرك العين أو تضغط عليها."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), EyeWiki — Corneal Foreign Body & Ocular Trauma Guidelines (https://www.aao.org/eye-health/tips-prevention/injuries)",
- "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Corneal or Conjunctival Foreign Body (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 21: Trauma; AAO BCSC, Section 8: External Disease and Cornea."
-]
+  ]
  },
  "hzo": {
   "ov": "يحدث عندما يعاود فيروس الحماق النطاقي (varicella-zoster) نشاطه في الفرع العيني من العصب مثلث التوائم. يمكن أن يصيب الجلد حول العين وبنى العين، ومنها القرنية والعنبية.",
@@ -667,15 +400,7 @@ const FULL_AR={
    "دواء مضاد للفيروسات عن طريق الفم، ويفضَّل في بداية المرض",
    "علاج إضافي من طبيب العيون حسب إصابة العين",
    "يجب عدم استخدام قطرات الستيرويد بدون توجيه ومتابعة من الأخصائي"
-  ],
-  "imp": [
- "الطفح المؤلم قرب العين أو على الجبين — خاصة إذا صاحبته أعراض في العين — يحتاج تقييماً طبياً عاجلاً في اليوم نفسه لأن المضاعفات قد تهدد البصر."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), EyeWiki — Herpes Zoster Ophthalmicus (https://www.aao.org/eye-health/diseases/herpes-zoster-ophthalmicus)",
- "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Herpes Zoster Ophthalmicus (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 6: Cornea; AAO BCSC, Section 8: External Disease and Cornea."
-]
+  ]
  },
  "rao": {
   "ov": "انسداد أو نقص شديد في تدفق الدم عبر شريان يغذي الشبكية. انسداد شريان الشبكية الحاد حالة طارئة للعين والأوعية الدموية، وقد يرتبط بخطر السكتة الدماغية.",
@@ -699,15 +424,7 @@ const FULL_AR={
    "يحدد الفريق المعالج الفحوصات والعلاج المناسبين",
    "لا يوجد علاج منزلي آمن لاشتباه انسداد شريان الشبكية",
    "لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى مكان الرعاية"
-  ],
-  "imp": [
- "فقدان الرؤية المفاجئ في عين واحدة حالة طارئة حتى لو لم يصاحبه ألم. لا تنتظر موعداً روتينياً ولا تقد السيارة بنفسك إلى المستشفى."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Retinal and Ophthalmic Artery Occlusions (https://www.aao.org/education/preferred-practice-pattern/retinal-ophthalmic-artery-occlusions-ppp)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease;",
- "AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
-]
+  ]
  },
  "pvd": {
   "ov": "ينفصل جل الجسم الزجاجي، وهو المادة التي تملأ العين، عن الشبكية في مؤخرة العين. شائع مع التقدم في العمر وغالباً غير مصحوب بمضاعفات، لكنه قد يرتبط أحياناً بتمزق في الشبكية.",
@@ -732,15 +449,7 @@ const FULL_AR={
    "تتبع المتابعة نصيحة الطبيب",
    "قد يحتاج تمزق الشبكية إلى الليزر أو العلاج بالتبريد",
    "قد يحتاج انفصال الشبكية إلى جراحة"
-  ],
-  "imp": [
- "الزيادة المفاجئة في العوّامات، أو ظهور ومضات جديدة، أو ستارة أو ظل في مجال الرؤية، أو ضعف الرؤية يتطلب فحص عين عاجلاً في اليوم نفسه."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration (https://www.aao.org/eye-health/diseases/what-is-posterior-vitreous-detachment)",
- "NSW Agency for Clinical Innovation (ACI), “Eye Emergency Manual” (2023), Posterior Vitreous Detachment (https://aci.health.nsw.gov.au/__data/assets/pdf_file/0013/155011/ACI-Eye-Emergency-Manual.pdf)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 16: Retinal Detachment; AAO BCSC, Section 12: Retina and Vitreous."
-]
+  ]
  },
  "papilledema": {
   "ov": "تورم في قرص العصب البصري ناتج تحديداً عن ارتفاع الضغط داخل الجمجمة (الضغط داخل القحف). هو علامة سريرية وليس تشخيصاً بحد ذاته، وقد يدل على حالة كامنة خطيرة.",
@@ -766,15 +475,7 @@ const FULL_AR={
    "يعتمد على السبب الكامن وقد يشمل طب العيون والأعصاب والطوارئ",
    "يجب تحديد سبب ارتفاع الضغط داخل القحف",
    "علاج ما يظهر في العين وحده غير كافٍ"
-  ],
-  "imp": [
- "الاشتباه بوذمة حليمة العصب البصري يتطلب تقييماً طبياً عاجلاً، خصوصاً مع صداع شديد جديد أو تقيؤ أو اضطرابات بصرية متكررة أو أعراض عصبية."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), EyeWiki — Papilledema (https://www.aao.org/eye-health/diseases/what-is-papilledema)",
- "Merck Manual Professional Edition, “Papilledema” (https://www.merckmanuals.com/professional/eye-disorders/optic-nerve-disorders/papilledema)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 19: Neuro-ophthalmology; AAO BCSC, Section 5: Neuro-Ophthalmology."
-]
+  ]
  },
  "hyperopia": {
   "ov": "خطأ انكساري يتركّز فيه الضوء خلف الشبكية بدلاً من أن يتركز عليها مباشرة. قد يصعب رؤية الأشياء القريبة بوضوح، وقد تكون الرؤية البعيدة أوضح، حسب درجة طول النظر وقدرة العين على التكيّف.",
@@ -797,231 +498,6 @@ const FULL_AR={
    "قد تُدرَس جراحة الانكسار لبعض البالغين المختارين بعد تقييم كامل، لكنها لا تناسب الجميع",
    "قد يرتبط طول النظر الكبير عند الأطفال بالحول أو الغمش، لذا فإن تقييم النظر المبكر في الطفولة مهم",
    "لا يستطيع تطبيق أن يحدد وصفة نظارات موثوقة"
-  ],
-  "imp": [
- "قد يرتبط طول النظر الملحوظ لدى الأطفال بالحول أو الغمش؛ لذا فإن تقييم النظر المبكر في الطفولة مهم، ولا يمكن للتطبيق تحديد وصفة نظارة طبية موثوقة."
-],
-  "src": [
- "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness)",
- "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia)",
- "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO BCSC, Section 3: Clinical Optics and Vision Rehabilitation."
-]
- },
- "myopia": {
-  "ov": "تتركّز الأشعة الضوئية القادمة من الأجسام البعيدة أمام الشبكية بدلاً من أن تتركّز مباشرة على سطحها، إما بسبب زيادة الطول المحوري لكرة العين (قصر النظر المحوري) أو زيادة قوة الانكسار في القرنية أو العدسة البلورية (قصر النظر الانكساري).",
-  "ca": [
-   "الاستعداد الوراثي (يزداد الخطر بشكل ملحوظ عند إصابة أحد الوالدين أو كليهما بقصر النظر).",
-   "العوامل البيئية والسلوكية: العمل القريب لفترات طويلة (الشاشات والقراءة) ومحدودية التعرّض لأشعة الشمس في الهواء الطلق خلال الطفولة.",
-   "في الحالات الشديدة (قصر النظر المرضي): يؤدي التمدد التدريجي للصلبة إلى ترقق وتنكس المشيمية والشبكية."
-  ],
-  "pr": [
-   "رؤية ضبابية وغير واضحة عند النظر إلى الأشياء البعيدة (مثل السبورة، اللوحات الإرشادية، أو التلفاز).",
-   "رؤية واضحة وحادة للمهام القريبة (القراءة واستخدام الهاتف الذكي).",
-   "تحويش العين بشكل متكرر لتحسين حدة الإبصار عبر تأثير الثقب (pinhole effect).",
-   "إجهاد العين وصداع خفيف بعد التركيز البعيد لفترات طويلة."
-  ],
-  "vi": "تبدو الأجسام البعيدة خارج البؤرة وضبابية مع تداخل حواف الحروف وهالات حول الأضواء ليلاً، بينما تبقى الأجسام القريبة واضحة وحادة.",
-  "dx": [],
-  "mg": [
-   "التصحيح البصري: نظارات طبية أو عدسات لاصقة بعدسات مقعّرة (سالبة) لتوجيه الأشعة الضوئية بدقة نحو الشبكية.",
-   "السيطرة على قصر النظر: قطرات الأتروبين بجرعات منخفضة، أو عدسات تقويم القرنية الليلية (Ortho-K)، أو نظارات/عدسات التحكم المحيطي بالانحراف.",
-   "جراحة تصحيح النظر (للبالغين ذوي القياسات المستقرة): الليزك (LASIK) أو سمايل (SMILE) أو زراعة العدسات داخل العين (ICL)."
-  ]
- },
- "strabismus": {
-  "ov": "اضطراب في محاذاة العينين يثبّت فيه أحد العينين نظره على هدف بينما تنحرف العين الأخرى للداخل (الحول الإنسي)، أو للخارج (الحول الوحشي)، أو عمودياً (الحول العلوي/السفلي)، مما يمنع الاندماج البصري الثنائي في القشرة البصرية ويؤدي إلى الكبت الحسي أو ازدواج الرؤية.",
-  "ca": [
-   "الأخطاء الانكسارية غير المصحّحة (خصوصاً طول النظر المرتفع الذي يثير تقارباً تكيّفياً مفرطاً في الحول الإنسي التكيّفي).",
-   "خلل عصبي عضلي في العضلات خارج المقلة.",
-   "الحرمان البصري الشديد في عين واحدة (الحول الحسي) مثل المياه البيضاء الخلقية أو عتامة القرنية.",
-   "حالات عصبية أو جهازية (شلل الأعصاب القحفية الثالث أو الرابع أو السادس، اعتلال العين الدرقي، أو رضوض الرأس)."
-  ],
-  "pr": [
-   "انحراف ملحوظ في إحدى العينين (مستمر أو متقطع، وغالباً يزداد مع التعب أو شرود الذهن).",
-   "ازدواج الرؤية (Diplopia)، خاصة في الحالات الحادة أو التي تبدأ في البلوغ.",
-   "إغلاق أو تغطية إحدى العينين في ضوء الشمس الساطع.",
-   "وضعية غير طبيعية للرأس (إمالة الرأس أو إدارة الوجه) لتعويض الانحراف وتقليل الازدواج.",
-   "ضعف إدراك العمق وتراجع الرؤية المجسمة ثلاثية الأبعاد (3D)."
-  ],
-  "vi": "في الحالات المكتسبة يرى الشخص صورتين متداخلتين أو منفصلتين للجسم الواحد (ازدواج الرؤية)، بينما في حالات الطفولة يقوم الدماغ بكبت صورة العين المنحرفة مما يؤدي إلى فقدان إدراك العمق ثلاثي الأبعاد.",
-  "dx": [],
-  "mg": [
-   "التصحيح الانكساري الكامل بالنظارات الطبية (العلاج الأساسي للحول الإنسي التكيّفي).",
-   "علاج الغمش عند وجوده عبر تغطية العين الأقوى أو قطرات الأتروبين الموصوفة.",
-   "إدخال مواشير بصرية ضمن النظارات لمحاذاة الصور البصرية.",
-   "تمارين التأهيل البصري لحالات محددة مثل قصور التقارب.",
-   "جراحة عضلات العين لاستعادة التوازن الميكانيكي ومحاذاة العينين."
-  ]
- },
- "blepharitis": {
-  "ov": "التهاب مزمن ومتكرر في حواف الجفون حول جريبات الأهداب، ويُصنّف إلى التهاب جفون أمامي (يصيب جلد الجفن والأهداب) والتهاب جفون خلفي (يرتبط بخلل وظيفة غدد ميبوميوس MGD)، مما يزعزع استقرار الطبقة الدهنية للفيلم الدمعي ويزيد تبخر الدموع.",
-  "ca": [
-   "فرط نمو البكتيريا الطبيعية على جلد الجفن (مثل أنواع المكورات العنقودية Staphylococcus).",
-   "انسداد غدد ميبوميوس وتغيّر لزوجة الإفرازات الدهنية.",
-   "حالات جلدية مرافقة مثل التهاب الجلد الدهني (Seborrheic Dermatitis) والعد الوردي العيني (Ocular Rosacea).",
-   "تواجد عث الديمودكس (Demodex) في جريبات الأهداب."
-  ],
-  "pr": [
-   "احمرار أو تورم أو حكة أو حرقة في حواف الجفون.",
-   "قشور دهنية أو قشور جافة تشبه القشرة عالقة بقاعدة الأهداب (وتكون أسوأ عند الاستيقاظ).",
-   "إحساس بخشونة أو جسم غريب ودمع انعكاسي.",
-   "تساقط الأهداب (Madarosis) أو نمو الأهداب باتجاه خاطئ (Trichiasis) في الحالات المزمنة غير المعالجة."
-  ],
-  "vi": "تبقى حدة الإبصار الأساسية محفوظة، لكن يعاني المصاب من تقلب متكرر في وضوح الرؤية (تتحسن للحظة بعد الرمش ثم تغبّش مجدداً) مع وهج خفيف وتشتت للضوء بسبب عدم استقرار الفيلم الدمعي.",
-  "dx": [],
-  "mg": [
-   "العناية اليومية بالجفون: كمادات دافئة لمدة 5–10 دقائق لإذابة الإفرازات المتصلبة، يليها تدليك لطيف للجفن وتنظيف بمحاليل مخصصة للجفون.",
-   "دموع اصطناعية خالية من المواد الحافظة لتخفيف أعراض جفاف العين الثانوي.",
-   "مراهم أو قطرات مضاد حيوي موضعية (مثل الإريثروميسين أو الأزيثرومايسين) أو تتراسيكلينات فموية (مثل الدوكسيسيكلين) للحالات الخلفية الشديدة.",
-   "تجنّب مستحضرات تجميل العين خلال نوبات الالتهاب الحادة."
-  ]
- },
- "dryeye": {
-  "ov": "اضطراب متعدد العوامل في سطح العين والفيلم الدمعي ناتج عن انخفاض إنتاج الدموع المائية (نقص مائي) أو زيادة تبخر الدموع (تبخري)، مما يؤدي إلى فرط أسمولية الدموع، والتهاب سطح العين، وتلف مجهري في ظهارة القرنية والملتحمة.",
-  "ca": [
-   "التقدم في العمر والتغيرات الهرمونية (خصوصاً لدى النساء بعد سن اليأس).",
-   "الاستخدام المطوّل للشاشات الرقمية الذي يقلل معدل الرمش التلقائي بنسبة تصل إلى 50%.",
-   "خلل وظيفة غدد ميبوميوس (MGD) والتهاب حواف الجفون المزمن.",
-   "محفزات بيئية (الهواء الجاف، التكييف، الرياح، الدخان) وأدوية جهازية (مضادات الهيستامين، مضادات الاكتئاب، الإيزوتريتينوين).",
-   "أمراض مناعية ذاتية جهازية مثل متلازمة شوغرن والتهاب المفاصل الروماتويدي."
-  ],
-  "pr": [
-   "حرقة أو لسع أو حكة وإحساس بالرمل أو الخشونة في العينين.",
-   "احمرار العين وسرعة إجهاد النظر أثناء القراءة أو استخدام الشاشات.",
-   "دمع انعكاسي متناقض ناتج عن تهيج سطح العين.",
-   "حساسية للضوء (Photophobia) وعدم تحمل العدسات اللاصقة.",
-   "ضبابية متقطعة في الرؤية تتحسن مؤقتاً بعد الرمش أو وضع قطرات الترطيب."
-  ],
-  "vi": "تقلب مزعج في الرؤية: تبدو النصوص والأجسام واضحة فور الرمش، ثم تغبّش أو تتفكك خلال ثوانٍ مع تمزق الفيلم الدمعي، مصحوبة بزيادة الحساسية للوهج.",
-  "dx": [],
-  "mg": [
-   "العلاج الأولي: دموع اصطناعية مرطبة (ويُفضّل الخالية من المواد الحافظة) وجل أو مراهم مرطبة ليلاً.",
-   "علاج الأسباب الكامنة: الكمادات الدافئة، وعلاج خلل غدد ميبوميوس، وتطبيق قاعدة 20-20-20 للراحة البصرية.",
-   "أدوية مضادة للالتهاب موضعية: السيكلوسبورين، الليفيتيغراست، أو كورتيكوستيرويدات موضعية لفترة قصيرة تحت إشراف طبي.",
-   "سدادات النقاط الدمعية لتقليل تصريف الدموع والحفاظ على الترطيب الطبيعي على سطح العين."
-  ]
- },
- "keratoconus": {
-  "ov": "مرض قرني توسّعي غير التهابي مترقٍ يضعف فيه الترابط الكولاجيني في سدى القرنية، مما يسبب ترققاً تدريجياً في القرنية (غالباً مركزياً أو سفلياً صدغياً) وبروزاً مخروطياً للأمام يُحدث لابؤرية (أستغماتيزم) غير منتظمة شديدة وقصر نظر متزايداً.",
-  "ca": [
-   "استعداد وراثي (يظهر غالباً في المراهقة أو أوائل العشرينات ويستمر في التقدم خلال الثلاثينات).",
-   "فرك العين المزمن والقوي، وهو أقوى عامل خطر ميكانيكي لتطور المرض.",
-   "ارتباط وثيق بالحساسية العينية المزمنة (التهاب القرنية والملتحمة الربيعي) وبعض اضطرابات النسيج الضام أو الوراثية."
-  ],
-  "pr": [
-   "تراجع تدريجي وسريع في حدة الإبصار يتطلب تغييراً متكرراً لقياس النظارة دون الوصول إلى وضوح حاد.",
-   "هالات، وهج، أشعة نجمية (starbursts)، وظلال مزدوجة أو صور متعددة في عين واحدة، خصوصاً في الليل.",
-   "زيادة الحساسية للضوء وتهيج مزمن في العين."
-  ],
-  "vi": "تشوّه بصري معقّد (لابؤرية غير منتظمة): تبدو الحروف ومصادر الضوء النقطية ممتدة أو مشوّهة أو مكررة مع ظلال متداخلة وأشعة متفرعة لا تصحّحها النظارات العادية بالكامل.",
-  "dx": [],
-  "mg": [
-   "إيقاف التقدم: تثبيت القرنية بالأشعة فوق البنفسجية والريبوفلافين (CXL) لتقوية ألياف الكولاجين.",
-   "التأهيل البصري: نظارات في المراحل المبكرة جداً، ثم الانتقال إلى العدسات اللاصقة الصلبة المنفذة للغاز (RGP) أو الهجينة أو الصلبية (Scleral) لتغطية عدم انتظام القرنية.",
-   "حلقات داخل القرنية (Intacs) لتسطيح المخروط، أو زراعة القرنية في المراحل المتقدمة المتندبة."
-  ]
- },
- "clare": {
-  "ov": "تفاعل التهابي حاد ومعقم (غير معدٍ) في القرنية والملتحمة ينجم عن ذيفانات بكتيرية محتجزة تحت العدسة اللاصقة — غالباً أثناء ارتدائها ليلاً — مسبباً توسعاً في أوعية الملتحمة وارتشاحات قرنية محيطية تحت الظهارة دون وجود عيب ظهاري فوقها.",
-  "ca": [
-   "النوم بالعدسات اللاصقة (الارتداء الممتد أو الليلي)، مما يسبب نقص أكسجين القرنية ويوقف تبادل الدموع خلف العدسة.",
-   "عدسات ضيقة أو قليلة الحركة تحبس الفضلات الاستقلابية والذيفانات البكتيرية.",
-   "استعمار سطح العدسة أو حافظتها ببكتيريا سالبة الغرام (مثل Pseudomonas aeruginosa أو Haemophilus influenzae)."
-  ],
-  "pr": [
-   "الاستيقاظ من النوم بألم حاد ومفاجئ في العين وحرقة واحمرار واضح (غالباً في عين واحدة).",
-   "دمع غزير، رهاب ضوء شديد، وتشنج لا إرادي في الجفن (blepharospasm).",
-   "عدم القدرة على تحمل ارتداء العدسة اللاصقة مطلقاً."
-  ],
-  "vi": "تبقى حدة الإبصار المركزية سليمة غالباً لأن الارتشاحات محيطية، لكن يشعر المريض بغشاوة خفيفة من كثرة الدموع مع حساسية شديدة للضوء ووهج مؤلم.",
-  "dx": [],
-  "mg": [
-   "التوقف الفوري عن ارتداء العدسات اللاصقة حتى الشفاء التام، مع فحص بالمصباح الشقي لاستبعاد التهاب القرنية الجرثومي المعدٍ.",
-   "قطرات مرطبة خالية من المواد الحافظة لتهدئة سطح العين.",
-   "مضادات حيوية موضعية وقائية وأحياناً كورتيكوستيرويد موضعي خفيف بإشراف وثيق بعد التأكد من سلامة الظهارة.",
-   "إعادة ضبط مقاس العدسات بنفاذية أعلى للأكسجين، وتجنب النوم بها تماماً، واستبدال العدسات والحافظات."
-  ]
- },
- "cataract": {
-  "ov": "عتامة تدريجية في العدسة البلورية الشفافة الطبيعية نتيجة تجمّع البروتينات وتغيّر الترطيب داخل ألياف العدسة. تشمل الأنواع النووي (اصفرار وتصلب مركزي)، والقشري (عتامات محيطية شعاعية)، وتحت المحفظة الخلفي (PSC، عتامة قرب المحور البصري تسبب وهجاً شديداً).",
-  "ca": [
-   "التقدم الطبيعي في العمر (السبب الأكثر شيوعاً بسبب الإجهاد التأكسدي التراكمي على بروتينات العدسة).",
-   "التعرّض المزمن للأشعة فوق البنفسجية (UV) والتدخين.",
-   "داء السكري أو الاستخدام المطوّل للكورتيكوستيرويدات الجهازية أو الموضعية (يرتبط بقوة بعتامة تحت المحفظة الخلفي).",
-   "رضوض العين، التهاب العنبية، أو عوامل خلقية."
-  ],
-  "pr": [
-   "ضبابية أو غشاوة تدريجية غير مؤلمة في الرؤية (كالنظر عبر نافذة ضبابية أو مغبرة).",
-   "بهتان الألوان وميلها للصفرة وضعف حساسية التباين.",
-   "وهج شديد وهالات حول المصابيح ليلاً مما يجعل القيادة الليلية صعبة.",
-   "تحسن مؤقت في الرؤية القريبة في السادّ النووي بسبب زيادة معامل انكسار العدسة."
-  ],
-  "vi": "تبدو الصور باهتة وضبابية ومنخفضة الإضاءة كما لو كانت تُرى عبر طبقة ضبابية مائلة للصفرة، مع تشتت قوي للضوء (وهج) وانخفاض واضح في التباين في الإضاءة الخافتة والشديدة.",
-  "dx": [],
-  "mg": [
-   "المراحل المبكرة: تحديث قياس النظارة، زيادة إضاءة القراءة، وارتداء نظارات شمسية مضادة للوهج.",
-   "العلاج الجراحي النهائي (عندما تعيق المياه البيضاء الأنشطة اليومية): استحلاب العدسة المعتمة بالموجات فوق الصوتية وزراعة عدسة داخل العين شفافة (IOL)."
-  ]
- },
- "glaucoma": {
-  "ov": "اعتلال عصبي بصري مزمن ومترقٍ يتميز بموت مبرمج تدريجي للخلايا العقدية الشبكية وتقعّر قرص العصب البصري، ويرتبط عادةً بضعف تصريف الخلط المائي عبر الشبكة التربيقية وارتفاع ضغط العين (IOP) رغم انفتاح زاوية الحجرة الأمامية تشريحياً.",
-  "ca": [
-   "زيادة مقاومة تصريف الخلط المائي داخل الشبكة التربيقية مما يرفع ضغط العين فوق قدرة رأس العصب البصري على التحمّل.",
-   "عوامل الخطر الرئيسية: العمر فوق 40–60 سنة، وجود تاريخ عائلي للجلوكوما، الأصول الأفريقية، قصر النظر الشديد، رقة سماكة القرنية المركزية (CCT)، والسكري."
-  ],
-  "pr": [
-   "يُعرف باسم «سارق البصر الصامت» لأنه غير مؤلم وبدون أعراض في المراحل المبكرة إلى المتوسطة.",
-   "فقدان تدريجي وغير ملحوظ للمجال البصري المحيطي، يبدأ غالباً بعتامات قوسية.",
-   "المراحل المتقدمة: تضيق شديد في المجال البصري («الرؤية النفقية») يليه فقدان الرؤية المركزية إذا لم يُعالج."
-  ],
-  "vi": "في البداية تبدو الرؤية طبيعية تماماً لأن الدماغ يملأ النقاط العمياء المحيطية، ومع تقدم فقدان الألياف العصبية يتلاشى المحيط تدريجياً حتى يرى المصاب وكأنه ينظر عبر أنبوب ضيق مع بقاء حدة المركز حتى مراحل متأخرة.",
-  "dx": [],
-  "mg": [
-   "الهدف الأساسي هو خفض ضغط العين لإيقاف المزيد من تلف العصب البصري (فقدان البصر القائم غير قابل للاسترجاع):",
-   "قطرات عينية خافضة للضغط: نظائر البروستاغلاندين (مثل اللاتانوبروست)، حاصرات بيتا (مثل التيمولول)، مثبطات الأنهيدراز الكربوني، أو ناهضات ألفا.",
-   "العلاج بالليزر: رأب التربيق بالليزر الانتقائي (SLT) لتحسين تصريف السائل.",
-   "الجراحة: استئصال التربيق أو صمامات تصريف الجلوكوما للحالات المقاومة."
-  ]
- },
- "macular": {
-  "ov": "تدهور تنكسي في البقعة الصفراء (الماكولا)، وهي الجزء المركزي من الشبكية المسؤول عن الرؤية المباشرة الحادة، ويظهر كتنكس بقعي جاف (تراكم ترسبات صفراء تحت الشبكية تُسمّى البراريق drusen وضمور الظهارة الصباغية) أو تنكس بقعي رطب/وعائي (نمو أوعية غير طبيعية تسرب السوائل والدم تحت البقعة).",
-  "ca": [
-   "التقدم في العمر (السبب الرئيسي لفقدان الرؤية المركزية لدى البالغين فوق 55–60 عاماً).",
-   "تدخين السجائر (يضاعف خطر الإصابة إلى مرتين أو ثلاث مرات).",
-   "الاستعداد الوراثي، التعرّض التراكمي للأشعة فوق البنفسجية/الضوء الأزرق، ارتفاع ضغط الدم، السمنة، وانخفاض مضادات الأكسدة في الغذاء."
-  ],
-  "pr": [
-   "بقعة عمياء ضبابية أو رمادية أو داكنة في وسط المجال البصري (عتامة مركزية).",
-   "تشوّه الخطوط المستقيمة لتبدو متموجة أو منحنية (Metamorphopsia)، مثل إطارات الأبواب أو أسطر النص.",
-   "صعوبة كبيرة في القراءة وتمييز الوجوه والقيادة، مع بقاء الرؤية المحيطية للتنقل سليمة."
-  ],
-  "vi": "يبقى المحيط الجانبي واضحاً، لكن بقعة ضبابية أو داكنة تقع مباشرة في مركز الرؤية فتحجب الوجوه أو الكلمات المقروءة، بينما تبدو الحواف المستقيمة معوجة ومتموجة بوضوح.",
-  "dx": [],
-  "mg": [
-   "التنكس البقعي الجاف: لا يوجد علاج يعكس ضمور الأنسجة، لكن مكملات AREDS2 المضادة للأكسدة والمعادن (فيتامينات C وE، الزنك، النحاس، اللوتين، الزياكسانثين) تبطئ التطور في المراحل المتوسطة؛ وتُستخدم مثبطات المتممة في حالات مختارة من الضمور الجغرافي.",
-   "التنكس البقعي الرطب: حقن مضادات VEGF داخل الجسم الزجاجي (مثل الرانيبيزوماب، الأفليرسيبت، الفاريسيماب) لإيقاف التسرب الوعائي والحفاظ على النظر.",
-   "تأهيل ضعف البصر باستخدام المكبرات البصرية والإلكترونية."
-  ]
- },
- "opticneuritis": {
-  "ov": "إزالة الميالين الالتهابية الحادة في ألياف العصب البصري، مما يعطل انتقال جهد الفعل من الشبكية إلى القشرة البصرية، ويرتبط بقوة بالتصلب المتعدد (MS) واضطرابات إزالة الميالين المناعية الذاتية الأخرى.",
-  "ca": [
-   "أمراض إزالة الميالين المناعية الذاتية، وفي مقدمتها التصلب المتعدد (MS) أو التهاب النخاع والعصب البصري (NMO).",
-   "عدوى تالية للفيروسات أو البكتيريا (مثل الحصبة، النكاف، داء لايم، أو التهاب الجيوب الأنفية الشديد).",
-   "حالات مجهولة السبب دون محفز جهازي واضح."
-  ],
-  "pr": [
-   "فقدان حاد وسريع للرؤية في عين واحدة يتطور خلال ساعات إلى بضعة أيام.",
-   "ألم خلف المقلة يزداد بصورة مميزة مع حركة العين.",
-   "فقدان ملحوظ في تشبع الألوان، خاصة ظهور الأجسام الحمراء باهتة أو مائلة للوردي (عدم تشبع الأحمر).",
-   "خلل حدقي وارد نسبي (RAPD) وعتامة في المجال البصري المركزي."
-  ],
-  "vi": "تبدو الرؤية في العين المصابة خافتة وباهتة مركزياً كما لو تم خفض السطوع، مع بهتان الألوان (خصوصاً الأحمر) وزيادة مؤقتة في الضبابية أثناء المجهود البدني أو ارتفاع حرارة الجسم (ظاهرة يوتهوف).",
-  "dx": [],
-  "mg": [
-   "كورتيكوستيرويدات وريدية بجرعات عالية (ميثيل بريدنيزولون) لتسريع التعافي البصري وتخفيف التهاب العصب الحاد، يتبعها خفض تدريجي بالستيرويد الفموي.",
-   "تصوير بالرنين المغناطيسي (MRI) للدماغ والحجاج لتقييم آفات المادة البيضاء وبدء علاج التصلب المتعدد المعدِّل للمرض عند الحاجة.",
-   "متابعة منتظمة لحدة الإبصار، ورؤية الألوان، والمجالات البصرية."
   ]
  }
 };
@@ -1046,6 +522,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Optical Correction: Spectacles or contact lenses with concave (minus) lenses to diverge incoming light rays onto the retina.\n• Myopia Control: Low-dose atropine eye drops, overnight Orthokeratology (Ortho-K) lenses, or peripheral defocus spectacles/contact lenses.\n• Refractive Surgery (for adults with stable prescriptions): LASIK, SMILE, or Implantable Collamer Lens (ICL)."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/education/preferred-practice-pattern/refractive-errors-ppp-2022)"
    ]
   }
  },
@@ -1062,31 +541,14 @@ const HAD={
    "dx": [],
    "mg": [
     "Full refractive correction with spectacles (primary treatment for accommodative esotropia).\n• Amblyopia therapy when present, using occlusion patching or atropine penalization.\n• Optical prisms incorporated into glasses to align visual images.\n• Vision therapy exercises for specific conditions such as convergence insufficiency.\n• Extraocular muscle surgery to restore mechanical balance and ocular alignment."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO), EyeWiki — Strabismus (https://www.aao.org/eye-health/diseases/strabismus-in-children)"
    ]
   },
   "n": [
    "Strabismus (eye misalignment)",
    "الحول (Strabismus)"
-  ]
- },
- "blepharitis": {
-  "full": {
-   "ov": "Chronic, recurrent inflammation of the eyelid margins along the eyelash follicles. It is classified into anterior blepharitis (affecting eyelid skin and lashes) and posterior blepharitis (driven by Meibomian Gland Dysfunction – MGD), which destabilizes the tear film lipid layer and accelerates tear evaporation.",
-   "ca": [
-    "Overgrowth of normal eyelid skin bacteria (such as Staphylococcus species).\n• Blockage of the meibomian glands and altered lipid secretion viscosity.\n• Associated dermatological conditions including Seborrheic Dermatitis and Ocular Rosacea.\n• Infestation of eyelash follicles by Demodex mites."
-   ],
-   "pr": [
-    "Red, swollen, itchy, or burning eyelid margins.\n• Greasy scales or dry, dandruff-like crusts clinging to the base of the eyelashes (worst upon waking).\n• Gritty, foreign-body sensation and reflex tearing.\n• Eyelash loss (Madarosis) or misdirected lash growth (Trichiasis) in chronic, untreated cases."
-   ],
-   "vi": "Baseline visual acuity remains intact, but patients experience frequent fluctuating vision (clearing momentarily after blinking, then blurring again) accompanied by mild glare and light scatter due to an unstable tear film.",
-   "dx": [],
-   "mg": [
-    "Daily Lid Hygiene: Warm compresses for 5–10 minutes to liquefy hardened secretions, followed by gentle lid massage and cleansing with dedicated eyelid scrubs.\n• Preservative-free artificial tears to relieve secondary dry eye symptoms.\n• Topical antibiotic ointments/drops (Erythromycin, Azithromycin) or oral tetracyclines (Doxycycline) for severe posterior disease.\n• Avoiding eye makeup during acute inflammatory flare-ups."
-   ]
-  },
-  "n": [
-   "Blepharitis",
-   "التهاب حواف الجفن (Blepharitis)"
   ]
  },
  "dryeye": {
@@ -1102,6 +564,9 @@ const HAD={
    "dx": [],
    "mg": [
     "First-Line Therapy: Lubricating artificial tears (preferably preservative-free) and nighttime lubricating gels or ointments.\n• Treating Underlying Causes: Warm compresses, MGD management, and visual ergonomics (20-20-20 rule).\n• Topical Anti-inflammatory Medications: Cyclosporine, Lifitegrast, or short-term topical corticosteroids.\n• Punctal plugs to block tear drainage and retain natural tears on the ocular surface."
+   ],
+   "src": [
+    "MSD Manuals Professional Edition — Keratoconjunctivitis Sicca (https://www.msdmanuals.com/professional/eye-disorders/corneal-disorders/keratoconjunctivitis-sicca)"
    ]
   },
   "n": [
@@ -1122,6 +587,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Halting Progression: Corneal Collagen Cross-Linking (CXL) using riboflavin (Vitamin B2) and UV-A light to strengthen stromal collagen fibers.\n• Visual Rehabilitation: Glasses in very early stages, transitioning to Rigid Gas Permeable (RGP), hybrid, or Scleral contact lenses to vault over the irregular cornea.\n• Intracorneal ring segments (Intacs) to flatten the cone, or corneal transplantation (Keratoplasty) in advanced scarred stages."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO) — Corneal Cross-Linking (https://www.aao.org/eye-health/treatments/corneal-cross-linking-2)"
    ]
   },
   "n": [
@@ -1142,6 +610,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Immediate discontinuation of contact lens wear until complete resolution, with slit-lamp examination to rule out infectious microbial keratitis.\n• Preservative-free lubricating drops to soothe the ocular surface.\n• Prophylactic topical antibiotics and occasionally a mild topical steroid under close supervision once epithelial integrity is confirmed.\n• Refitting with higher oxygen-transmissible lenses, strict avoidance of overnight wear, and replacing lenses and cases."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO) — Contact Lens-Related Eye Infections (https://www.aao.org/eye-health/diseases/contact-lens-related-eye-infections)"
    ]
   },
   "n": [
@@ -1162,6 +633,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Early Stages: Updating spectacle prescriptions, increasing reading illumination, and wearing anti-glare sunglasses.\n• Definitive Surgical Treatment (when cataracts impair daily activities): Phacoemulsification ultrasound extraction of the cloudy lens followed by implantation of a clear Intraocular Lens (IOL)."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO) — What Are Cataracts? (https://www.aao.org/eye-health/diseases/what-are-cataracts)"
    ]
   }
  },
@@ -1178,6 +652,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Primary goal is lowering IOP to halt further optic nerve damage (existing vision loss is irreversible):\n• Topical IOP-lowering eye drops: Prostaglandin analogs (Latanoprost), beta-blockers (Timolol), carbonic anhydrase inhibitors, or alpha-agonists.\n• Laser Therapy: Selective Laser Trabeculoplasty (SLT) to enhance aqueous drainage.\n• Surgery: Trabeculectomy or glaucoma drainage implants (tube shunts) for refractory cases."
+   ],
+   "src": [
+    "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma (https://www.aao.org/education/preferred-practice-pattern/primary-open-angle-glaucoma-ppp)"
    ]
   }
  },
@@ -1194,6 +671,9 @@ const HAD={
    "dx": [],
    "mg": [
     "Dry AMD: No cure reverses tissue atrophy, but AREDS2 antioxidant/mineral supplements (Vitamins C & E, zinc, copper, lutein, zeaxanthin) slow intermediate progression; complement inhibitors are used for select geographic atrophy cases.\n• Wet AMD: Intravitreal Anti-VEGF injections (Ranibizumab, Aflibercept, Faricimab) to halt neovascular leakage and preserve vision.\n• Low vision rehabilitation using optical and electronic magnifiers."
+   ],
+   "src": [
+    "IOVS — Age-Related Macular Degeneration Reference (https://iovs.arvojournals.org/article.aspx?articleid=2407193)"
    ]
   }
  },
@@ -1210,6 +690,9 @@ const HAD={
    "dx": [],
    "mg": [
     "High-dose intravenous corticosteroids (IV Methylprednisolone) to accelerate visual recovery and reduce acute nerve inflammation, followed by an oral steroid taper.\n• Brain and orbital MRI to evaluate demyelinating white-matter lesions and initiate disease-modifying MS therapy when indicated.\n• Regular follow-up of visual acuity, color vision, and visual fields."
+   ],
+   "src": [
+    "Ophthalmology Times — Optic Neuritis Clinical Coverage (https://www.ophthalmologytimes.com/view/aao-2026-new-trials-target-optic-neuritis-treatment-questions)"
    ]
   },
   "n": [
@@ -1221,7 +704,7 @@ const HAD={
 Object.keys(HAD).forEach(k=>{
   const h=HAD[k];
   if(!EN[k]){EN[k]={n:h.n[0],cause:'',sym:'',see:''};AR[k]={n:h.n[1],cause:'',sym:'',see:''};}
-  EN[k].full=h.full;AR[k].full=FULL_AR[k]||h.full;
+  EN[k].full=h.full;AR[k].full=null;
 });
 UI.en.vi='How Vision Looks';UI.ar.vi='كيف تبدو الرؤية';
 
@@ -1240,19 +723,6 @@ const RAH={
    "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Diabetic Retinopathy & EyeWiki — Diabetic Retinopathy (https://www.aao.org/eye-health/diseases/what-is-diabetic-retinopathy);",
    "National Eye Institute (NEI), “Diabetic Retinopathy” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy);",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 13: Retinal Vascular Disease; AAO Basic and Clinical Science Course (BCSC), Section 12: Retina and Vitreous."
-  ]
- },
- "ntg": {
-  "ov": "Normal-tension glaucoma is a form of glaucoma in which the optic nerve becomes progressively damaged even though measured intraocular pressure (IOP) is within the statistically normal range. A normal pressure reading does not rule out glaucoma.",
-  "ca": "Caused by progressive degeneration of retinal ganglion cells and optic nerve fibers despite intraocular pressure (IOP) remaining within the statistically normal range (≤21 mmHg). The exact mechanism is multifactorial, involving vascular dysregulation, reduced optic nerve head blood flow, structural susceptibility of the lamina cribrosa, family history, and nocturnal hypotension.",
-  "pr": "The condition is usually painless and may have no early symptoms. As damage progresses, peripheral (side) vision may gradually become reduced. Central vision is often affected later.",
-  "dx": "Assessment may include IOP measurement, optic nerve examination and imaging, OCT of the retinal nerve fiber layer, and visual-field testing. Repeated measurements and follow-up help identify progression.",
-  "mg": "The aim is to slow or prevent further optic nerve damage. An ophthalmologist may recommend pressure-lowering eye drops, laser treatment, or surgery in selected cases—even when the starting IOP is not high. Long-term monitoring is important.",
-  "imp": "Do not rely on symptoms or a single pressure measurement. Keep scheduled glaucoma reviews and seek prompt assessment for any new or sudden visual change.",
-  "src": [
-   "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Primary Open-Angle Glaucoma & EyeWiki — Normal-Tension Glaucoma (https://www.aao.org/eye-health/diseases/what-is-glaucoma);",
-   "National Eye Institute (NEI), “Glaucoma” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma);",
-   "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 10: Glaucoma; AAO Basic and Clinical Science Course (BCSC), Section 10: Glaucoma."
   ]
  },
  "amblyopia": {
@@ -1357,8 +827,8 @@ const RAH={
    "American Academy of Ophthalmology (AAO), Preferred Practice Pattern®: Refractive Errors & Refractive Surgery (https://www.aao.org/eye-health/diseases/hyperopia-farsightedness);",
    "National Eye Institute (NEI), “Farsightedness (Hyperopia)” (https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia);",
    "Kanski’s Clinical Ophthalmology: A Systematic Approach (9th ed.), Ch. 22: Optics and Refraction; AAO Basic and Clinical Science Course (BCSC), Section 3: Clinical Optics and Vision Rehabilitation."
-  ]
+    ]
  }
 };
-Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=FULL_AR[k]||RAH[k];});
+Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
 UI.en.imp='Important for the app';UI.ar.imp='مهم للتطبيق';UI.en.src='Educational sources & references';UI.ar.src='المصادر والمراجع';
