@@ -29,8 +29,7 @@ function apply(){
   if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined')return;
   const k=sev.value/100,isColor=!!MAT[mode],u=UI[lang]||UI.en;
   const d=((lang==='ar'?AR:EN)[mode])||EN[mode]||EN.normal;
-  $('pct').textContent=(isColor?100:sev.value)+'%';
-  $('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
+  $('pct').textContent=(isColor?100:sev.value)+'\%';$('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   let f='none',o='none',b2='none',m2='none';
   if(mode==='myopia')f=`blur(${(k*14).toFixed(1)}px)`;
