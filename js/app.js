@@ -29,7 +29,7 @@ function apply(){
   if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined')return;
   const k=sev.value/100,isColor=!!MAT[mode],u=UI[lang]||UI.en;
   const d=((lang==='ar'?AR:EN)[mode])||EN[mode]||EN.normal;
-  $('pct').textContent=(isColor?100:sev.value)+'\%';$('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
+  $('pct').textContent=(isColor?100:sev.value)+'%';$('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   let f='none',o='none',b2='none',m2='none';
   if(mode==='myopia')f=`blur(${(k*14).toFixed(1)}px)`;
@@ -116,7 +116,7 @@ function apply(){
   const full=(d&&d.full)||(EN[mode]&&EN[mode].full);
   if(full){
     const F=full,S=u.sec||[],ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-    const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'(<a href="$1" target="_blank" rel="noopener">link</a>)')+'</li>').join('')+'</ul>';
+    const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'<br><a href="$1" target="_blank" rel="noopener" dir="ltr">$1</a>')+'</li>').join('')+'</ul>';
     const blk=(t,h)=>t&&h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
     $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg)+blk(u.imp,F.imp)+(F.src&&u.src?`<h3>${u.src}</h3>`+lk(F.src):'');
   }else if(d){
