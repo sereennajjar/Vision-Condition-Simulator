@@ -116,7 +116,7 @@ function apply(){
   const full=(d&&d.full)||(EN[mode]&&EN[mode].full);
   if(full){
     const F=full,S=u.sec||[],ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-    const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'<br><a href="$1" target="_blank" rel="noopener" dir="ltr">$1</a>')+'</li>').join('')+'</ul>';
+    const lk=a=>'<ul>'+a.map(x=>'<li>'+x.replace(/\((https?:\/\/[^\s)]+)\)/g,'(<a href="$1" target="_blank" rel="noopener">link</a>)')+'</li>').join('')+'</ul>';
     const blk=(t,h)=>t&&h&&h.length?`<h3>${t}</h3>${typeof h==='string'?'<p>'+h+'</p>':ul(h)}`:'';
     const srcTitle=u.src||(lang==='ar'?'المصادر والمراجع':'Educational sources & references');
     $('info').innerHTML=`<h2>${d.n}</h2>`+blk(S[0],F.ov)+blk(S[1],F.ca)+blk(S[2],F.pr)+blk(u.vi,F.vi)+blk(S[3],F.dx)+blk(S[4],F.mg)+blk(u.imp,F.imp)+(F.src&&F.src.length?`<h3>${srcTitle}</h3>`+lk(F.src):'');
