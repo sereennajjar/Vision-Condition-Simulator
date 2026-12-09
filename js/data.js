@@ -15,7 +15,7 @@ const EN = {
   hzo:{n:'Herpes zoster ophthalmicus',cause:'The chickenpox virus reactivates in the nerve that supplies the forehead and eye. More common after 50 or with a weak immune system.',sym:'A painful one-sided blistering rash on the forehead or around the eye, red and watery eye, light sensitivity and blurred vision.',see:'A painful rash near the eye needs urgent same-day medical care because it can threaten vision. Do not use steroid drops without specialist advice.'},
   rao:{n:'Retinal artery occlusion',cause:'A blockage in an artery that feeds the retina, usually a clot or cholesterol particle from the neck arteries or the heart. Linked to high blood pressure, diabetes, smoking and stroke risk.',sym:'Sudden, painless loss of vision in one eye, complete or in part of the visual field.',see:'This is an emergency, like a stroke. Go to the emergency department immediately and do not drive yourself.'},
   pvd:{n:'Posterior vitreous detachment',cause:'The gel inside the eye separates from the retina, usually with age. More common after 50, with high myopia, or after eye surgery or injury.',sym:'Floaters (spots, specks, cobwebs) and brief flashes of light, mostly at the sides. Some people have no symptoms.',see:'A sudden increase in floaters, new flashes, or a curtain or shadow in your vision needs a same-day eye exam, since it can mean a retinal tear.'},
-  papilledema:{n:'Papilledema',cause:'Swelling of the optic disc caused by raised pressure inside the skull. It is a sign of another problem, such as a tumor, bleeding, infection or idiopathic intracranial hypertension.',sym:'Often no early visual symptoms. Headache, brief dimming or loss of vision, double vision, nausea and vomiting.',see:'Needs urgent medical evaluation, especially with a new severe headache, vomiting or repeated visual disturbances. Treating only the eye is not enough.'},
+  papilledema:{n:'Papilledema',cause:'Swelling of the optic disc caused by raised pressure inside the skull. It is a sign of another problem, such as a tumor, bleeding, infection or idiopathic intracranial hypertension.',sym:'Often no early visual symptoms. Headache, brief dimming or loss of vision, double vision, nausea and vomiting.',see:'Needs urgent medical evaluation, especially with a new severe headache, vomiting or repeated visual disturbances. Treating only the eye is not sufficient.'},
   hyperopia:{n:'Farsightedness (hyperopia)',cause:'Light focuses behind the retina because the eye is shorter than average or the cornea and lens are too flat. Often inherited and present from birth.',sym:'Near objects look blurry while distance is often clearer, with eye strain and headaches after close work. This simulation blurs the near (lower) part of the scene.',see:'If reading is tiring or you get headaches. In children, significant hyperopia can lead to a squint or lazy eye, so early checks matter. An app cannot give you a prescription.'}
 };
 
@@ -44,8 +44,95 @@ const UI = {
 };
 
 
-// Full detailed sections (from Top_10_Eye_Conditions document)
+// Full detailed sections (from Top_10_Eye_Conditions document + color vision & normal vision references)
 const FULL_EN={
+ "normal": {
+  "ov": "Normal vision occurs when the optical components of the eye focus light sharply onto the retina and all three types of cone cells (red-, green-, and blue-sensitive) function properly, allowing the brain to perceive sharp detail, a full visual field, and accurate color.",
+  "ca": [
+   "Healthy ocular anatomy and clear optical media (cornea, lens, and vitreous) focusing light accurately on the retina",
+   "Normal function of long-wavelength (L/red), medium-wavelength (M/green), and short-wavelength (S/blue) retinal cone photoreceptors (trichromacy)",
+   "Healthy optic nerve and visual pathways transmitting signals to the visual cortex"
+  ],
+  "pr": [
+   "Sharp visual acuity, full peripheral and central visual fields, and normal color discrimination",
+   "Even when vision feels normal, silent or early eye conditions can develop without noticeable symptoms"
+  ],
+  "dx": [
+   "Comprehensive eye examination including visual acuity testing, refraction, pupil and ocular motility checks, eye pressure (IOP) measurement, slit-lamp exam, and dilated retinal and optic nerve evaluation"
+  ],
+  "mg": [
+   "Routine comprehensive eye exams as recommended by an eye-care professional (every 5–10 years for adults under 40 with no risk factors, every 1–2 years for older adults or as advised by your doctor, and regular screenings for children or people with risk factors such as diabetes)"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — Eye Exam and Vision Testing Basics (https://www.aao.org/eye-health/tips-prevention/eye-exams-101)"
+  ]
+ },
+ "protan": {
+  "ov": "Protan color vision deficiency is a form of red-green color deficiency caused by absent or altered long-wavelength (L) cone photoreceptors in the retina, which are primarily sensitive to red light.",
+  "ca": [
+   "Most commonly an inherited X-linked genetic condition (affecting males much more often than females)",
+   "Can occasionally be acquired later in life due to retinal or optic nerve disease, trauma, or medications"
+  ],
+  "pr": [
+   "Reds appear darker, dimmer, or more brownish/blackish, and reds, oranges, browns, and greens can be difficult to distinguish",
+   "Usually does not reduce sharpness of vision (visual acuity) in congenital cases"
+  ],
+  "dx": [
+   "Color vision testing (such as pseudoisochromatic plate tests or specialized color matching/anomaloscope and hue tests) performed by an eye-care professional"
+  ],
+  "mg": [
+   "There is no cure for inherited protan color deficiency, though tinted lenses/glasses or digital tools may help some individuals in specific tasks",
+   "Any sudden or new change in color vision should be evaluated promptly by an ophthalmologist"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
+ "deutan": {
+  "ov": "Deutan color vision deficiency is a form of red-green color deficiency caused by absent or altered medium-wavelength (M) cone photoreceptors in the retina, which are primarily sensitive to green light.",
+  "ca": [
+   "Most commonly an inherited X-linked genetic condition (the most common form of inherited color deficiency, predominantly affecting males)",
+   "Less commonly acquired later in life from retinal or optic nerve disorders or certain medications"
+  ],
+  "pr": [
+   "Difficulty distinguishing between greens, reds, browns, and oranges, without the characteristic dimming of red light seen in protanopia",
+   "Visual sharpness (acuity) is typically normal in inherited cases"
+  ],
+  "dx": [
+   "Color vision testing by an optometrist or ophthalmologist to identify the type and severity of color deficiency"
+  ],
+  "mg": [
+   "Inherited deutan deficiency has no cure, though specialized filters/lenses or assistive apps may assist in certain settings",
+   "Seek prompt eye evaluation if color perception changes suddenly or affects one eye differently"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
+ "tritan": {
+  "ov": "Tritan color vision deficiency is a blue-yellow color deficiency caused by absent or altered short-wavelength (S) cone photoreceptors in the retina, which are primarily sensitive to blue light.",
+  "ca": [
+   "Can be inherited (autosomal, affecting males and females equally, and much rarer than red-green deficiency)",
+   "Can be acquired later in life due to eye disease, aging, systemic conditions, or certain medications"
+  ],
+  "pr": [
+   "Difficulty telling blues from greens and yellows/oranges from lighter shades or pinks/purples, with yellows sometimes appearing pale or washed out",
+   "Sudden changes in color vision can point to an underlying eye or health issue"
+  ],
+  "dx": [
+   "Color vision testing along with a comprehensive eye examination by an eye-care specialist"
+  ],
+  "mg": [
+   "Inherited tritan deficiency has no cure, though assistive tools may help with daily tasks",
+   "Acquired tritan changes require prompt medical/ophthalmological assessment to address any underlying cause or medication effect"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
  "dr": {
   "ov": "Damage to the small blood vessels in the retina caused by diabetes. In some patients, fluid leaks into the macula, the area responsible for detailed central vision, causing diabetic macular edema (DME).",
   "ca": [
@@ -318,6 +405,93 @@ const FULL_EN={
  }
 };
 const FULL_AR={
+ "normal": {
+  "ov": "تحدث الرؤية الطبيعية عندما تركّز الأجزاء البصرية للعين الضوء بدقة على الشبكية وتعمل الأنواع الثلاثة من الخلايا المخروطية (الحساسة للأحمر والأخضر والأزرق) بشكل سليم، ما يتيح للدماغ إدراك التفاصيل الحادّة ومجال الرؤية الكامل والألوان بدقة.",
+  "ca": [
+   "سلامة تشريح العين وشفافية الأوساط البصرية (القرنية والعدسة والجسم الزجاجي) لتركيز الضوء على الشبكية",
+   "الوظيفة الطبيعية للخلايا المخروطية الطويلة الموجة (الأحمر) والمتوسطة الموجة (الأخضر) والقصيرة الموجة (الأزرق) في الشبكية",
+   "سلامة العصب البصري والمسارات البصرية الناقلة للإشارات إلى القشرة البصرية"
+  ],
+  "pr": [
+   "حدة بصر واضحة، مجال رؤية مركزي ومحيطي كامل، وتمييز طبيعي للألوان",
+   "حتى عندما تبدو الرؤية طبيعية، قد تبدأ بعض أمراض العين بصمت أو دون أعراض واضحة في مراحلها الأولى"
+  ],
+  "dx": [
+   "فحص عين شامل يشمل اختبار حدة البصر، قياس الانكسار، فحص الحدقة وحركة العين، قياس ضغط العين، الفحص بالمصباح الشقي، وفحص الشبكية والعصب البصري بعد توسيع الحدقة"
+  ],
+  "mg": [
+   "إجراء فحوصات عين دورية شاملة حسب توصية طبيب العيون (مثلاً كل 5 إلى 10 سنوات للبالغين تحت سن 40 عند عدم وجود عوامل خطر، وكل سنة إلى سنتين لكبار السن أو حسب إرشادات الطبيب، وفحوصات منتظمة للأطفال ولمن لديهم عوامل خطر مثل السكري)"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — Eye Exam and Vision Testing Basics (https://www.aao.org/eye-health/tips-prevention/eye-exams-101)"
+  ]
+ },
+ "protan": {
+  "ov": "نقص رؤية الألوان من نوع Protan هو أحد أشكال عمى الألوان الأحمر-الأخضر، وينتج عن غياب أو خلل في الخلايا المخروطية طويلة الموجة (L) في الشبكية المسؤولة أساساً عن تمييز الضوء الأحمر.",
+  "ca": [
+   "غالباً حالة وراثية مرتبطة بالكروموسوم X (وتصيب الذكور بنسبة أعلى بكثير من الإناث)",
+   "قد يظهر أحياناً بشكل مكتسب لاحقاً بسبب أمراض الشبكية أو العصب البصري أو الإصابات أو بعض الأدوية"
+  ],
+  "pr": [
+   "يبدو الأحمر أغمق أو باهتاً أو مائلاً للبني/الأسود، وقد يصعب التمييز بين الأحمر والبرتقالي والبني والأخضر",
+   "لا يضعف حدة النظر (وضوح التفاصيل) في الحالات الوراثية عادةً"
+  ],
+  "dx": [
+   "اختبارات فحص رؤية الألوان (مثل لوحات الألوان أو اختبارات التمييز والمنظار الطيفي) لدى أخصائي العيون"
+  ],
+  "mg": [
+   "لا يوجد علاج شافٍ لعمى الألوان الوراثي، لكن قد تساعد بعض العدسات الملونة أو الأدوات الرقمية في مهام محددة",
+   "أي تغيّر جديد أو مفاجئ في رؤية الألوان يستدعي مراجعة طبيب العيون فوراً"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
+ "deutan": {
+  "ov": "نقص رؤية الألوان من نوع Deutan هو أحد أشكال عمى الألوان الأحمر-الأخضر، وينتج عن غياب أو خلل في الخلايا المخروطية متوسطة الموجة (M) في الشبكية المسؤولة أساساً عن تمييز الضوء الأخضر.",
+  "ca": [
+   "غالباً حالة وراثية مرتبطة بالكروموسوم X (وهي الأشيع بين أنواع عمى الألوان الوراثية وتصيب الذكور بشكل أكبر)",
+   "قد يكون مكتسباً في حالات أقل بسبب اضطرابات الشبكية أو العصب البصري أو بعض الأدوية"
+  ],
+  "pr": [
+   "صعوبة في التمييز بين الأخضر والأحمر والبني والبرتقالي، دون الخفوت المميز للون الأحمر المرافق لنوع Protan",
+   "تبقى حدة البصر طبيعية عادةً في الحالات الوراثية"
+  ],
+  "dx": [
+   "فحص رؤية الألوان لدى أخصائي البصريات أو طبيب العيون لتحديد النوع والدرجة"
+  ],
+  "mg": [
+   "الحالات الوراثية لا علاج نهائياً لها، لكن قد تساعد بعض الفلاتر أو التطبيقات في مواقف معينة",
+   "يُنصح بالتقييم الطبي السريع إذا تغيّر تمييز الألوان فجأة أو اختلف بشكل واضح بين العينين"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
+ "tritan": {
+  "ov": "نقص رؤية الألوان من نوع Tritan هو خلل في تمييز اللونين الأزرق والأصفر، وينتج عن غياب أو خلل في الخلايا المخروطية قصيرة الموجة (S) في الشبكية المسؤولة أساساً عن تمييز الضوء الأزرق.",
+  "ca": [
+   "قد يكون وراثياً (غير مرتبط بالجنس ويصيب الذكور والإناث بنسب متقاربة، وهو أقل شيوعاً بكثير من عمى الألوان الأحمر-الأخضر)",
+   "قد يكون مكتسباً لاحقاً بسبب أمراض العين أو التقدم بالعمر أو حالات صحية أو أدوية معينة"
+  ],
+  "pr": [
+   "صعوبة التمييز بين الأزرق والأخضر، وبين الأصفر/البرتقالي والدرجات الفاتحة أو الوردي/البنفسجي، وقد يبدو الأصفر باهتاً",
+   "أي تغيّر مفاجئ في رؤية الألوان قد يشير إلى مشكلة كامنة في العين أو الصحة العامة"
+  ],
+  "dx": [
+   "فحص رؤية الألوان مع فحص عين شامل لدى أخصائي العيون"
+  ],
+  "mg": [
+   "لا يوجد علاج نهائي للنوع الوراثي، وقد تفيد بعض الوسائل المساعدة في الأنشطة اليومية",
+   "يتطلب النوع المكتسب أو التغيّر المفاجئ تقييماً طبياً سريعاً لمعالجة السبب الكامن أو مراجعة الأدوية"
+  ],
+  "src": [
+   "American Academy of Ophthalmology (AAO) — What Is Color Blindness? (https://www.aao.org/eye-health/diseases/what-is-color-blindness)",
+   "NCBI / NIH Bookshelf — Classification of Color Vision Defects (https://www.ncbi.nlm.nih.gov/books/NBK217820/)"
+  ]
+ },
  "dr": {
   "ov": "تلف في الأوعية الدموية الصغيرة في الشبكية بسبب السكري. وعند بعض المرضى يتسرب سائل إلى البقعة الصفراء (الماكولا)، وهي المنطقة المسؤولة عن الرؤية المركزية التفصيلية، فتحدث وذمة البقعة السكرية (DME).",
   "ca": [
@@ -960,7 +1134,8 @@ const RAH={
  },
  "papilledema": {
   "ov": "Papilledema is swelling of the optic disc specifically caused by raised pressure inside the skull (intracranial pressure). It is a clinical sign rather than a diagnosis by itself and may indicate a serious underlying condition.",
-  "ca": "Caused by elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, which impairs axoplasmic transport in optic nerve head axons and leads to optic disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
+  "ca": [
+   "Elevated intracranial pressure (ICP) transmitted along the optic nerve sheath, impairing axoplasmic transport in optic nerve head axons and leading to optic disc swelling. Underlying causes include intracranial mass lesions (tumors, hemorrhage, abscess), idiopathic intracranial hypertension (IIH), cerebral venous sinus thrombosis, meningitis, and obstructed cerebrospinal fluid (CSF) outflow.",
   "pr": "There may be no early visual symptoms. Possible symptoms include headache, brief episodes of dimming or loss of vision, double vision, nausea, vomiting, or pulsatile tinnitus.",
   "dx": "Assessment includes optic-disc examination, visual-field testing, OCT, and blood-pressure measurement. Brain imaging and venous imaging are often required. A lumbar puncture may be considered by the medical team after imaging when appropriate.",
   "mg": "Treatment depends on the underlying cause and may involve ophthalmology, neurology, and emergency services. The cause of raised intracranial pressure must be identified; treating the eye finding alone is not sufficient.",
@@ -973,7 +1148,8 @@ const RAH={
  },
  "hyperopia": {
   "ov": "Hyperopia is a refractive error in which light focuses behind the retina rather than directly on it. Near objects may be difficult to see clearly; distance vision may be clearer, depending on the degree of hyperopia and the eye’s ability to accommodate.",
-  "ca": "Caused by an optical mismatch in which the eye’s axial length is shorter than average or the focusing power of the cornea and crystalline lens is too flat, causing parallel light rays to focus behind the retina rather than directly on it. It is commonly inherited (family history) and present from birth.",
+  "ca": [
+   "Caused by an optical mismatch in which the eye’s axial length is shorter than average or the focusing power of the cornea and crystalline lens is too flat, causing parallel light rays to focus behind the retina rather than directly on it. It is commonly inherited (family history) and present from birth.",
   "pr": "Possible symptoms include blurred near vision, eye strain, headaches after close work, and a tendency to hold reading material farther away. Mild hyperopia may cause no symptoms.",
   "dx": "A comprehensive eye examination includes visual-acuity testing and refraction. In children, the clinician may use dilating drops to relax accommodation and obtain an accurate measurement.",
   "mg": "Glasses or contact lenses can correct hyperopia. Refractive surgery may be considered for selected adults after a full assessment, but it is not suitable for everyone.",
