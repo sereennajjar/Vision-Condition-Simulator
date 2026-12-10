@@ -4,6 +4,16 @@ const scene=$('scene'),ov=$('ov'),ov2=$('ov2'),sev=$('sev'),cam=$('cam'),pic=$('
 let mode='normal',stream=null,facing='environment',lang='ar';
 try{lang=localStorage.getItem('lang')||'ar'}catch(e){}
 
+// أمراض لها شريط خاص بالديوبتر (D)، والباقي يبقى على النسبة المئوية
+const DIO={
+  myopia:{min:0,max:15,step:.25,value:9,fmt:v=>(v?'-':'')+v.toFixed(2)+' D',
+    note:{ar:'نطاق المحاكاة: 0 إلى \u2066-15 D\u2069',en:'Simulation range: 0 to -15 D'}},
+  hyperopia:{min:0,max:10,step:.25,value:6,fmt:v=>(v?'+':'')+v.toFixed(2)+' D',
+    note:{ar:'نطاق المحاكاة: 0 إلى \u2066+10 D\u2069',en:'Simulation range: 0 to +10 D'}},
+  keratoconus:{min:45,max:62,step:.25,value:55,fmt:v=>v.toFixed(2)+' D',
+    note:{ar:'\u2067نطاق \u2066Kmax 45–62 D\u2069 لأغراض المحاكاة، وليس مقدار وصفة النظارة.\u2069',en:'Kmax range 45–62 D, for simulation only. It is not a glasses prescription.'}}
+};
+
 function setLang(l){
   lang=l;try{localStorage.setItem('lang',l)}catch(e){}
   if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined'){
@@ -27,9 +37,18 @@ function setLang(l){
 
 function apply(){
   if(typeof UI==='undefined'||typeof EN==='undefined'||typeof AR==='undefined')return;
-  const k=sev.value/100,isColor=!!MAT[mode],u=UI[lang]||UI.en;
+  const dio=DIO[mode],k=dio?(dio.value-dio.min)/(dio.max-dio.min):sev.value/100,isColor=!!MAT[mode],u=UI[lang]||UI.en;
   const d=((lang==='ar'?AR:EN)[mode])||EN[mode]||EN.normal;
   $('pct').textContent=(isColor?100:sev.value)+'%';$('sevbox').classList.toggle('off',isColor);sev.disabled=isColor;
+  $('sevbox').hidden=!!dio;$('diobox').hidden=!dio;
+  if(dio){
+    const r=$('dio'),text=dio.fmt(dio.value);
+    r.min=dio.min;r.max=dio.max;r.step=dio.step;r.value=dio.value;
+    r.setAttribute('aria-label',d.n);r.setAttribute('aria-valuetext',text);
+    $('dio-name').textContent=d.n;$('dio-val').textContent=text;
+    $('dio-scale').textContent=lang==='ar'?'\u20670% = طبيعي · 100% = أقصى محاكاة\u2069':'0% = Normal · 100% = Maximum simulation';
+    $('dio-note').textContent=dio.note[lang]||dio.note.en;
+  }
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   let f='none',o='none',b2='none',m2='none';
   if(mode==='myopia')f=`blur(${(k*14).toFixed(1)}px)`;
@@ -125,6 +144,7 @@ function apply(){
   }
 }
 sev.oninput=apply;
+$('dio').oninput=e=>{if(DIO[mode]){DIO[mode].value=Number(e.target.value);apply()}};
 $('lang').onclick=()=>setLang(lang==='ar'?'en':'ar');
 
 function drawImg(img){
