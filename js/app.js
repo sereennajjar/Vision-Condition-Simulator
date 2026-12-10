@@ -6,6 +6,9 @@ try{lang=localStorage.getItem('lang')||'ar'}catch(e){}
 
 // أمراض لها شريط خاص بالديوبتر (D)، والباقي يبقى على النسبة المئوية
 const DIO={
+  astigmatism:{min:0,max:2.5,step:.5,value:1.5,fmt:v=>(v?'-':'')+v.toFixed(2)+' D',
+    note:{ar:'\u2067CYL (الأسطوانة): من 0.00 إلى \u2066-2.50 D\u2069\u2069 · \u2067المحور 180° ثابت · النوع: \u2066Myopic Astigmatism\u2069 (للمحاكاة)\u2069',
+          en:'CYL: 0.00 to -2.50 D · Fixed axis 180° · Myopic astigmatism (simulation only)'}},
   myopia:{min:0,max:15,step:.25,value:9,fmt:v=>(v?'-':'')+v.toFixed(2)+' D',
     note:{ar:'نطاق المحاكاة: 0 إلى \u2066-15 D\u2069',en:'Simulation range: 0 to -15 D'}},
   hyperopia:{min:0,max:10,step:.25,value:6,fmt:v=>(v?'+':'')+v.toFixed(2)+' D',
@@ -45,7 +48,7 @@ function apply(){
     const r=$('dio'),text=dio.fmt(dio.value);
     r.min=dio.min;r.max=dio.max;r.step=dio.step;r.value=dio.value;
     r.setAttribute('aria-label',d.n);r.setAttribute('aria-valuetext',text);
-    $('dio-name').textContent=d.n;$('dio-val').textContent=text;
+    $('dio-name').textContent=d.n;$('dio-val').textContent=mode==='astigmatism'?text+' · '+Math.round(k*100)+'%':text;
     $('dio-scale').textContent=lang==='ar'?'\u20670% = طبيعي · 100% = أقصى محاكاة\u2069':'0% = Normal · 100% = Maximum simulation';
     $('dio-note').textContent=dio.note[lang]||dio.note.en;
   }
@@ -121,7 +124,7 @@ function apply(){
     o=`radial-gradient(circle at 50% 50%, rgba(90,90,95,${fx(.3+k*.6)}) 0 ${(4+k*14).toFixed(1)}%, transparent ${(14+k*26).toFixed(1)}%)`;
   }
   if(mode==='astigmatism'){
-    f='url(#astig)';const e=$('astig-blur');if(e)e.setAttribute('stdDeviation',(k*10).toFixed(1)+' 0');
+    f='url(#astig)';const e=$('astig-blur');if(e)e.setAttribute('stdDeviation','0 '+(k*10).toFixed(1));
   }
   if(mode==='floaters'){
     const a=fx(k*.8),fl=(x,y,w,h)=>`radial-gradient(ellipse ${w}% ${h}% at ${x}% ${y}%, rgba(20,20,20,${a}) 0 45%, transparent 100%)`;
