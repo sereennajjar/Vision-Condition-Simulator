@@ -28,6 +28,13 @@
 </div>
 <div class="row" id="modes"></div>
 <div class="sev" id="sevbox"><span data-t="sev"></span><input type="range" id="sev" min="0" max="100" value="60"><span id="pct">60%</span></div>
+<div class="dio" id="diobox" hidden>
+  <h2 id="dio-name"></h2>
+  <p class="dio-scale" id="dio-scale"></p>
+  <output class="dio-val" id="dio-val" for="dio" dir="ltr"></output>
+  <input type="range" id="dio">
+  <p class="dio-note" id="dio-note"></p>
+</div>
 <div class="row">
   <label class="btn" for="up" data-t="up"></label><input type="file" id="up" accept="image/*" hidden>
   <button id="useCam" data-t="cam"></button><button id="flip" data-t="flip"></button>
