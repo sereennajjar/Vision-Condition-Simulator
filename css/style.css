@@ -44,3 +44,11 @@ footer{text-align:center;color:var(--muted);font-size:.78rem;padding:0 16px 32px
 .info ul{margin:0;padding-inline-start:20px}
 .info li{font-size:.9rem;line-height:1.55;margin:4px 0}
 .info h3{margin-top:16px}
+
+/* diopter slider */
+.sev[hidden],.dio[hidden]{display:none}
+.dio{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-align:start}
+.dio h2{margin:0;font-size:1.25rem}
+.dio p{margin:6px 0 0;font-size:.85rem;color:var(--muted)}
+.dio-val{display:block;width:fit-content;margin-top:12px;font-size:2rem;font-weight:700;color:var(--coral);font-variant-numeric:tabular-nums}
+.dio input{width:100%;margin:10px 0 0;accent-color:#3b82f6}
