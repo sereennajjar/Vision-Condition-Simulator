@@ -120,6 +120,23 @@ function apply(){
     f=`saturate(${fx(1-k*.75)}) contrast(${fx(1-k*.4)}) brightness(${fx(1-k*.12)}) blur(${px(k*1.5)})`;
     o=`radial-gradient(circle at 50% 50%, rgba(90,90,95,${fx(.3+k*.6)}) 0 ${(4+k*14).toFixed(1)}%, transparent ${(14+k*26).toFixed(1)}%)`;
   }
+  if(mode==='astigmatism'){
+    f='url(#astig)';const e=$('astig-blur');if(e)e.setAttribute('stdDeviation',(k*10).toFixed(1)+' 0');
+  }
+  if(mode==='floaters'){
+    const a=fx(k*.8),fl=(x,y,w,h)=>`radial-gradient(ellipse ${w}% ${h}% at ${x}% ${y}%, rgba(20,20,20,${a}) 0 45%, transparent 100%)`;
+    o=[fl(30,35,1.2,1.8),fl(44,48,7,.8),fl(58,38,.8,5),fl(63,57,2,3),fl(37,62,5,.7),fl(72,45,1,1.5),fl(52,30,3.5,.7),fl(48,68,.9,1.4)].join(',');
+  }
+  if(mode==='detachment'){
+    const c=k*70;
+    if(c>0)o=`radial-gradient(ellipse ${(c*1.6).toFixed(1)}% 120% at 0% 40%, rgba(0,0,0,.97) 60%, transparent 100%)`;
+    if(k>.6)b2=`blur(${px((k-.6)*20)})`;
+    m2='radial-gradient(circle at 50% 50%, #000 0 15%, transparent 40%)';
+  }
+  if(mode==='angleclosure'){
+    f=`blur(${px(k*3)}) contrast(${fx(1-k*.4)}) brightness(${fx(1+k*.15)})`;
+    o=`radial-gradient(circle at 50% 45%, rgba(255,255,255,${fx(k*.8)}) 0 3%, transparent 12%, rgba(80,120,255,${fx(k*.45)}) 17%, rgba(80,255,140,${fx(k*.4)}) 21%, rgba(255,230,60,${fx(k*.4)}) 25%, rgba(255,70,70,${fx(k*.45)}) 29%, transparent 36%), linear-gradient(rgba(220,225,230,${fx(k*.3)}), rgba(220,225,230,${fx(k*.3)}))`;
+  }
   if(isColor){
     const m=MAT[mode],r=[];
     for(let i=0;i<3;i++)r.push(m[i*3],m[i*3+1],m[i*3+2],0,0);
