@@ -1161,3 +1161,83 @@ const RAH={
 
 Object.keys(RAH).forEach(k=>{EN[k].full=RAH[k];AR[k].full=null;});
 UI.en.imp='Important for the app';UI.ar.imp
+
+
+// أربعة أمراض مضافة
+const ADDED={
+astigmatism:{
+en:{n:'Astigmatism',cause:'The cornea or lens is unevenly curved.',sym:'Blurred or distorted vision at all distances.',see:'If vision is blurry or you often squint.',full:{
+ov:'The cornea or lens is unevenly curved, so light focuses at different points instead of one point on the retina.',
+ca:'Genetics, keratoconus, corneal scarring, eye surgery or injury.',
+pr:'Blurred or distorted vision at all distances, squinting, eye strain, headache, poor night vision.',
+vi:'Blur or ghosting in one direction; lights appear stretched into streaks.',
+dx:'A comprehensive eye exam, including visual acuity testing and refraction.',
+mg:'Toric glasses or contact lenses, refractive surgery (LASIK, PRK), toric IOL during cataract surgery.',
+src:['American Academy of Ophthalmology (AAO), “Astigmatism” (https://www.aao.org/eye-health/diseases/astigmatism)']}},
+ar:{n:'اللابؤرية (Astigmatism)',cause:'تحدب غير منتظم بالقرنية أو العدسة.',sym:'رؤية مشوشة أو مشوهة على كل المسافات.',see:'إذا الرؤية مشوشة أو بتضيّق عيونك كثير.',full:{
+ov:'القرنية أو العدسة تحدبها غير منتظم، فالضوء بيتجمع بعدة نقاط بدل نقطة واحدة على الشبكية.',
+ca:'الوراثة، القرنية المخروطية، ندوب القرنية، جراحة أو إصابة بالعين.',
+pr:'رؤية مشوشة أو مشوهة على كل المسافات، تضييق العينين، إجهاد العين، صداع، ضعف الرؤية الليلية.',
+vi:'تشوش أو خيال باتجاه واحد، والأضواء بتبين ممدودة على شكل خطوط.',
+dx:'فحص عين شامل يشمل حدة البصر وفحص الانكسار.',
+mg:'نظارات أو عدسات توريك، جراحة تصحيح البصر (LASIK أو PRK)، عدسة توريك مزروعة أثناء جراحة الساد.'}}},
+floaters:{
+en:{n:'Floaters',cause:'Small clumps in the vitreous gel cast shadows on the retina.',sym:'Specks, lines or cobwebs moving in the vision.',see:'A sudden shower of floaters, flashes or a curtain needs urgent care.',full:{
+ov:'Floaters are tiny clumps of gel or cells inside the vitreous. What you see are their shadows on the retina.',
+ca:'Mostly age-related changes in the vitreous. More likely with high myopia, eye surgery or eye injury.',
+pr:'Small specks, dots, circles, lines or cobwebs that drift as the eye moves.',
+vi:'Dark spots and threads, easiest to notice against a plain wall or blue sky.',
+dx:'A dilated eye exam to check the vitreous and retina.',
+mg:'Most need no treatment. Surgery for severe floaters has risks and is seldom recommended.',
+imp:'Many new floaters, flashes, a side shadow or a gray curtain can mean a retinal tear or detachment: see an ophthalmologist right away.',
+src:['American Academy of Ophthalmology (AAO), “What Are Floaters and Flashes?” (https://www.aao.org/eye-health/diseases/floaters-flashes)']}},
+ar:{n:'العوّامات (Floaters)',cause:'تكتلات صغيرة بالجسم الزجاجي بترمي ظل على الشبكية.',sym:'نقاط أو خطوط أو خيوط بتتحرك بالرؤية.',see:'ظهور مفاجئ لعوّامات كثيرة أو ومضات أو ستارة بده عناية عاجلة.',full:{
+ov:'العوّامات تكتلات صغيرة من الجل أو الخلايا داخل الجسم الزجاجي، واللي بتشوفه هو ظلها على الشبكية.',
+ca:'غالباً تغيرات بالزجاجي مع العمر. احتمالها أعلى مع قصر النظر الشديد أو جراحة أو إصابة بالعين.',
+pr:'نقاط أو دوائر أو خطوط أو خيوط عنكبوت بتسبح مع حركة العين.',
+vi:'بقع وخيوط داكنة، بتبين أكثر على حائط سادة أو سماء زرقاء.',
+dx:'فحص قاع العين بعد توسيع الحدقة.',
+mg:'معظمها ما بيحتاج علاج. جراحة الحالات الشديدة إلها مخاطر ونادراً ما بينصح فيها.',
+imp:'عوّامات جديدة كثيرة أو ومضات أو ظل جانبي أو ستارة رمادية ممكن تعني تمزق أو انفصال بالشبكية: لازم طبيب عيون فوراً.'}}},
+detachment:{
+en:{n:'Retinal detachment',cause:'The retina separates from its supporting layer.',sym:'Sudden floaters, flashes, a curtain or shadow.',see:'Immediately. It is an emergency.',full:{
+ov:'The neurosensory retina separates from the retinal pigment epithelium, cutting off part of its support and oxygen supply.',
+ca:'Retinal tears, high myopia, age, trauma, previous eye surgery, diabetic traction, family history.',
+pr:'Sudden floaters, flashes, a curtain or shadow, vision loss; painless.',
+vi:'A dark curtain spreading from one side; central blur if the macula detaches.',
+dx:'An urgent dilated eye exam; ultrasound if the retina cannot be seen clearly.',
+mg:'Emergency: laser or cryotherapy for tears; pneumatic retinopexy, scleral buckle or vitrectomy for detachment.',
+imp:'This is an emergency. Go to an eye doctor or emergency department immediately.',
+src:['National Eye Institute (NEI), “Retinal Detachment” (https://nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinal-detachment)','American Academy of Ophthalmology (AAO), “What Is a Detached Retina?” (https://www.aao.org/eye-health/diseases/detached-torn-retina-symptoms)']}},
+ar:{n:'انفصال الشبكية (Retinal Detachment)',cause:'الشبكية بتنفصل عن الطبقة اللي بتدعمها.',sym:'عوّامات وومضات مفاجئة، ستارة أو ظل.',see:'فوراً، لأنها حالة طارئة.',full:{
+ov:'الشبكية العصبية بتنفصل عن الظهارة الصباغية، فبينقطع عنها جزء من الدعم والأكسجين.',
+ca:'تمزقات الشبكية، قصر النظر الشديد، العمر، الإصابات، جراحة سابقة بالعين، الشد السكري، التاريخ العائلي.',
+pr:'عوّامات وومضات مفاجئة، ستارة أو ظل، فقدان بالرؤية، وبدون ألم.',
+vi:'ستارة داكنة بتمتد من جهة وحدة، وتشوش مركزي إذا انفصلت البقعة.',
+dx:'فحص قاع العين العاجل بعد توسيع الحدقة، وسونار للعين إذا الشبكية مش واضحة.',
+mg:'حالة طارئة: ليزر أو تبريد للتمزقات، وللانفصال: تثبيت هوائي أو حزام صلبي أو استئصال الزجاجي.',
+imp:'هاي حالة طارئة: لازم طبيب عيون أو طوارئ فوراً.'}}},
+angleclosure:{
+en:{n:'Acute angle closure',cause:'The iris blocks the drainage angle and eye pressure rises fast.',sym:'Severe eye pain, red eye, halos, nausea.',see:'Immediately. It is an emergency.',full:{
+ov:'The iris blocks the drainage angle, aqueous fluid builds up and eye pressure rises rapidly, endangering the optic nerve.',
+ca:'Narrow angles, hyperopia, older age, female sex, Asian ancestry, family history, pupil-dilating drugs.',
+pr:'Severe eye pain, headache, nausea, vomiting, red eye, halos, blurred vision.',
+vi:'Hazy or foggy vision with rainbow halos around lights.',
+dx:'Urgent eye exam with eye pressure measurement and assessment of the drainage angle (gonioscopy).',
+mg:'Emergency: pressure-lowering drops and systemic drugs, then laser peripheral iridotomy (also for the other eye if at risk); lens extraction in some cases.',
+imp:'This is an emergency. Seek care immediately; delay can cause permanent vision loss.',
+src:['American Academy of Ophthalmology (AAO), “YO Need to Know: Acute Angle Closure” (https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure)','MSD Manual Professional, “Angle-Closure Glaucoma” (https://www.msdmanuals.com/en-nz/professional/eye-disorders/glaucoma/angle-closure-glaucoma)']}},
+ar:{n:'انسداد الزاوية الحاد (Acute Angle Closure)',cause:'القزحية بتسد زاوية التصريف فبيرتفع ضغط العين بسرعة.',sym:'ألم شديد، احمرار، هالات، غثيان.',see:'فوراً، لأنها حالة طارئة.',full:{
+ov:'القزحية بتسد زاوية التصريف، فبيتجمع السائل المائي وبيرتفع ضغط العين بسرعة وبيهدد العصب البصري.',
+ca:'الزوايا الضيقة، طول النظر، التقدم بالعمر، الإناث، الأصول الآسيوية، التاريخ العائلي، أدوية توسيع الحدقة.',
+pr:'ألم شديد بالعين، صداع، غثيان، قيء، احمرار، هالات، تشوش الرؤية.',
+vi:'رؤية ضبابية مع هالات ملونة مثل قوس قزح حول الأضواء.',
+dx:'فحص عين عاجل مع قياس ضغط العين وتقييم زاوية التصريف (gonioscopy).',
+mg:'حالة طارئة: قطرات وأدوية لخفض الضغط، ثم ثقب القزحية بالليزر (وللعين الثانية إذا معرضة)، واستخراج العدسة ببعض الحالات.',
+imp:'هاي حالة طارئة: لازم علاج فوراً، والتأخير ممكن يسبب فقدان دائم للبصر.'}}}
+};
+Object.keys(ADDED).forEach(k=>{
+  const {en,ar}=ADDED[k];
+  ar.full.src=en.full.src;
+  EN[k]=en;AR[k]=ar;
+});
