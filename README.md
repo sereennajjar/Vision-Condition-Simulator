@@ -14,7 +14,7 @@ An educational and awareness web application designed for mobile and desktop dev
 - Structured condition cards covering definition, what happens in the eye, how vision appears in simulation, symptoms, causes and risk factors, diagnosis and treatment, red flags, and documented sources.
 
 ## Dataset & Documentation
-- Covers **22 vision conditions** across ophthalmology and optometry sections.
+- Covers **25 vision conditions** across ophthalmology and optometry sections.
 - Every piece of information is documented with a reliable source (such as AAO or NEI links, or a photo of a reference/book/clinic page).
 
 ## Medical Disclaimer & Privacy
