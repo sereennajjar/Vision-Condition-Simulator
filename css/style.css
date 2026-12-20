@@ -22,7 +22,7 @@ main{max-width:720px;margin:0 auto;padding:12px 16px 40px}
 button,.btn{background:var(--btn);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:.82rem;cursor:pointer;font-family:inherit;font-weight:500}
 button:hover,.btn:hover{border-color:var(--coral)}
 button.on{background:var(--coral);color:var(--accent-ink);border-color:var(--coral);font-weight:700}
-.sev{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:.85rem;color:var(--muted)}
+.sev{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:.85rem;color:var(--muted)}
 .sev input{flex:1;accent-color:#3b82f6}
 .sev.off{opacity:.4}
 .info{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
